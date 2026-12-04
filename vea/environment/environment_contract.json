@@ -13,7 +13,7 @@
   },
   "requirements_lock_sha256": "74e19e8d9acbbcaf0c46ec8f4c8f7c3a1ec2f0bf412d62802304012a7c23e035",
   "requirements_torch_sha256": "b3018aa2c1f9c0d191f2fc6a94a3f97d9dbfe05bdfd48aeccd59b6e8d2e331ce",
-  "recorded_at_utc": "2026-12-04T11:54:55.711431+00:00",
+  "recorded_at_utc": "2026-12-04T23:27:22.060909+00:00",
   "source_gpu_check_passed": true,
   "note": "Installed package pins; not a cross-platform lock, binary wheel archive, or scientific-run completion proof."
 }
