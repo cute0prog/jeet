@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "python": "3.10.10",
+  "bits": 64,
+  "torch_index_url": "https://download.pytorch.org/whl/cu121",
+  "core_versions": {
+    "torch": "2.5.1+cu121",
+    "neuralforecast": "3.1.9",
+    "pytorch-lightning": "2.5.6",
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.7.2"
+  },
+  "requirements_lock_sha256": "74e19e8d9acbbcaf0c46ec8f4c8f7c3a1ec2f0bf412d62802304012a7c23e035",
+  "requirements_torch_sha256": "b3018aa2c1f9c0d191f2fc6a94a3f97d9dbfe05bdfd48aeccd59b6e8d2e331ce",
+  "recorded_at_utc": "2026-12-04T11:54:55.711431+00:00",
+  "source_gpu_check_passed": true,
+  "note": "Installed package pins; not a cross-platform lock, binary wheel archive, or scientific-run completion proof."
+}

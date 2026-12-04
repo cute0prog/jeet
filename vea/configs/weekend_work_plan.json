@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "status": "PLANNING_ONLY_NO_ML_RUNNER_IN_THIS_BUNDLE",
+  "date_basis": "2026-12-04 Asia/Seoul",
+  "weekend_dates": ["2026-12-05", "2026-12-06"],
+  "office_start_date": "2026-12-07",
+  "dataset": "VEA manufacturing",
+  "sampling": "All TRAIN profile-eligible sites clustered; fixed 300 nested in 600 under V2",
+  "clustering_methods": ["spectral_nn_k05", "z_kmeans_k05", "kmedoids_correlation_k05"],
+  "primary_partition": "spectral_nn_k05",
+  "smoke": {
+    "models": ["dlinear", "nlinear", "tide", "tsmixer", "itransformer", "patchtst", "nbeats", "nhits"],
+    "seeds": [42],
+    "cohort_size": 300,
+    "clusters_trained_per_model": 1,
+    "cluster_choice": "largest S300 primary cluster; stable label order breaks ties; before forecast errors",
+    "static_compatibility_check_clusters": "all active primary clusters",
+    "families": ["global", "fullft", "l2sp"],
+    "proposed_global_max_steps": 50,
+    "proposed_adaptation_max_steps": 20,
+    "proposed_validation_interval": 10,
+    "history_hours": 168,
+    "horizon_hours": 24,
+    "train_window_step_hours": 24,
+    "alpha": 0.0001,
+    "alpha_role": "technical execution smoke only; not an assertion of transferred final paper coefficients",
+    "dev_origin_subset": "2016-08-01 through 2016-08-07, 00:00 daily; subject to predefined valid keys",
+    "reserved_test_access": false,
+    "nominal_training_states": 24,
+    "counts_assume": "all models fit and compatible; structural fallback recorded separately"
+  },
+  "scout": {
+    "model": "dlinear",
+    "seeds": [42],
+    "optional_extra_seeds": [123, 777],
+    "cohort_size": 300,
+    "clusters": "all active primary clusters",
+    "families": ["global", "fullft", "l2sp"],
+    "nominal_training_states_one_seed": 11,
+    "global_max_steps": 1000,
+    "adaptation_max_steps": 300,
+    "dev": "2016-08-01 inclusive to 2016-10-01 exclusive",
+    "reserved_test_access": false,
+    "count_note": "optional extra seeds require new job signatures; technical smoke is not a completed scout job"
+  },
+  "office_long": {
+    "status": "budget_measured_then_frozen",
+    "seed_policy": "all required model paths at seed42 first; expand to 123/777 after failures are resolved",
+    "cohort_policy": "300 or previously fixed 600, explicitly recorded",
+    "reuse_policy": "completed job requires matching scientific signature plus verified artifacts",
+    "resume_policy": "last checkpoint and anchor transfer must pass an interruption/resume test in the scientific runner"
+  }
+}

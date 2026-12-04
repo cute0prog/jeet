@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "status": "management_contract_not_scientific_runner",
+  "project_directory_from_repo": "vea",
+  "paths_relative_to_project": {
+    "code": "code",
+    "scripts": "scripts",
+    "configs": "configs",
+    "inputs": "inputs/load-profile-data",
+    "cache": "cache",
+    "results": "results",
+    "directives": "docs/directives"
+  },
+  "machine_settings_relative_to_repo": ".local/vea-machine.json",
+  "active_run_marker_relative_to_repo": ".local/vea-active-run.json",
+  "concurrent_training_limit": 1
+}

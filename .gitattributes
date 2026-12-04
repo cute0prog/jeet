@@ -1,0 +1,11 @@
+# BEGIN JEET PORTABLE MANAGED BLOCK V1
+# Explicit text conventions for Windows/other workstations.
+* text=auto
+*.py text eol=lf
+*.ps1 text eol=crlf
+*.md text eol=lf
+*.txt text eol=lf
+*.json text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+# END JEET PORTABLE MANAGED BLOCK V1
