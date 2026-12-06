@@ -1,0 +1,3 @@
+method,all_sites,fallback_sites,actual_sites,actual_negative_count,actual_negative_rate_pct,actual_mae_kw,actual_global_mae_kw,actual_mean_site_gain_pct
+full_ft_hierarchical,300,278,22,1,4.545454545454546,122.25636170529837,126.39232182204833,3.403655824749789
+l2sp_hierarchical,300,278,22,1,4.545454545454546,122.25774029838193,126.39232182204833,3.4037430636718016

@@ -1,0 +1,8 @@
+{
+  "method": "l2sp",
+  "pre_fit_state_content_sha256": "1cacfa77988467a38f6beaeedc3302747f040dbb4a84679c5df84a4b460662e9",
+  "global_state_sha256": "88510e626875cbe6db70a47b1db08424d39c507cfac6428f8d74301c86d98794",
+  "transferred_parameter_fraction": 1.0,
+  "random_initialization": false,
+  "native_use_init_models": false
+}

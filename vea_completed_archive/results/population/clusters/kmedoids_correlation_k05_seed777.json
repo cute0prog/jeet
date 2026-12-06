@@ -1,0 +1,60 @@
+{
+  "method": "kmedoids_correlation_k05",
+  "seed": 777,
+  "fit_seconds": 1.0432591000571847,
+  "mapping": [
+    {
+      "old_label": 1,
+      "cluster_id": 0,
+      "size": 835,
+      "pc1_centroid_score": -8.742853637591654
+    },
+    {
+      "old_label": 2,
+      "cluster_id": 1,
+      "size": 849,
+      "pc1_centroid_score": -5.007686865323828
+    },
+    {
+      "old_label": 0,
+      "cluster_id": 2,
+      "size": 1072,
+      "pc1_centroid_score": -2.1595389542371546
+    },
+    {
+      "old_label": 4,
+      "cluster_id": 3,
+      "size": 35,
+      "pc1_centroid_score": 0.31603880235612974
+    },
+    {
+      "old_label": 3,
+      "cluster_id": 4,
+      "size": 44,
+      "pc1_centroid_score": 2.2804176612167133
+    }
+  ],
+  "extras": {
+    "objective_name": "correlation_medoid_distance_sum",
+    "objective_value": 304.380909883888,
+    "medoid_indices": [
+      323,
+      861,
+      2194,
+      1199,
+      1392
+    ],
+    "n_iter": 4,
+    "medoid_index_by_canonical_cluster": {
+      "0": 861,
+      "1": 2194,
+      "2": 323,
+      "3": 1392,
+      "4": 1199
+    }
+  },
+  "requested_clusters": 5,
+  "active_clusters": 5,
+  "warnings": [],
+  "scientific_signature": "46aa3a1c424a9ae1def426079f3737155fa2e0e9e3489e9a3c591a34c39c2ffc"
+}

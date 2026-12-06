@@ -1,0 +1,85 @@
+{
+  "status": "COMPLETE",
+  "actual_steps": 1400,
+  "best_step": 600,
+  "best_monitor_mae": 65.10191345214844,
+  "max_steps": 2000,
+  "validation_checks": 14,
+  "history": [
+    {
+      "step": 100,
+      "monitor_mae_native": 65.3260498046875,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 200,
+      "monitor_mae_native": 65.15843200683594,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 300,
+      "monitor_mae_native": 65.26154327392578,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 400,
+      "monitor_mae_native": 65.27726745605469,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 500,
+      "monitor_mae_native": 65.39330291748047,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 600,
+      "monitor_mae_native": 65.10191345214844,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 700,
+      "monitor_mae_native": 65.128662109375,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 800,
+      "monitor_mae_native": 65.64283752441406,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 900,
+      "monitor_mae_native": 65.50367736816406,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 1000,
+      "monitor_mae_native": 66.06029510498047,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 1100,
+      "monitor_mae_native": 66.19731903076172,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 1200,
+      "monitor_mae_native": 65.69509887695312,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 1300,
+      "monitor_mae_native": 65.5479965209961,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 1400,
+      "monitor_mae_native": 66.7567138671875,
+      "learning_rate": 0.0002
+    }
+  ],
+  "native_initialization_content_sha256": "ec4e5f438ad07cb84d61ce6075211f7983517ec375a1e43687943eba97392909",
+  "elapsed_seconds": 33.99709950014949,
+  "stopping_reason": "EARLY_STOPPING",
+  "checkpoint_continuation_supported": false,
+  "interrupted_fit_policy": "RESTART_IN_NEW_ATTEMPT_WITH_ORIGINAL_INITIALIZATION"
+}

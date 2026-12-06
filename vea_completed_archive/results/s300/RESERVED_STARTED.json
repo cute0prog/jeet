@@ -1,0 +1,7 @@
+{
+  "experiment_signature": "a9aa28b88f0aba3898edb42ac71852600ddb5dc6222cd8a027f7d144b6d03a0c",
+  "dev_seal_sha256": "e9a5858f1873fa13e5cee6d6d81e25128e6030047762b7b7ae1cb257e54471ce",
+  "started_utc": "2026-12-06T00:25:26.960085+00:00",
+  "calibration_sha256": "a7f93dda31d27becb1b84a3fc8397145c074d523bfab276b2466feac19124eb1",
+  "manifest_frozen_before_first_reserved_prediction": true
+}

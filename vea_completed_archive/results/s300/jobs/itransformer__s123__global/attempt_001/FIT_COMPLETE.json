@@ -1,0 +1,39 @@
+{
+  "status": "COMPLETE",
+  "model": "itransformer",
+  "method": "global",
+  "seed": 123,
+  "local_fit_success": false,
+  "actual_steps": 5000,
+  "best_step": 4800,
+  "best_monitor_mae": 64.38874816894531,
+  "max_steps": 5000,
+  "cap_hit": true,
+  "stopping_reason": "CAP_REACHED",
+  "validation_checks": 25,
+  "last_five_checks_relative_improvement": 0.020791281155739742,
+  "best_in_final_10_percent_of_cap": true,
+  "fit_seconds": 179.7556758997962,
+  "transfer": {
+    "method": "global",
+    "compatible": true,
+    "transferred_parameter_fraction": 0.0
+  },
+  "state_path": "model_state.pt",
+  "state_sha256": "88510e626875cbe6db70a47b1db08424d39c507cfac6428f8d74301c86d98794",
+  "n_training_sites": 300,
+  "train_hours": 4368,
+  "monitor_hours": 744,
+  "actual_learning_rate": 0.0005,
+  "scheduler": {
+    "kind": "StepLR",
+    "step_size": 2500,
+    "gamma": 0.5,
+    "interval": "step",
+    "cap_dependent": false
+  },
+  "cuda_peak_allocated_bytes": 127554048,
+  "best_restored": true,
+  "continuation": false,
+  "interrupted_fit_policy": "RESTART_NEW_ATTEMPT_NOT_CONTINUATION"
+}

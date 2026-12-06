@@ -1,0 +1,21 @@
+{
+  "status": "COMPLETE",
+  "job": {
+    "job_id": "dlinear__s777__c1__full_ft",
+    "model": "dlinear",
+    "seed": 777,
+    "method": "full_ft",
+    "cluster": 1,
+    "n_training_sites": 88
+  },
+  "experiment_signature": "a9aa28b88f0aba3898edb42ac71852600ddb5dc6222cd8a027f7d144b6d03a0c",
+  "seconds": 5.0940000005066395,
+  "artifacts": [
+    {
+      "path": "predictions/RESERVED/dlinear__s777__c1__full_ft.npz",
+      "size": 825768,
+      "sha256": "aa92a2b529b98898c67c1dda3bb9b3cc31e8cc1de8d2b12e340399accf92ff4e"
+    }
+  ],
+  "finished_utc": "2026-12-06T00:28:25.798110+00:00"
+}

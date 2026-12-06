@@ -1,0 +1,18 @@
+{
+  "compatible": true,
+  "allow_partial": false,
+  "minimum_fraction": 0.5,
+  "transferred_parameter_fraction": 1.0,
+  "transferred_parameter_numel": 8112,
+  "total_parameter_numel": 8112,
+  "skipped_state_keys": [],
+  "missing_state_keys": [],
+  "compatible_parameter_names": [
+    "linear_season.bias",
+    "linear_season.weight",
+    "linear_trend.bias",
+    "linear_trend.weight"
+  ],
+  "reason": "PASS",
+  "global_state_sha256": "8c5bb5b570843e616c7796c5458fc91477f593ca674462e5ef39395a0a61a6e6"
+}

@@ -1,0 +1,122 @@
+{
+  "sha256": "46aa3a1c424a9ae1def426079f3737155fa2e0e9e3489e9a3c591a34c39c2ffc",
+  "components": {
+    "contract": {
+      "schema_version": 1,
+      "engine_version": "1.0.0",
+      "scientific_contract": "VEA_TRAIN_POPULATION_W168_NESTED_SAMPLE_V1",
+      "input_relative_dir": "vea/inputs/load-profile-data",
+      "output_relative_dir": "vea/results/population",
+      "required_audit_version": "1.2.0",
+      "year": 2016,
+      "interval_minutes": 15,
+      "expected_time_columns": 35136,
+      "expected_site_rows": 5359,
+      "expected_manufacturing_rows": 2839,
+      "manufacturer_sector": "C",
+      "official_md5": {
+        "load_profiles_tabsep.csv": "0289773334b5d5cbe186e4d0b8e7aeb2",
+        "master_data_tabsep.csv": "9f034b9cd48ee299f7d836ad117ba062"
+      },
+      "splits": {
+        "TRAIN": [
+          "2016-01-01",
+          "2016-07-01"
+        ],
+        "MONITOR": [
+          "2016-07-01",
+          "2016-08-01"
+        ],
+        "DEV": [
+          "2016-08-01",
+          "2016-10-01"
+        ],
+        "RESERVED": [
+          "2016-10-01",
+          "2017-01-01"
+        ]
+      },
+      "eligibility": {
+        "scope": "TRAIN quarterhour values only",
+        "require_all_train_values_finite": true,
+        "require_all_train_values_nonnegative": true,
+        "require_168_observed_slots": true,
+        "require_positive_w168_denominator": true,
+        "zero_is_observed": true,
+        "imputation": "NONE",
+        "constant_positive_w168": "KEEP_WITH_REVIEW_FLAG_AND_ORIGINAL_METHOD_HANDLING",
+        "future_quality_changes_membership": false
+      },
+      "hourly": {
+        "aggregation": "mean_of_four_quarterhour_kw_values",
+        "unit": "kW",
+        "timezone": "UNRESOLVED_NOMINAL_INDEX",
+        "preserve_signed_values": true,
+        "valid_nonnegative_mask": "all four raw quarterhour values finite and nonnegative"
+      },
+      "clustering": {
+        "methods": [
+          "spectral_nn_k05",
+          "z_kmeans_k05",
+          "kmedoids_correlation_k05"
+        ],
+        "primary_method": "spectral_nn_k05",
+        "k": 5,
+        "seeds": [
+          42,
+          123,
+          777
+        ],
+        "seed_scope_note": "VEA budget adaptation: three clustering seeds; source paper used five. Forecast training is not run here.",
+        "representative_rule": "maximum mean pairwise ARI; exact tie selects smaller seed",
+        "threads": 1
+      },
+      "sampling": {
+        "targets": [
+          300,
+          600
+        ],
+        "seed": 20261205,
+        "allocation": "one per primary stratum then capped D'Hondt sequential allocation",
+        "within_stratum": "PCG64 SeedSequence([sampling_seed, canonical_label]); permutation of exact lexicographically sorted IDs",
+        "resample_after_performance": false
+      },
+      "preferred_environment": {
+        "python": "3.10.10",
+        "numpy": "1.26.4",
+        "scikit-learn": "1.5.2"
+      },
+      "notes": [
+        "No forecasting model training, target imputation, or raw input writes.",
+        "Clustering is classical unsupervised fitting on TRAIN W168 only.",
+        "Full-year quality diagnostics do not select the cohort.",
+        "Constants use the original z-kmeans denominator and correlation NaN handling; they are flagged, not newly excluded."
+      ]
+    },
+    "config_sha256": "102e5b5bfc091a8240aae1bcf3b451c84ff191e187c77f8ab5358d7997f714a0",
+    "code_sha256": {
+      "vea_population_v1.py": "76d9fe3be6f5bed23976e39ced19708f6352c6a865d89befe277c5354465ec58",
+      "vea_cluster_reference_v1.py": "350947fdfb75042141b8da30f1a242d856d97f1aa3dbfd6c81e7cbf14e34b87b",
+      "vea_sampling_reference_v1.py": "11603aac170f4919562820cede78c3ce515e08e2dc097c5e0b87031eb27ed76d"
+    },
+    "environment": {
+      "python": "3.10.10",
+      "numpy": "1.26.4",
+      "scipy": "1.14.1",
+      "scikit-learn": "1.7.2",
+      "threadpoolctl": "3.6.0"
+    },
+    "inputs": {
+      "master_data_tabsep.csv": {
+        "size": 437761,
+        "sha256": "72dd993fc4284ca868d679d36fa8d48388ff708bb7121e44cc7fd5e833b19255",
+        "md5": "9f034b9cd48ee299f7d836ad117ba062"
+      },
+      "load_profiles_tabsep.csv": {
+        "size": 970052430,
+        "sha256": "561e6ac17fb517eb4767d1e75f505ec106f0553b16d0916a4d2f707cb1c60719",
+        "md5": "0289773334b5d5cbe186e4d0b8e7aeb2"
+      }
+    }
+  }
+}

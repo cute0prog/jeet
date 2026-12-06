@@ -1,0 +1,18 @@
+{
+  "candidate_origins": 61,
+  "candidate_site_origins": 18300,
+  "base_quality_valid_site_origins": 18300,
+  "invalid_history_site_origins": 0,
+  "invalid_target_site_origins": 0,
+  "incomplete_panel_history_origins": 0,
+  "additional_panel_history_excluded_site_origins": 0,
+  "common_site_origins": 18300,
+  "common_target_hours": 439200,
+  "sample": "S300",
+  "split": "DEV",
+  "short_dev": false,
+  "key_digest": "b3de3816c7f705155ea0a0a396d83c80e8e16b9ba25e10c186fee2e2573332fd",
+  "zero_is_observed": true,
+  "imputation": "NONE",
+  "multivariate_shared_panel_history_gate": true
+}

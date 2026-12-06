@@ -1,0 +1,10 @@
+﻿method,seed_a,seed_b,ari
+spectral_nn_k05,42,123,1.0
+spectral_nn_k05,42,777,1.0
+spectral_nn_k05,123,777,1.0
+z_kmeans_k05,42,123,0.997851679762588
+z_kmeans_k05,42,777,0.9757567817565528
+z_kmeans_k05,123,777,0.9736641566163015
+kmedoids_correlation_k05,42,123,0.9330058172898114
+kmedoids_correlation_k05,42,777,0.6837436278292087
+kmedoids_correlation_k05,123,777,0.7544910005958693

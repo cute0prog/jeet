@@ -1,0 +1,85 @@
+{
+  "status": "COMPLETE",
+  "actual_steps": 1400,
+  "best_step": 600,
+  "best_monitor_mae": 65.31291198730469,
+  "max_steps": 2000,
+  "validation_checks": 14,
+  "history": [
+    {
+      "step": 100,
+      "monitor_mae_native": 65.74996948242188,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 200,
+      "monitor_mae_native": 65.34834289550781,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 300,
+      "monitor_mae_native": 65.748046875,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 400,
+      "monitor_mae_native": 65.86332702636719,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 500,
+      "monitor_mae_native": 65.46614074707031,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 600,
+      "monitor_mae_native": 65.31291198730469,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 700,
+      "monitor_mae_native": 65.95909881591797,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 800,
+      "monitor_mae_native": 66.50379180908203,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 900,
+      "monitor_mae_native": 65.80634307861328,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 1000,
+      "monitor_mae_native": 65.46743774414062,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 1100,
+      "monitor_mae_native": 65.76318359375,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 1200,
+      "monitor_mae_native": 65.54349517822266,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 1300,
+      "monitor_mae_native": 65.47604370117188,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 1400,
+      "monitor_mae_native": 66.24956512451172,
+      "learning_rate": 0.0002
+    }
+  ],
+  "native_initialization_content_sha256": "e244813e4a3f8cb67ad96da40b04e3c0245b8cadb41fc1555ff57941473bf650",
+  "elapsed_seconds": 31.977444699965417,
+  "stopping_reason": "EARLY_STOPPING",
+  "checkpoint_continuation_supported": false,
+  "interrupted_fit_policy": "RESTART_IN_NEW_ATTEMPT_WITH_ORIGINAL_INITIALIZATION"
+}

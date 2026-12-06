@@ -1,0 +1,46 @@
+{
+  "method": "z_kmeans_k05",
+  "seed": 777,
+  "fit_seconds": 1.5982377994805574,
+  "mapping": [
+    {
+      "old_label": 1,
+      "cluster_id": 0,
+      "size": 707,
+      "pc1_centroid_score": -9.121405779053026
+    },
+    {
+      "old_label": 3,
+      "cluster_id": 1,
+      "size": 395,
+      "pc1_centroid_score": -5.590639920630428
+    },
+    {
+      "old_label": 2,
+      "cluster_id": 2,
+      "size": 745,
+      "pc1_centroid_score": -4.739029731327517
+    },
+    {
+      "old_label": 0,
+      "cluster_id": 3,
+      "size": 870,
+      "pc1_centroid_score": -1.9267933275264144
+    },
+    {
+      "old_label": 4,
+      "cluster_id": 4,
+      "size": 118,
+      "pc1_centroid_score": 0.9202460967059081
+    }
+  ],
+  "extras": {
+    "objective_name": "z_kmeans_inertia",
+    "objective_value": 85378.59940618167,
+    "n_iter": 32
+  },
+  "requested_clusters": 5,
+  "active_clusters": 5,
+  "warnings": [],
+  "scientific_signature": "46aa3a1c424a9ae1def426079f3737155fa2e0e9e3489e9a3c591a34c39c2ffc"
+}

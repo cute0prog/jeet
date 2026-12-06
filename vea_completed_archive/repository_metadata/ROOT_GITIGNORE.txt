@@ -1,0 +1,55 @@
+# BEGIN JEET PORTABLE MANAGED BLOCK V1
+# JEET portable workspace: only curated source/config/operations are tracked.
+/*
+!/.gitignore
+!/.gitattributes
+!/README_JEET_WORKSPACE.md
+!/tools/
+!/vea/
+/vea/*
+!/vea/code/
+!/vea/scripts/
+!/vea/configs/
+!/vea/environment/
+!/vea/docs/
+/vea/docs/*
+!/vea/docs/operations/
+
+# Always exclude local state, supplied archives, raw/cache/output and binaries.
+.local/
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+inputs/
+cache/
+results/
+exports/
+directives/
+reference_source/
+evidence/
+source_snapshot/
+*.zip
+*.7z
+*.tar
+*.gz
+*.ckpt
+*.pt
+*.pth
+*.npy
+*.npz
+*.parquet
+*.csv
+*.xlsx
+*.pdf
+*.docx
+*.log
+.env
+.env.*
+*.pem
+*.key
+id_rsa*
+credentials*
+Thumbs.db
+Desktop.ini
+# END JEET PORTABLE MANAGED BLOCK V1

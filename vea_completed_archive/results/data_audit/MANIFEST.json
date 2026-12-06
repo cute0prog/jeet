@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "run_id": "VEA_AUDIT_20261204T145604Z_c5ebd235",
+  "files": [
+    {
+      "path": "COLUMN_AUDIT.json",
+      "size": 4728,
+      "sha256": "c1d7c23c26f1b22d43e839a581351e9abd134910016e27ba1cc009a2fe89a5ba"
+    },
+    {
+      "path": "documentation/License.txt",
+      "size": 14842,
+      "sha256": "9a78e7f22742dde9f66ae235ec793ba2212019dc4d0ced75c4da09ced0b35fb2"
+    },
+    {
+      "path": "documentation/master_data.metadata.json",
+      "size": 6779,
+      "sha256": "8789f5fe7a8c0f5b04ac63e3383e5f736c545a818a2b0541ae0e6df7cadb353d"
+    },
+    {
+      "path": "documentation/Readme.md",
+      "size": 3537,
+      "sha256": "2564fa4b742f0173b865ea432463cee3c9e4dcd045183c8abb7e7fc8fce5546a"
+    },
+    {
+      "path": "DUPLICATE_PROFILES.csv",
+      "size": 45,
+      "sha256": "7a30fccc09540b67e3ffb7df13d586abbb9e0fcc305b6f395884b06d0dbd570b"
+    },
+    {
+      "path": "FILE_INVENTORY.csv",
+      "size": 2493,
+      "sha256": "bc1b075de8cd96ef22644ea29ed2ab03ddda38ae016483374a0fc972fb4bbc29"
+    },
+    {
+      "path": "ID_ALIGNMENT.csv",
+      "size": 132862,
+      "sha256": "dafc5a9f7b468aaf353f7c2b291e88ed031287a5ffe85a1c2bc919fc1e9f884d"
+    },
+    {
+      "path": "ISSUES.csv",
+      "size": 8318,
+      "sha256": "b51c39f13c688f924093855354134b45ecf08b09550bcbccb1754ae8b1c804e6"
+    },
+    {
+      "path": "METADATA_PREVIEW.csv",
+      "size": 985,
+      "sha256": "036d3a02d03888fad85fa0481f6540fb5970fd316ef2e3c52c437c7204ffb809"
+    },
+    {
+      "path": "MONTHLY_AUDIT.csv",
+      "size": 5139142,
+      "sha256": "e55898a0ae1857c5037868e052fea4e204db2ed78f0c9ca8fbf75206cb6c4f07"
+    },
+    {
+      "path": "PROFILE_AUDIT.csv",
+      "size": 975289,
+      "sha256": "02d114deffa3c2b03fdf09c9e6571d531c05c30b3437e320af3b30ceaab4ff76"
+    },
+    {
+      "path": "README_RESULT_KO.txt",
+      "size": 2851,
+      "sha256": "de137eca277909b4f3c1bebbfec236046d7c323995b6d27a8ebb85cb1ab8e2a6"
+    },
+    {
+      "path": "RUN_LOG.txt",
+      "size": 2071,
+      "sha256": "85d3a1ed70da4b61f5371872ae5ffe350f6779a57563442a66b14e89e702a54e"
+    },
+    {
+      "path": "SECTOR_COUNTS.csv",
+      "size": 1250,
+      "sha256": "5d49b37c6eb0944a1091b2d3830aebb07ae634201fc3e10f2f85c5a920f99a66"
+    },
+    {
+      "path": "SUMMARY.json",
+      "size": 11705,
+      "sha256": "6ec0484cf7c16841e05ca1b9d55ab425e78f211605f057ec0d6025de6a1940f5"
+    },
+    {
+      "path": "UNIT_EVIDENCE.json",
+      "size": 929,
+      "sha256": "92801f99fb412c2f3eb6f97ba32162287fbcf6fd513a1e72f43d124c082c40c7"
+    }
+  ],
+  "contents": "audit reports and small documentation only; no raw load/master/HLT CSV or input archive"
+}

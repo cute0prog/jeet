@@ -1,0 +1,298 @@
+{
+  "compatible": true,
+  "allow_partial": true,
+  "minimum_fraction": 0.5,
+  "transferred_parameter_fraction": 0.6333942819148937,
+  "transferred_parameter_numel": 60968,
+  "total_parameter_numel": 96256,
+  "skipped_state_keys": [
+    {
+      "name": "norm.affine_weight",
+      "source_shape": [
+        1,
+        1,
+        300
+      ],
+      "target_shape": [
+        1,
+        1,
+        22
+      ]
+    },
+    {
+      "name": "norm.affine_bias",
+      "source_shape": [
+        1,
+        1,
+        300
+      ],
+      "target_shape": [
+        1,
+        1,
+        22
+      ]
+    },
+    {
+      "name": "mixing_layers.0.temporal_mixer.temporal_norm.weight",
+      "source_shape": [
+        50400
+      ],
+      "target_shape": [
+        3696
+      ]
+    },
+    {
+      "name": "mixing_layers.0.temporal_mixer.temporal_norm.bias",
+      "source_shape": [
+        50400
+      ],
+      "target_shape": [
+        3696
+      ]
+    },
+    {
+      "name": "mixing_layers.0.temporal_mixer.temporal_norm.running_mean",
+      "source_shape": [
+        50400
+      ],
+      "target_shape": [
+        3696
+      ]
+    },
+    {
+      "name": "mixing_layers.0.temporal_mixer.temporal_norm.running_var",
+      "source_shape": [
+        50400
+      ],
+      "target_shape": [
+        3696
+      ]
+    },
+    {
+      "name": "mixing_layers.0.feature_mixer.feature_norm.weight",
+      "source_shape": [
+        50400
+      ],
+      "target_shape": [
+        3696
+      ]
+    },
+    {
+      "name": "mixing_layers.0.feature_mixer.feature_norm.bias",
+      "source_shape": [
+        50400
+      ],
+      "target_shape": [
+        3696
+      ]
+    },
+    {
+      "name": "mixing_layers.0.feature_mixer.feature_norm.running_mean",
+      "source_shape": [
+        50400
+      ],
+      "target_shape": [
+        3696
+      ]
+    },
+    {
+      "name": "mixing_layers.0.feature_mixer.feature_norm.running_var",
+      "source_shape": [
+        50400
+      ],
+      "target_shape": [
+        3696
+      ]
+    },
+    {
+      "name": "mixing_layers.0.feature_mixer.feature_lin_1.weight",
+      "source_shape": [
+        64,
+        300
+      ],
+      "target_shape": [
+        64,
+        22
+      ]
+    },
+    {
+      "name": "mixing_layers.0.feature_mixer.feature_lin_2.weight",
+      "source_shape": [
+        300,
+        64
+      ],
+      "target_shape": [
+        22,
+        64
+      ]
+    },
+    {
+      "name": "mixing_layers.0.feature_mixer.feature_lin_2.bias",
+      "source_shape": [
+        300
+      ],
+      "target_shape": [
+        22
+      ]
+    },
+    {
+      "name": "mixing_layers.1.temporal_mixer.temporal_norm.weight",
+      "source_shape": [
+        50400
+      ],
+      "target_shape": [
+        3696
+      ]
+    },
+    {
+      "name": "mixing_layers.1.temporal_mixer.temporal_norm.bias",
+      "source_shape": [
+        50400
+      ],
+      "target_shape": [
+        3696
+      ]
+    },
+    {
+      "name": "mixing_layers.1.temporal_mixer.temporal_norm.running_mean",
+      "source_shape": [
+        50400
+      ],
+      "target_shape": [
+        3696
+      ]
+    },
+    {
+      "name": "mixing_layers.1.temporal_mixer.temporal_norm.running_var",
+      "source_shape": [
+        50400
+      ],
+      "target_shape": [
+        3696
+      ]
+    },
+    {
+      "name": "mixing_layers.1.feature_mixer.feature_norm.weight",
+      "source_shape": [
+        50400
+      ],
+      "target_shape": [
+        3696
+      ]
+    },
+    {
+      "name": "mixing_layers.1.feature_mixer.feature_norm.bias",
+      "source_shape": [
+        50400
+      ],
+      "target_shape": [
+        3696
+      ]
+    },
+    {
+      "name": "mixing_layers.1.feature_mixer.feature_norm.running_mean",
+      "source_shape": [
+        50400
+      ],
+      "target_shape": [
+        3696
+      ]
+    },
+    {
+      "name": "mixing_layers.1.feature_mixer.feature_norm.running_var",
+      "source_shape": [
+        50400
+      ],
+      "target_shape": [
+        3696
+      ]
+    },
+    {
+      "name": "mixing_layers.1.feature_mixer.feature_lin_1.weight",
+      "source_shape": [
+        64,
+        300
+      ],
+      "target_shape": [
+        64,
+        22
+      ]
+    },
+    {
+      "name": "mixing_layers.1.feature_mixer.feature_lin_2.weight",
+      "source_shape": [
+        300,
+        64
+      ],
+      "target_shape": [
+        22,
+        64
+      ]
+    },
+    {
+      "name": "mixing_layers.1.feature_mixer.feature_lin_2.bias",
+      "source_shape": [
+        300
+      ],
+      "target_shape": [
+        22
+      ]
+    }
+  ],
+  "missing_state_keys": [
+    "norm.affine_weight",
+    "norm.affine_bias",
+    "mixing_layers.0.temporal_mixer.temporal_norm.weight",
+    "mixing_layers.0.temporal_mixer.temporal_norm.bias",
+    "mixing_layers.0.temporal_mixer.temporal_norm.running_mean",
+    "mixing_layers.0.temporal_mixer.temporal_norm.running_var",
+    "mixing_layers.0.feature_mixer.feature_norm.weight",
+    "mixing_layers.0.feature_mixer.feature_norm.bias",
+    "mixing_layers.0.feature_mixer.feature_norm.running_mean",
+    "mixing_layers.0.feature_mixer.feature_norm.running_var",
+    "mixing_layers.0.feature_mixer.feature_lin_1.weight",
+    "mixing_layers.0.feature_mixer.feature_lin_2.weight",
+    "mixing_layers.0.feature_mixer.feature_lin_2.bias",
+    "mixing_layers.1.temporal_mixer.temporal_norm.weight",
+    "mixing_layers.1.temporal_mixer.temporal_norm.bias",
+    "mixing_layers.1.temporal_mixer.temporal_norm.running_mean",
+    "mixing_layers.1.temporal_mixer.temporal_norm.running_var",
+    "mixing_layers.1.feature_mixer.feature_norm.weight",
+    "mixing_layers.1.feature_mixer.feature_norm.bias",
+    "mixing_layers.1.feature_mixer.feature_norm.running_mean",
+    "mixing_layers.1.feature_mixer.feature_norm.running_var",
+    "mixing_layers.1.feature_mixer.feature_lin_1.weight",
+    "mixing_layers.1.feature_mixer.feature_lin_2.weight",
+    "mixing_layers.1.feature_mixer.feature_lin_2.bias"
+  ],
+  "compatible_parameter_names": [
+    "mixing_layers.0.feature_mixer.feature_lin_1.bias",
+    "mixing_layers.0.temporal_mixer.temporal_lin.bias",
+    "mixing_layers.0.temporal_mixer.temporal_lin.weight",
+    "mixing_layers.1.feature_mixer.feature_lin_1.bias",
+    "mixing_layers.1.temporal_mixer.temporal_lin.bias",
+    "mixing_layers.1.temporal_mixer.temporal_lin.weight",
+    "out.bias",
+    "out.weight"
+  ],
+  "reason": "PASS",
+  "global_state_sha256": "7ed96894b56829753e25fba75691700fb89ee66a679b05f76ad88aa1a85873ad",
+  "l2sp": {
+    "alpha": 0.0001,
+    "epsilon": 1e-08,
+    "normalized_by_anchor_energy": true,
+    "formula": "mean_over_anchored_trainable_tensors(mean((theta-anchor)^2)/(mean(anchor^2)+1e-8))",
+    "anchor_tensors": 8,
+    "anchor_names": [
+      "mixing_layers.0.feature_mixer.feature_lin_1.bias",
+      "mixing_layers.0.temporal_mixer.temporal_lin.bias",
+      "mixing_layers.0.temporal_mixer.temporal_lin.weight",
+      "mixing_layers.1.feature_mixer.feature_lin_1.bias",
+      "mixing_layers.1.temporal_mixer.temporal_lin.bias",
+      "mixing_layers.1.temporal_mixer.temporal_lin.weight",
+      "out.bias",
+      "out.weight"
+    ],
+    "anchor_storage": "CPU_dict_outside_state_dict; device_cache_on_use"
+  }
+}

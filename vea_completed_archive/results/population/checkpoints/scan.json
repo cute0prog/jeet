@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "stage": "scan",
+  "scientific_signature": "46aa3a1c424a9ae1def426079f3737155fa2e0e9e3489e9a3c591a34c39c2ffc",
+  "completed_utc": "2026-12-04T23:07:57.817640+00:00",
+  "files": [
+    {
+      "path": "arrays/hourly_kw.npy",
+      "size": 199502336,
+      "sha256": "5efee5a43795dac741fcc659ffb55545a54db699e38d57bf83b8a16596e88324"
+    },
+    {
+      "path": "arrays/hourly_observed.npy",
+      "size": 24937904,
+      "sha256": "da7a19e9e126ada47e6a66423f0c71625122992a52c7938ba5a30a2c0621b16a"
+    },
+    {
+      "path": "arrays/hourly_valid_nonnegative.npy",
+      "size": 24937904,
+      "sha256": "967e127e5b90ddc2445c3148b22353547c0a77412f9de26a739aba37b02feeb4"
+    },
+    {
+      "path": "arrays/w168_train.npy",
+      "size": 3810368,
+      "sha256": "8eb342ea4747f31e8cb5f730a398dcbb2c6ab46e34345843798562f32fdee02d"
+    },
+    {
+      "path": "POPULATION_AUDIT.csv",
+      "size": 476595,
+      "sha256": "d91385ae9d5711b892ad8d04a87ec7a0403b1a13ba7328454ad402167bd32735"
+    },
+    {
+      "path": "SPLIT_QUALITY.csv",
+      "size": 1384261,
+      "sha256": "f5d619de3bdbdaf7f071b7ce77d10cc6844d9c00d7faafeeca7cb8ab343b2e64"
+    },
+    {
+      "path": "QUALITY_EVENTS.csv",
+      "size": 143999,
+      "sha256": "7fe7aacc2bf66ca5d211b81d17fa60688909b396a392ff9c6d805c5a0d93c276"
+    },
+    {
+      "path": "HOURLY_SITE_IDS.csv",
+      "size": 29451,
+      "sha256": "63efe65e8619330f7062f45a2013618d04cc10f86faf2913ceac021b85d26dd1"
+    },
+    {
+      "path": "HOURLY_TIME_AXIS.csv",
+      "size": 314627,
+      "sha256": "125bf4e402b7e7d54071c578e943d66651851b4bd797f67fd965eaa144a45320"
+    },
+    {
+      "path": "W168_TRAIN.csv",
+      "size": 9040384,
+      "sha256": "6cb30af5c49991b14a674fffb72b1a1a6ae41bb1e1f38c2bbc9d0fe7ba32a4ef"
+    },
+    {
+      "path": "ELIGIBLE_IDS.csv",
+      "size": 29413,
+      "sha256": "58eb2b1c8ffaa94e13af8287c6fe648929c882fe89a5bcc43329987b923fbef6"
+    }
+  ],
+  "extra": {
+    "manufacturing_candidates": 2839,
+    "eligible": 2835,
+    "excluded": 4,
+    "excluded_reason_counts": {
+      "W168_NONPOSITIVE_OR_NONFINITE_DENOMINATOR": 2,
+      "TRAIN_NEGATIVE_RAW": 2
+    },
+    "eligible_positive_flat_w168_ids": [],
+    "quality_events": 2490,
+    "negative_train_profiles": 2,
+    "future_negative_profiles_retained_if_train_eligible": 2,
+    "raw_hashes": {
+      "master_data_tabsep.csv": {
+        "size": 437761,
+        "sha256": "72dd993fc4284ca868d679d36fa8d48388ff708bb7121e44cc7fd5e833b19255",
+        "md5": "9f034b9cd48ee299f7d836ad117ba062"
+      },
+      "load_profiles_tabsep.csv": {
+        "size": 970052430,
+        "sha256": "561e6ac17fb517eb4767d1e75f505ec106f0553b16d0916a4d2f707cb1c60719",
+        "md5": "0289773334b5d5cbe186e4d0b8e7aeb2"
+      }
+    },
+    "header": {
+      "physical_columns": 35138,
+      "logical_columns": 35137,
+      "logical_time_columns": 35136,
+      "declared_empty_trailing_columns": 1
+    }
+  }
+}

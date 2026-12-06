@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "audit_version": "1.2.0",
+  "input_relative_dir": "vea/inputs/load-profile-data",
+  "expected_time_columns": 35136,
+  "expected_site_rows": 5359,
+  "year": 2016,
+  "interval_minutes": 15,
+  "sample_rows": 3,
+  "max_issue_examples": 2000,
+  "official_v1_0_md5": {
+    "load_profiles_tabsep.csv": "0289773334b5d5cbe186e4d0b8e7aeb2",
+    "master_data_tabsep.csv": "9f034b9cd48ee299f7d836ad117ba062",
+    "master_data.metadata.json": "9049936108869beba5c6b70affec6f35",
+    "Readme.md": "ce1d6d4f6ad70b0db5f67c49cbd5c7ca",
+    "hlt_profiles_tabsep.csv": "a4a351d34a7c0351e6f1fe3963b2bfed",
+    "License.txt": "4092e8c332fd0978c8aa8bc2aeab1785"
+  },
+  "official_v1_0_1_zip_md5": "cfbba2106a25304adfd4296997e64cb5",
+  "source_references": {
+    "record_v1_0": "https://zenodo.org/records/13734730",
+    "record_v1_0_1": "https://zenodo.org/records/13910298",
+    "readme": "https://zenodo.org/records/13734730/files/Readme.md?download=1",
+    "metadata": "https://zenodo.org/records/13734730/files/master_data.metadata.json?download=1",
+    "v1_0_1_change": "Provide integrated zip file."
+  },
+  "policy": {
+    "primary_load_filename": "load_profiles_tabsep.csv",
+    "glob_load_csv_files": false,
+    "raw_input_write": false,
+    "timezone": "UNRESOLVED_NOMINAL_INTERVAL_INDEX_ONLY",
+    "unit_reference": "kW",
+    "entity_reference": "industrial/commercial site or grid connection profile; not necessarily a unique company",
+    "cohort_eligibility": "NOT_EVALUATED; full-year descriptive statistics are not a train-only selection rule",
+    "forecasting_or_clustering": false,
+    "trailing_empty_column_handling": "Accept only declared exact-empty header fields after the complete ordered time axis; omit supplied trailing cells only when each is exact-empty; preserve all time-axis cells and original file bytes."
+  }
+}

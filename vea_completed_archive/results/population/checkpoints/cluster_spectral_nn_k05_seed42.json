@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "stage": "cluster_spectral_nn_k05_seed42",
+  "scientific_signature": "46aa3a1c424a9ae1def426079f3737155fa2e0e9e3489e9a3c591a34c39c2ffc",
+  "completed_utc": "2026-12-04T23:07:58.857515+00:00",
+  "files": [
+    {
+      "path": "clusters/spectral_nn_k05_seed42.csv",
+      "size": 22011,
+      "sha256": "5f9f79cdaa293ef54116ff3e6d5c8e38da9082e5c5c8e6e6e56f3bab4f374bfd"
+    },
+    {
+      "path": "clusters/spectral_nn_k05_seed42.json",
+      "size": 905,
+      "sha256": "45a98b33e4501ac304a94d2f7dd1377e75d10c6fe3b3285750d8c6aecab397f9"
+    }
+  ],
+  "extra": {
+    "method": "spectral_nn_k05",
+    "seed": 42
+  }
+}

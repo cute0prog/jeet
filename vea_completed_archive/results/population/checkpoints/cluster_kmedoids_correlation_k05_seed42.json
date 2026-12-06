@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "stage": "cluster_kmedoids_correlation_k05_seed42",
+  "scientific_signature": "46aa3a1c424a9ae1def426079f3737155fa2e0e9e3489e9a3c591a34c39c2ffc",
+  "completed_utc": "2026-12-04T23:08:06.684298+00:00",
+  "files": [
+    {
+      "path": "clusters/kmedoids_correlation_k05_seed42.csv",
+      "size": 22011,
+      "sha256": "f582d6a4256efbb0d43e107c7f7652949a6b68ccd915615ea3bb05c68530f7c5"
+    },
+    {
+      "path": "clusters/kmedoids_correlation_k05_seed42.json",
+      "size": 1251,
+      "sha256": "0833dbad409b9bd6f70581583e638d2c68d8c820ba81a33f6b109c0dd519cf15"
+    }
+  ],
+  "extra": {
+    "method": "kmedoids_correlation_k05",
+    "seed": 42
+  }
+}

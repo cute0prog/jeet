@@ -1,0 +1,30 @@
+{
+  "sampler_version": "1.0.0",
+  "allocation_algorithm": "minimum_one_capped_highest_averages_v1",
+  "minimum_per_nonempty_stratum": 1,
+  "capacity_constraint": "quota_h <= population_N_h",
+  "allocation_priority": "N_h/(current_n_h+1), compared by integer cross-products",
+  "allocation_tie_break": "smaller primary_label",
+  "targets": [
+    300,
+    600
+  ],
+  "sampling_seed": 20261205,
+  "rng": "numpy.Generator(PCG64(SeedSequence([sampling_seed, primary_label])))",
+  "numpy_version": "1.26.4",
+  "id_order": "lexicographic exact-string order within each stratum",
+  "row_order": "lexicographic exact-string site_id order across eligible population",
+  "within_stratum_sampling": "one uniform random permutation; prefixes for all target sizes",
+  "inclusion_probability": "n_target_h / N_h",
+  "design_weight": "N_h / n_target_h; apply only to selected rows",
+  "population_size": 2835,
+  "stratum_count": 5,
+  "sample_id_sha256": {
+    "300": "6723ce429d24bd9e2d883fd77bb99325b438b26f2c508754850de21e79dbe59c",
+    "600": "06459b0ef8199afa2fa6662fec66d16923cf41064dbc939f768507476baaa1b6"
+  },
+  "sample_hash_encoding": "sorted selected ID list, compact ensure_ascii=False JSON, UTF-8",
+  "future_data_used": false,
+  "forecast_errors_used": false,
+  "claim_scope": "defined TRAIN-eligible VEA population; no national representativeness guarantee"
+}

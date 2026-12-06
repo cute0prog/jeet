@@ -1,0 +1,21 @@
+{
+  "status": "COMPLETE",
+  "job": {
+    "job_id": "nbeats__s777__c4__full_ft",
+    "model": "nbeats",
+    "seed": 777,
+    "method": "full_ft",
+    "cluster": 4,
+    "n_training_sites": 22
+  },
+  "experiment_signature": "a9aa28b88f0aba3898edb42ac71852600ddb5dc6222cd8a027f7d144b6d03a0c",
+  "seconds": 6.031000000424683,
+  "artifacts": [
+    {
+      "path": "predictions/RESERVED/nbeats__s777__c4__full_ft.npz",
+      "size": 192221,
+      "sha256": "70f25ea2ad6de8eb451cbbe380ee2f41d97f30bbffc08293c7b4f4466ea165c8"
+    }
+  ],
+  "finished_utc": "2026-12-06T00:56:57.725732+00:00"
+}

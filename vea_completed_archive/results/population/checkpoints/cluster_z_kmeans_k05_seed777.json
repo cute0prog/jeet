@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "stage": "cluster_z_kmeans_k05_seed777",
+  "scientific_signature": "46aa3a1c424a9ae1def426079f3737155fa2e0e9e3489e9a3c591a34c39c2ffc",
+  "completed_utc": "2026-12-04T23:08:05.437643+00:00",
+  "files": [
+    {
+      "path": "clusters/z_kmeans_k05_seed777.csv",
+      "size": 22011,
+      "sha256": "8e418e0ee5b94a314849602d3008ecf4f80b414bc02ce000380f279c84479fac"
+    },
+    {
+      "path": "clusters/z_kmeans_k05_seed777.json",
+      "size": 1006,
+      "sha256": "392f83bf79bed3cf915cfd5f4ffb42efc93d4250bc1673ba0516b2d4b764a3ad"
+    }
+  ],
+  "extra": {
+    "method": "z_kmeans_k05",
+    "seed": 777
+  }
+}

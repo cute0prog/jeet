@@ -1,0 +1,27 @@
+[23:07:05Z] VEA population v1.0.0 | action=run | workspace=D:\jeet_vea
+[23:07:07Z] Prior raw audit verified: VEA_AUDIT_20261204T145604Z_c5ebd235
+[23:07:07Z] Master verified: all=5359, manufacturing C=2839
+[23:07:12Z] Read 500/5359 load profiles; manufacturing processed=326
+[23:07:17Z] Read 1000/5359 load profiles; manufacturing processed=617
+[23:07:21Z] Read 1500/5359 load profiles; manufacturing processed=892
+[23:07:26Z] Read 2000/5359 load profiles; manufacturing processed=1184
+[23:07:31Z] Read 2500/5359 load profiles; manufacturing processed=1465
+[23:07:35Z] Read 3000/5359 load profiles; manufacturing processed=1685
+[23:07:38Z] Read 3500/5359 load profiles; manufacturing processed=1864
+[23:07:42Z] Read 4000/5359 load profiles; manufacturing processed=2104
+[23:07:47Z] Read 4500/5359 load profiles; manufacturing processed=2353
+[23:07:51Z] Read 5000/5359 load profiles; manufacturing processed=2621
+[23:07:57Z] TRAIN population: candidates=2839, eligible=2835, excluded=4
+[23:07:57Z] Clustering spectral_nn_k05, seed=42, n=2835, K=5
+[23:07:58Z] Clustering spectral_nn_k05, seed=123, n=2835, K=5
+[23:07:59Z] Clustering spectral_nn_k05, seed=777, n=2835, K=5
+[23:08:00Z] Selected representative spectral_nn_k05: seed=42, mean ARI=1.000000
+[23:08:00Z] Clustering z_kmeans_k05, seed=42, n=2835, K=5
+[23:08:02Z] Clustering z_kmeans_k05, seed=123, n=2835, K=5
+[23:08:03Z] Clustering z_kmeans_k05, seed=777, n=2835, K=5
+[23:08:05Z] Selected representative z_kmeans_k05: seed=42, mean ARI=0.986804
+[23:08:05Z] Clustering kmedoids_correlation_k05, seed=42, n=2835, K=5
+[23:08:06Z] Clustering kmedoids_correlation_k05, seed=123, n=2835, K=5
+[23:08:08Z] Clustering kmedoids_correlation_k05, seed=777, n=2835, K=5
+[23:08:09Z] Selected representative kmedoids_correlation_k05: seed=123, mean ARI=0.843748
+[23:08:09Z] Population completed; review=REVIEW_REQUIRED

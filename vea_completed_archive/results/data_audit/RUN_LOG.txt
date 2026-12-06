@@ -1,0 +1,38 @@
+[14:56:04Z] VEA raw data audit v1.2.0 | action=run | root=D:\jeet_vea
+[14:56:05Z] load: rows=1; read=0.6 MiB/925.1 MiB
+[14:56:10Z] load: rows=171; read=29.4 MiB/925.1 MiB
+[14:56:15Z] load: rows=336; read=57.0 MiB/925.1 MiB
+[14:56:20Z] load: rows=502; read=85.3 MiB/925.1 MiB
+[14:56:25Z] load: rows=661; read=112.6 MiB/925.1 MiB
+[14:56:30Z] load: rows=826; read=141.4 MiB/925.1 MiB
+[14:56:35Z] load: rows=992; read=169.3 MiB/925.1 MiB
+[14:56:40Z] load: rows=1165; read=199.0 MiB/925.1 MiB
+[14:56:45Z] load: rows=1330; read=227.7 MiB/925.1 MiB
+[14:56:50Z] load: rows=1499; read=257.8 MiB/925.1 MiB
+[14:56:55Z] load: rows=1673; read=288.6 MiB/925.1 MiB
+[14:57:00Z] load: rows=1839; read=317.6 MiB/925.1 MiB
+[14:57:05Z] load: rows=2006; read=347.4 MiB/925.1 MiB
+[14:57:10Z] load: rows=2174; read=376.5 MiB/925.1 MiB
+[14:57:15Z] load: rows=2341; read=405.9 MiB/925.1 MiB
+[14:57:20Z] load: rows=2511; read=434.7 MiB/925.1 MiB
+[14:57:25Z] load: rows=2676; read=463.1 MiB/925.1 MiB
+[14:57:30Z] load: rows=2847; read=491.1 MiB/925.1 MiB
+[14:57:35Z] load: rows=3006; read=518.9 MiB/925.1 MiB
+[14:57:40Z] load: rows=3162; read=546.3 MiB/925.1 MiB
+[14:57:45Z] load: rows=3324; read=574.7 MiB/925.1 MiB
+[14:57:50Z] load: rows=3483; read=601.8 MiB/925.1 MiB
+[14:57:55Z] load: rows=3641; read=629.3 MiB/925.1 MiB
+[14:58:00Z] load: rows=3802; read=657.8 MiB/925.1 MiB
+[14:58:05Z] load: rows=3958; read=684.7 MiB/925.1 MiB
+[14:58:10Z] load: rows=4113; read=710.9 MiB/925.1 MiB
+[14:58:15Z] load: rows=4266; read=736.9 MiB/925.1 MiB
+[14:58:20Z] load: rows=4419; read=764.0 MiB/925.1 MiB
+[14:58:25Z] load: rows=4578; read=791.5 MiB/925.1 MiB
+[14:58:30Z] load: rows=4731; read=818.0 MiB/925.1 MiB
+[14:58:35Z] load: rows=4892; read=845.1 MiB/925.1 MiB
+[14:58:40Z] load: rows=5061; read=873.5 MiB/925.1 MiB
+[14:58:45Z] load: rows=5221; read=901.6 MiB/925.1 MiB
+[14:58:50Z] load complete: rows=5359; unique IDs=5359
+[14:58:50Z] Hashing hlt_profiles_tabsep.csv (359.5 MiB)
+[14:58:51Z] Hashing load-profile-data.zip (282.9 MiB)
+[14:58:53Z] Audit completed; review=REVIEW_REQUIRED; elapsed=168.25s

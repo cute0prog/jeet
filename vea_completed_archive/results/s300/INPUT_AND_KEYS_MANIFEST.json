@@ -1,0 +1,49 @@
+{
+  "files": [
+    {
+      "path": "CONFIG_SNAPSHOT.json",
+      "size": 5245,
+      "sha256": "92d6722504245aff7a6b3f12470806f9af97a2bf8cc0a9e09816af8a3f440fe1"
+    },
+    {
+      "path": "DATA_PROVENANCE.json",
+      "size": 525,
+      "sha256": "bec355a50b68fcb916151380012efe2a1763e9c488182ff13893b3cc34e832ed"
+    },
+    {
+      "path": "QUALITY_SUPPORT.csv",
+      "size": 32370,
+      "sha256": "2db5fd850f9d434ab3cde865244d749e556b59add4173893297af66527869570"
+    },
+    {
+      "path": "keys/DEV_keys.npz",
+      "size": 2253,
+      "sha256": "28970396624f8d08d871efc016afb16072256bc03588905fb2174c10e83358dd"
+    },
+    {
+      "path": "keys/DEV_support.json",
+      "size": 607,
+      "sha256": "114f362e9d421e9d754bbfcb0ee6b7dd907dbe81512578d2d19e38f82f8601ab"
+    },
+    {
+      "path": "keys/MONITOR_keys.npz",
+      "size": 2171,
+      "sha256": "554752a4a91e9758d7e1c6d084a8bcc552a2fe5deb5c1b728c28acfdd546e300"
+    },
+    {
+      "path": "keys/MONITOR_support.json",
+      "size": 608,
+      "sha256": "b6990f51a1a28bec1200daf897c28fa177aff0df8e1f7cbdd559947f2b66c187"
+    },
+    {
+      "path": "keys/RESERVED_keys.npz",
+      "size": 2320,
+      "sha256": "b1cb20f16b6fcffe1de383c5acf2623c88ac9adb22f969a0c68f8ad3eb3ca738"
+    },
+    {
+      "path": "keys/RESERVED_support.json",
+      "size": 612,
+      "sha256": "575498533c426482baa06fc63dcb53c484411d868cf2e79c7b12d11f7ab29170"
+    }
+  ]
+}

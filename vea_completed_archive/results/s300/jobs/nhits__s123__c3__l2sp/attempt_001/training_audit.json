@@ -1,0 +1,90 @@
+{
+  "status": "COMPLETE",
+  "actual_steps": 1500,
+  "best_step": 700,
+  "best_monitor_mae": 137.95950317382812,
+  "max_steps": 4000,
+  "validation_checks": 15,
+  "history": [
+    {
+      "step": 100,
+      "monitor_mae_native": 138.82037353515625,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 200,
+      "monitor_mae_native": 138.5006103515625,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 300,
+      "monitor_mae_native": 138.8900146484375,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 400,
+      "monitor_mae_native": 138.84902954101562,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 500,
+      "monitor_mae_native": 141.13803100585938,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 600,
+      "monitor_mae_native": 139.9116973876953,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 700,
+      "monitor_mae_native": 137.95950317382812,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 800,
+      "monitor_mae_native": 138.63555908203125,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 900,
+      "monitor_mae_native": 140.4482879638672,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 1000,
+      "monitor_mae_native": 139.68356323242188,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 1100,
+      "monitor_mae_native": 139.96841430664062,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 1200,
+      "monitor_mae_native": 142.7801513671875,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 1300,
+      "monitor_mae_native": 140.90057373046875,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 1400,
+      "monitor_mae_native": 142.7041778564453,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 1500,
+      "monitor_mae_native": 139.25704956054688,
+      "learning_rate": 0.0002
+    }
+  ],
+  "native_initialization_content_sha256": "ca543326b0a872973118af0e5b56cc180b8c3330b7ada2613add6ccb710c62d7",
+  "elapsed_seconds": 91.3637680998072,
+  "stopping_reason": "EARLY_STOPPING",
+  "checkpoint_continuation_supported": false,
+  "interrupted_fit_policy": "RESTART_IN_NEW_ATTEMPT_WITH_ORIGINAL_INITIALIZATION"
+}

@@ -1,0 +1,11 @@
+﻿row_number,id,sector_group_id,sector_group,capacity_price_over_2500h_eur_per_kw,energy_price_over_2500h_eur_per_kwh,capacity_price_under_2500h_eur_per_kw,energy_price_under_2500h_eur_per_kwh,zip_code,grid_level
+2,0,B,Bergbau und Gewinnung von Steinen und Erden,94.6,0.006,14.67,0.0379,85,MS
+3,1,B,Bergbau und Gewinnung von Steinen und Erden,96.11,0.0052,9.92,0.0397,91,MS
+4,2,B,Bergbau und Gewinnung von Steinen und Erden,96.11,0.0052,9.92,0.0397,92,MS
+5,3,B,Bergbau und Gewinnung von Steinen und Erden,96.11,0.0052,9.92,0.0397,85,MS
+6,4,C,Verarbeitendes Gewerbe,101.04,0.0078,12.6,0.0432,30,MS
+7,5,C,Verarbeitendes Gewerbe,66.1,0.0086,11.48,0.030499999999999996,32,MS
+8,6,C,Verarbeitendes Gewerbe,77.88,0.0098,12.36,0.0361,35,MS
+9,7,C,Verarbeitendes Gewerbe,78.03,0.007500000000000001,14.4,0.032999999999999995,49,MS/NS
+10,8,C,Verarbeitendes Gewerbe,81.66,0.0063999999999999994,10.41,0.0349,49,MS
+11,9,C,Verarbeitendes Gewerbe,64.6,0.0015999999999999999,7.85,0.0243,46,

@@ -1,0 +1,69 @@
+{
+  "status": "GENERATED",
+  "models": [
+    "dlinear",
+    "nlinear",
+    "tide",
+    "tsmixer",
+    "itransformer",
+    "patchtst",
+    "nbeats",
+    "nhits"
+  ],
+  "figure1_rows": 24,
+  "figure2_rows": 24,
+  "full_quarter_hierarchical_severe_rates": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "tsmixer_nov_severe_count": 1,
+  "nhits_dec_negative_pct": 26.333333333333332,
+  "files": [
+    {
+      "name": "FIG01_RESERVED_L2SP_ACCURACY_RISK.pdf",
+      "size": 31034,
+      "sha256": "f46ae244ca3c39314f5e325124e1f49b7cc9f3d4adb6c600969d1cd4829a83c5"
+    },
+    {
+      "name": "FIG01_RESERVED_L2SP_ACCURACY_RISK.png",
+      "size": 429634,
+      "sha256": "87d2c88d0a8e6b8dfff1ef4884f44a4163f656862db6a217f14ba9b516764e9d"
+    },
+    {
+      "name": "FIG01_data.csv",
+      "size": 2714,
+      "sha256": "9d8554057903de253ef867ac33f1d52c41866fafbf9581e5cd238686262b18ee"
+    },
+    {
+      "name": "FIG02_RESERVED_L2SP_MONTHLY_RISK.pdf",
+      "size": 33860,
+      "sha256": "1e2d67449123b4556d46dbb461570eb1b34542e16b85fdf7a03d7df35f18ca23"
+    },
+    {
+      "name": "FIG02_RESERVED_L2SP_MONTHLY_RISK.png",
+      "size": 630559,
+      "sha256": "3be8a3039fe6a8efa9a945b3616578a54d6d9e4dd474d8027228a5a5f29c9a58"
+    },
+    {
+      "name": "FIG02_data.csv",
+      "size": 2250,
+      "sha256": "267003cad2f2f80c0e8062347dc6ac49bb9fe6482009db43274e96356ca8de26"
+    },
+    {
+      "name": "FIGURE_CAPTIONS_AND_PROVENANCE.md",
+      "size": 3244,
+      "sha256": "1edaf34cfd3334908d86a938914e5c8dd9fdb98aa65708206de11fd1bbaf5942"
+    },
+    {
+      "name": "make_figures.py",
+      "size": 12698,
+      "sha256": "b4e6b58beefabb5dbeab58ab2e377e892626af531c29471a9342fdad33658dc3"
+    }
+  ]
+}

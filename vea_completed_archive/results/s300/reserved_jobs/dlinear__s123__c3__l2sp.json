@@ -1,0 +1,21 @@
+{
+  "status": "COMPLETE",
+  "job": {
+    "job_id": "dlinear__s123__c3__l2sp",
+    "model": "dlinear",
+    "seed": 123,
+    "method": "l2sp",
+    "cluster": 3,
+    "n_training_sites": 74
+  },
+  "experiment_signature": "a9aa28b88f0aba3898edb42ac71852600ddb5dc6222cd8a027f7d144b6d03a0c",
+  "seconds": 4.296000000089407,
+  "artifacts": [
+    {
+      "path": "predictions/RESERVED/dlinear__s123__c3__l2sp.npz",
+      "size": 686925,
+      "sha256": "f3c9ffee65a96a3d6fffe95241f0bf82b72f90970c1c5a2abaa9cf0dedc827bc"
+    }
+  ],
+  "finished_utc": "2026-12-06T00:27:44.605563+00:00"
+}

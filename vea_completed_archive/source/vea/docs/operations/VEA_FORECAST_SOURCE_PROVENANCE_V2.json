@@ -1,0 +1,176 @@
+{
+  "schema": "JEET_VEA_FORECAST_SOURCE_PROVENANCE_V2",
+  "master_zip_sha256": "ae1d18d8da5d4eb8eb1a7a2feb5bf699ae8e0d5e9c3b94ce4d2471622a75021c",
+  "original_source_archive_sha256": "187a92e21b4d0b7a0fc7aa6a868a5d160f5eee20bba41a57c3e5aa418821fbfe",
+  "original_active_sources": [
+    {
+      "source_archive": "jeet_final_20260903_v2.zip",
+      "archive_member": "src/jeet_final/stage07_adaptive_global.py",
+      "sha256": "af3669c9fc5c708d0dd584da3f3ef13ea117b5abeea7f1addd71892857de8410",
+      "bytes": 58768
+    },
+    {
+      "source_archive": "jeet_final_20260903_v2.zip",
+      "archive_member": "stages/stage_08_training_worker.py",
+      "sha256": "a194e86c1663e3bb2dc9234006df78f25fe7e3ddfb08b3f27a7cbdb7b20d9f21",
+      "bytes": 56540
+    },
+    {
+      "source_archive": "jeet_final_20260903_v2.zip",
+      "archive_member": "src/jeet_final/stage08_adaptation_shrinkage.py",
+      "sha256": "0b01be4c7db58511cbde739c893f12adfb9d3ddceecf699aedf3b0948601114d",
+      "bytes": 40016
+    },
+    {
+      "source_archive": "jeet_final_20260903_v2.zip",
+      "archive_member": "config/stage07_adaptive_global.json",
+      "sha256": "edc8ec4008a89b41f7423ede8f563d84a3b815102c313054657290427afdbc86",
+      "bytes": 4931
+    },
+    {
+      "source_archive": "jeet_final_20260903_v2.zip",
+      "archive_member": "config/stage08_adaptation_shrinkage.json",
+      "sha256": "e185c1e7bf8a2320decc8a209794d10ab5d55e4482a66bd2a986b54a23687353",
+      "bytes": 18283
+    },
+    {
+      "source_archive": "jeet_final_20260903_v2.zip",
+      "archive_member": "config/stage11_final_2025_test_protocol.json",
+      "sha256": "969ddeaa9d3bcbc098f2385f91e0a59983f66eed22cf89660a57af0cc2de2f7a",
+      "bytes": 9633
+    }
+  ],
+  "module_notes": [
+    {
+      "schema": "VEA_BACKEND_SOURCE_REVIEW_V2",
+      "backend": "vea_forecast_backend_v2.py",
+      "original_source_files": [
+        {
+          "path_in_original_zip": "src/jeet_final/stage07_adaptive_global.py",
+          "bytes": 58768,
+          "sha256": "af3669c9fc5c708d0dd584da3f3ef13ea117b5abeea7f1addd71892857de8410"
+        },
+        {
+          "path_in_original_zip": "stages/stage_08_training_worker.py",
+          "bytes": 56540,
+          "sha256": "a194e86c1663e3bb2dc9234006df78f25fe7e3ddfb08b3f27a7cbdb7b20d9f21"
+        },
+        {
+          "path_in_original_zip": "config/stage07_adaptive_global.json",
+          "bytes": 4931,
+          "sha256": "edc8ec4008a89b41f7423ede8f563d84a3b815102c313054657290427afdbc86"
+        },
+        {
+          "path_in_original_zip": "config/stage08_adaptation_shrinkage.json",
+          "bytes": 18283,
+          "sha256": "e185c1e7bf8a2320decc8a209794d10ab5d55e4482a66bd2a986b54a23687353"
+        }
+      ],
+      "policies": {
+        "architectures": "active stage07_adaptive_global.build_model; frozen H=168 external override",
+        "loss": "native MAE; native window robust scaler with causal insample statistics and inverse",
+        "global_monitor": "val_check200 patience6",
+        "local_monitor": "val_check100 patience8 common across scratch/full_ft/l2sp",
+        "schedule": "StepLR2500 gamma0.5 constant across caps",
+        "transfer": "strict name/shape for non-series-dependent; partial TSMixer/iTransformer >=0.5 target trainable numel; incompatible FT/L2 fall back to already computed Global outputs without local success",
+        "l2sp": "mean across parameter tensors of mean square displacement/(mean anchor energy+1e-8); compatible anchored trainable parameters only",
+        "prediction": "public NeuralForecast.predict(df=explicit one-origin raw-kW observed history); no future targets; exact requested ID/time output; all origins use complete-panel history condition defined upstream",
+        "best_restore": "finite MONITOR best saved then loaded strictly before final model_state export",
+        "resume": "completed artifacts reusable after root integrity checks; interrupted fit preserved then fresh attempt from original initialization; never described as full training-state continuation",
+        "checkpoint_default": "Lightning default checkpoints disabled to avoid writes outside attempt; audited weights stored in attempt only",
+        "initialization_proof": "Device-independent state content hash before native NF call and in on_fit_start must match. Native use_init_models=False explicit.",
+        "runtime_sources": "Actual installed NF core/base_model/scalers and model .py identities recorded at runtime."
+      },
+      "validation": {
+        "host_python": "3.12.16",
+        "host_tests": 6,
+        "host_test_status": "PASS",
+        "host_torch_available": false,
+        "host_neuralforecast_available": false,
+        "host_native_training_executed": false,
+        "attempted_runtime_install": "torch2.5.1 CPU/default pip indexes had no available versions under network restrictions; no user environment modified",
+        "windows_native_selftest": "self_test(outdir,device) actual11tiny fits:8globals plusDLinearScratch/FT/L2; data explicitly SYNTHETIC and never scientific VEA outputs; all8save/reload/predict/equality checks",
+        "not_claimed": [
+          "Windows PowerShell execution",
+          "GTX1080 native learning",
+          "actual VEA raw or full array execution",
+          "partial-job exact continuation"
+        ],
+        "native_runtime_selftest_additional": "Exact tensor-normalized L2-SP penalty and analytic gradients on unequal tensor sizes; anchor tensors remain outside state_dict. DLinear raw-history affine transformation checks native kW inverse and all-zero history finite forecast."
+      },
+      "official_api_reference": {
+        "url": "https://nixtlaverse.nixtla.io/neuralforecast/core.html",
+        "scope": "public fit(val_size),predict(df); current documentation, not proof of pinned3.1.9 execution"
+      }
+    },
+    {
+      "schema": "VEA_V2_SCIENCE_SOURCE_NOTES",
+      "data_results_generated": false,
+      "sources": [
+        {
+          "source_path": "src/jeet_final/stage08_adaptation_shrinkage.py",
+          "sha256": "0b01be4c7db58511cbde739c893f12adfb9d3ddceecf699aedf3b0948601114d",
+          "bytes": 40016
+        },
+        {
+          "source_path": "stages/stage_08_adaptation_shrinkage.py",
+          "sha256": "cd88daa5f2bb64e43f1fed4929e20292618cf19d118c892ac1ad2fe320695605",
+          "bytes": 34693
+        },
+        {
+          "source_path": "stages/stage_08_postprocess_worker.py",
+          "sha256": "abd35bb11181a5706259192dc00c2199e23f97228502621c95c7a24e39b9106b",
+          "bytes": 25405
+        },
+        {
+          "source_path": "src/jeet_final/stage12_final_2025_test.py",
+          "sha256": "a93f5d7e0d56c5997c96043d91e4815e06f3d3fc20da8ac9c8325ffa4feb99e9",
+          "bytes": 43209
+        }
+      ],
+      "fixed_lambda": "One shared value per model/method/cluster. Each seed pools all valid common target rows. Average the seed MAEs equally, select the smallest lambda within best*1.001. At best 0 only exact-zero candidates qualify.",
+      "hierarchy_gain_source": "Fixed-shrunk prediction at shared lambda_fixed, not raw adapted predictions.",
+      "hierarchy": "Finite gain seeds only; frequency mean(gain>0), actual local n/(n+75), std ddof=1 if >1 finite seed else0, stability 1/(1+sd/(abs(mean)+.1)), Python round(raw/.05)*.05 then clip.",
+      "empty_gain_branch": "lambda0, frequency0,size0,stability0; mean/sd None (original nan represented JSON-safely).",
+      "site_aggregation": "Stage12 site metrics, same-site seed metric means, then gain from mean Global and method MAE. The external contract extends zero-Global case to None with count, rather than original Stage12 hard failure.",
+      "calibration_vs_reporting": "Calibration pooled targets exactly preserves original Stage08; report uses site-first aggregation. These are intentionally distinct.",
+      "quality_and_model_failure": "Nonfinite model prediction on a common key yields failure metric, never drop favorable subset. Missing seed/method means summary NOT_COMPLETE. Explicit global fallback predictions carry separate flag and are not a local fit.",
+      "panel_history": "Fixed-n_series multivariate models require valid histories for all panel channels. Root adapter applies a common panel-history gate to all models/methods and separately reports base individual quality and extra exclusions. Synthetic exact timing test: one site with invalid hours Oct22 18/19/21 removes8 own base windows and599*7 additional site-origins in600-channel panel.",
+      "api": {
+        "calibrate_cluster": "(y, global_by_seed, local_by_seed, valid, n_training_sites, *, expected_seeds, model, method, cluster, technical=False) -> dict",
+        "metrics_by_site": "(y,pred,valid,site_ids,origins,*,seed,model,method,clusters,weights,split,prediction_status=TRAINED,include_months=True) -> list of dict",
+        "summarize_site_seed_rows": "(rows,*,expected_seeds,expected_site_ids,expected_methods,expected_models=None) -> dict of site_seed_means/summaries/seed_summaries",
+        "shape": "All predictions and y: [origin,site,horizon], validity [origin,site]. origins are first target hour timestamps; kW inputs already inverse-scaled."
+      },
+      "tests": "14 science +8 data/time +9 synthetic orchestration controls,31 PASS; no actual VEA training.",
+      "key_hash": "ID length+UTF8, nominal origin int64 hour axis, horizon length, active target boolean bits; no per-target Python timestamp strings. Hash independent of predictions and model-failure masks."
+    }
+  ],
+  "original_artifacts_modified": false,
+  "approved_population_signature": "46aa3a1c424a9ae1def426079f3737155fa2e0e9e3489e9a3c591a34c39c2ffc",
+  "intentional_external_design": [
+    "VEA nominal2016 kW hourly instead of KEPCO data",
+    "H168 D24 stride24",
+    "frozen sample S300/S600 instead of all2835",
+    "8 models 3seeds main",
+    "strict observation mask with explicit common full-panel history condition",
+    "conservative per-model GPU batch settings shared within local methods",
+    "completed-job reuse and preserved new-attempt restart; no exact in-flight optimizer continuation",
+    "public one-origin NF prediction with exactID/time mapping",
+    "no default or implicit RESERVED prediction"
+  ],
+  "additional_native_runtime_dependencies": false,
+  "runtime_version_policy": "existing Torch2.5.1 family,NF3.1.9,PL2.5.6; no automatic package changes",
+  "online_primary_references": [
+    {
+      "url": "https://github.com/Nixtla/neuralforecast/releases/tag/v3.1.9",
+      "use": "release/version identity; release listing checked"
+    },
+    {
+      "url": "https://nixtlaverse.nixtla.io/neuralforecast/models.dlinear.html",
+      "use": "current public API definition; not a claim that pinned installed source was executed on host"
+    }
+  ],
+  "actual_native_training_on_build_host": false,
+  "actual_VEA_prediction_results_in_package": false
+}

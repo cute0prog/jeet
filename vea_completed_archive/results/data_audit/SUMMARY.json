@@ -1,0 +1,289 @@
+{
+  "schema_version": 1,
+  "audit_version": "1.2.0",
+  "run_id": "VEA_AUDIT_20261204T145604Z_c5ebd235",
+  "started_utc": "2026-12-04T14:56:04.932121+00:00",
+  "action": "run",
+  "status": "COMPLETE",
+  "workspace": "D:\\jeet_vea",
+  "input_directory": "D:\\jeet_vea\\vea\\inputs\\load-profile-data",
+  "primary_filename": "load_profiles_tabsep.csv",
+  "source_references": {
+    "record_v1_0": "https://zenodo.org/records/13734730",
+    "record_v1_0_1": "https://zenodo.org/records/13910298",
+    "readme": "https://zenodo.org/records/13734730/files/Readme.md?download=1",
+    "metadata": "https://zenodo.org/records/13734730/files/master_data.metadata.json?download=1",
+    "v1_0_1_change": "Provide integrated zip file."
+  },
+  "raw_input_modified_by_audit": false,
+  "cohort_eligibility": "NOT_EVALUATED",
+  "statistics_scope": "full available raw period; not a train-only cohort selection rule",
+  "forecasting_or_clustering": false,
+  "time_axis": {
+    "representation": "nominal interval index",
+    "year": 2016,
+    "expected_intervals": 35136,
+    "interval_minutes": 15,
+    "nominal_start": "2016-01-01T00:00:00",
+    "nominal_end_exclusive": "2017-01-01T00:00:00",
+    "timezone": "UNRESOLVED",
+    "dst_interpretation": "NOT_ASSUMED",
+    "timestamp_columns_present": false
+  },
+  "numpy_version": "1.26.4",
+  "provenance": {
+    "python": "3.10.10 (tags/v3.10.10:aad5f6a, Feb  7 2023, 17:20:36) [MSC v.1929 64 bit (AMD64)]",
+    "python_executable": "C:\\Users\\jjunnie\\JEET_VEA\\.venv_paper310\\Scripts\\python.exe",
+    "engine_sha256": "a5101c87b36bdec62619bd2ccb64ce706bc28323c52fd2c2bfdc3fcd44abffae",
+    "config_sha256": "d1e4cf8cf95fb7bab62784db299d17dba3ef2beca5807654ea51e6d26da091b1",
+    "config": {
+      "schema_version": 1,
+      "audit_version": "1.2.0",
+      "input_relative_dir": "vea/inputs/load-profile-data",
+      "expected_time_columns": 35136,
+      "expected_site_rows": 5359,
+      "year": 2016,
+      "interval_minutes": 15,
+      "sample_rows": 3,
+      "max_issue_examples": 2000,
+      "official_v1_0_md5": {
+        "load_profiles_tabsep.csv": "0289773334b5d5cbe186e4d0b8e7aeb2",
+        "master_data_tabsep.csv": "9f034b9cd48ee299f7d836ad117ba062",
+        "master_data.metadata.json": "9049936108869beba5c6b70affec6f35",
+        "Readme.md": "ce1d6d4f6ad70b0db5f67c49cbd5c7ca",
+        "hlt_profiles_tabsep.csv": "a4a351d34a7c0351e6f1fe3963b2bfed",
+        "License.txt": "4092e8c332fd0978c8aa8bc2aeab1785"
+      },
+      "official_v1_0_1_zip_md5": "cfbba2106a25304adfd4296997e64cb5",
+      "source_references": {
+        "record_v1_0": "https://zenodo.org/records/13734730",
+        "record_v1_0_1": "https://zenodo.org/records/13910298",
+        "readme": "https://zenodo.org/records/13734730/files/Readme.md?download=1",
+        "metadata": "https://zenodo.org/records/13734730/files/master_data.metadata.json?download=1",
+        "v1_0_1_change": "Provide integrated zip file."
+      },
+      "policy": {
+        "primary_load_filename": "load_profiles_tabsep.csv",
+        "glob_load_csv_files": false,
+        "raw_input_write": false,
+        "timezone": "UNRESOLVED_NOMINAL_INTERVAL_INDEX_ONLY",
+        "unit_reference": "kW",
+        "entity_reference": "industrial/commercial site or grid connection profile; not necessarily a unique company",
+        "cohort_eligibility": "NOT_EVALUATED; full-year descriptive statistics are not a train-only selection rule",
+        "forecasting_or_clustering": false,
+        "trailing_empty_column_handling": "Accept only declared exact-empty header fields after the complete ordered time axis; omit supplied trailing cells only when each is exact-empty; preserve all time-axis cells and original file bytes."
+      }
+    },
+    "git_commit": "4bca904cf17c1de9751d89ac1471c328cc540b35",
+    "git_dirty": true
+  },
+  "unit": {
+    "raw_load_unit": "kW",
+    "status": "LOCAL_README_DECLARATION_CONFIRMED",
+    "load_section_evidence": "Float values with decimal point \".\" (english representation) and unit of the quarterhourly load values is kilowatt (kW).",
+    "source_file": "documentation/Readme.md",
+    "metadata_tariff_units_are_not_load_units": true,
+    "interval_minutes": 15,
+    "derived_energy_formula": "sum(interval kW) * 0.25 h",
+    "power_conversion_applied_to_input": false,
+    "timezone": "UNRESOLVED",
+    "spatial_resolution_reference": "single grid connection points",
+    "source_references": {
+      "record_v1_0": "https://zenodo.org/records/13734730",
+      "record_v1_0_1": "https://zenodo.org/records/13910298",
+      "readme": "https://zenodo.org/records/13734730/files/Readme.md?download=1",
+      "metadata": "https://zenodo.org/records/13734730/files/master_data.metadata.json?download=1",
+      "v1_0_1_change": "Provide integrated zip file."
+    }
+  },
+  "metadata": {
+    "rows": 5359,
+    "unique_ids": 5359,
+    "empty_id_rows": 0,
+    "duplicate_ids_count": 0,
+    "duplicate_id_excess": 0,
+    "header": [
+      "Id",
+      "Sector_group_id",
+      "Sector_group",
+      "Capacity_price_over_2500h_EUR_per_kW",
+      "Energy_price_over_2500h_EUR_per_kWh",
+      "Capacity_price_under_2500h_EUR_per_kW",
+      "Energy_price_under_2500h_EUR_per_kWh",
+      "Zip_code",
+      "Grid_level"
+    ],
+    "encoding": "utf-8-sig",
+    "id_and_zip_code_read_as": "strings",
+    "missing_by_column": {
+      "id": 0,
+      "sector_group_id": 68,
+      "sector_group": 68,
+      "capacity_price_over_2500h_eur_per_kw": 0,
+      "energy_price_over_2500h_eur_per_kwh": 0,
+      "capacity_price_under_2500h_eur_per_kw": 0,
+      "energy_price_under_2500h_eur_per_kwh": 0,
+      "zip_code": 0,
+      "grid_level": 120
+    }
+  },
+  "primary": {
+    "mode": "full",
+    "rows": 5359,
+    "unique_ids": 5359,
+    "empty_id_rows": 0,
+    "duplicate_ids_count": 0,
+    "duplicate_id_excess": 0,
+    "bad_width_rows": 0,
+    "value_counts": {
+      "finite": 188293824,
+      "missing": 0,
+      "invalid": 0,
+      "infinite": 0,
+      "negative": 2494,
+      "zero": 3254052
+    },
+    "absent_values_due_to_short_rows": 0,
+    "extra_values_due_to_long_rows": 0,
+    "full_grid_finite_rows": 5359,
+    "nonnegative_nonconstant_full_grid_rows": 5352,
+    "duplicate_finite_profile_groups": 0,
+    "profile_equality_scope": "complete finite numeric profiles; -0.0 canonicalized to 0.0; no automatic deduplication"
+  },
+  "hlt": {
+    "mode": "header_and_sample",
+    "full_binary_and_id_validation": "NOT_RUN"
+  },
+  "alignment": {
+    "load_ids_without_master": 0,
+    "master_ids_without_load": 0,
+    "load_ids_with_unique_master": 5359
+  },
+  "sector_C": {
+    "sector_group_id": "C",
+    "sector_labels": "Verarbeitendes Gewerbe",
+    "metadata_rows": 2839,
+    "metadata_unique_ids": 2839,
+    "unique_load_ids_with_unique_metadata": 2839,
+    "load_rows_with_unique_metadata": 2839
+  },
+  "entity_count_caution": "Counts are site/grid-connection profile IDs; unique legal-company count is not established.",
+  "data_review": "REVIEW_REQUIRED",
+  "issue_counts": {
+    "MASTER_MISSING_SECTOR": 68,
+    "TRAILING_EMPTY_HEADER_COLUMNS": 2,
+    "LOAD_NEGATIVE": 6,
+    "LOAD_ALL_ZERO": 1
+  },
+  "column_normalization": {
+    "load_profiles_tabsep.csv": {
+      "physical_columns": 35138,
+      "logical_columns": 35137,
+      "logical_time_columns": 35136,
+      "ignored_trailing_columns": 1,
+      "row_normalization": {
+        "checked_rows": 5359,
+        "rows_with_empty_trailing_cells_removed": 0,
+        "empty_trailing_cells_removed": 0,
+        "rows_without_declared_trailing_cells": 5359,
+        "rows_with_partial_declared_trailing_cells": 0,
+        "short_core_rows": 0,
+        "legacy_overlong_rows_without_trailing_header": 0,
+        "rejected_nonempty_trailing_rows": 0,
+        "rejected_excess_columns_rows": 0
+      }
+    },
+    "hlt_profiles_tabsep.csv": {
+      "physical_columns": 35138,
+      "logical_columns": 35137,
+      "logical_time_columns": 35136,
+      "ignored_trailing_columns": 1,
+      "row_normalization": {
+        "checked_rows": 3,
+        "rows_with_empty_trailing_cells_removed": 0,
+        "empty_trailing_cells_removed": 0,
+        "rows_without_declared_trailing_cells": 3,
+        "rows_with_partial_declared_trailing_cells": 0,
+        "short_core_rows": 0,
+        "legacy_overlong_rows_without_trailing_header": 0,
+        "rejected_nonempty_trailing_rows": 0,
+        "rejected_excess_columns_rows": 0
+      }
+    }
+  },
+  "issue_examples_written": 77,
+  "issue_examples_truncated": false,
+  "finished_utc": "2026-12-04T14:58:53.172683+00:00",
+  "elapsed_seconds": 168.25,
+  "file_hashes": {
+    "vea/inputs/load-profile-data/Readme.md": {
+      "size": 3537,
+      "sha256": "2564fa4b742f0173b865ea432463cee3c9e4dcd045183c8abb7e7fc8fce5546a",
+      "md5": "ce1d6d4f6ad70b0db5f67c49cbd5c7ca",
+      "reference": "Zenodo v1.0 individual file",
+      "expected_md5": "ce1d6d4f6ad70b0db5f67c49cbd5c7ca",
+      "reference_match": "MATCH"
+    },
+    "vea/inputs/load-profile-data/master_data.metadata.json": {
+      "size": 6779,
+      "sha256": "8789f5fe7a8c0f5b04ac63e3383e5f736c545a818a2b0541ae0e6df7cadb353d",
+      "md5": "9049936108869beba5c6b70affec6f35",
+      "reference": "Zenodo v1.0 individual file",
+      "expected_md5": "9049936108869beba5c6b70affec6f35",
+      "reference_match": "MATCH"
+    },
+    "vea/inputs/load-profile-data/License.txt": {
+      "size": 14842,
+      "sha256": "9a78e7f22742dde9f66ae235ec793ba2212019dc4d0ced75c4da09ced0b35fb2",
+      "md5": "4092e8c332fd0978c8aa8bc2aeab1785",
+      "reference": "Zenodo v1.0 individual file",
+      "expected_md5": "4092e8c332fd0978c8aa8bc2aeab1785",
+      "reference_match": "MATCH"
+    },
+    "vea/inputs/load-profile-data/master_data_tabsep.csv": {
+      "size": 437761,
+      "sha256": "72dd993fc4284ca868d679d36fa8d48388ff708bb7121e44cc7fd5e833b19255",
+      "md5": "9f034b9cd48ee299f7d836ad117ba062",
+      "reference": "Zenodo v1.0 individual file",
+      "expected_md5": "9f034b9cd48ee299f7d836ad117ba062",
+      "reference_match": "MATCH"
+    },
+    "vea/inputs/load-profile-data/load_profiles_tabsep.csv": {
+      "size": 970052430,
+      "sha256": "561e6ac17fb517eb4767d1e75f505ec106f0553b16d0916a4d2f707cb1c60719",
+      "md5": "0289773334b5d5cbe186e4d0b8e7aeb2",
+      "reference": "Zenodo v1.0 individual file",
+      "expected_md5": "0289773334b5d5cbe186e4d0b8e7aeb2",
+      "reference_match": "MATCH"
+    },
+    "vea/inputs/load-profile-data/hlt_profiles_tabsep.csv": {
+      "size": 376954075,
+      "sha256": "03de054427a67f8db0c1e635f2608383bad23818149b55c6123172dd20a682b4",
+      "md5": "a4a351d34a7c0351e6f1fe3963b2bfed",
+      "reference": "Zenodo v1.0 individual file",
+      "expected_md5": "a4a351d34a7c0351e6f1fe3963b2bfed",
+      "reference_match": "MATCH"
+    },
+    "vea/inputs/load-profile-data.zip": {
+      "size": 296621224,
+      "sha256": "15ac659399305e359f6534e76b044010aae954ba43c4f6e5c4209be9625e3035",
+      "md5": "cfbba2106a25304adfd4296997e64cb5",
+      "reference": "Zenodo v1.0.1 integrated archive",
+      "expected_md5": "cfbba2106a25304adfd4296997e64cb5",
+      "reference_match": "MATCH"
+    }
+  },
+  "auxiliary_files_excluded_from_load_rows": [
+    "vea/inputs/load-profile-data/load_profiles_tabsep_split.zip",
+    "vea/inputs/load-profile-data/part_001.csv",
+    "vea/inputs/load-profile-data/part_002.csv",
+    "vea/inputs/load-profile-data/part_003.csv",
+    "vea/inputs/load-profile-data/part_004.csv",
+    "vea/inputs/load-profile-data/part_005.csv",
+    "vea/inputs/load-profile-data/part_006.csv",
+    "vea/inputs/load-profile-data/part_007.csv",
+    "vea/inputs/load-profile-data/part_008.csv",
+    "vea/inputs/load-profile-data/part_009.csv",
+    "vea/inputs/load-profile-data/part_010.csv"
+  ]
+}

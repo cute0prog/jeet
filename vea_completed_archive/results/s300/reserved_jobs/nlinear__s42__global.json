@@ -1,0 +1,21 @@
+{
+  "status": "COMPLETE",
+  "job": {
+    "job_id": "nlinear__s42__global",
+    "model": "nlinear",
+    "seed": 42,
+    "method": "global",
+    "cluster": null,
+    "n_training_sites": 300
+  },
+  "experiment_signature": "a9aa28b88f0aba3898edb42ac71852600ddb5dc6222cd8a027f7d144b6d03a0c",
+  "seconds": 10.296999999321997,
+  "artifacts": [
+    {
+      "path": "predictions/RESERVED/nlinear__s42__global.npz",
+      "size": 2826800,
+      "sha256": "588c0e5d51ddd2035a1cfdf43e90ee4c4fc6a371f2faef828fc36358085bb0fe"
+    }
+  ],
+  "finished_utc": "2026-12-06T00:29:16.958235+00:00"
+}

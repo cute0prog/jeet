@@ -1,0 +1,21 @@
+{
+  "status": "COMPLETE",
+  "job": {
+    "job_id": "dlinear__s42__c3__scratch",
+    "model": "dlinear",
+    "seed": 42,
+    "method": "scratch",
+    "cluster": 3,
+    "n_training_sites": 74
+  },
+  "experiment_signature": "a9aa28b88f0aba3898edb42ac71852600ddb5dc6222cd8a027f7d144b6d03a0c",
+  "seconds": 4.360000000335276,
+  "artifacts": [
+    {
+      "path": "predictions/RESERVED/dlinear__s42__c3__scratch.npz",
+      "size": 686425,
+      "sha256": "f9eab29506ec65e07b36694814cd84cceef5137fa431aad408661d6b7f854320"
+    }
+  ],
+  "finished_utc": "2026-12-06T00:26:21.840592+00:00"
+}

@@ -1,0 +1,204 @@
+{
+  "load_profiles_tabsep.csv": {
+    "columns": 35138,
+    "time_columns": 35136,
+    "physical_columns": 35138,
+    "physical_value_columns": 35137,
+    "logical_columns": 35137,
+    "logical_time_columns": 35136,
+    "first_columns": [
+      "id",
+      "time0",
+      "time1",
+      "time2",
+      "time3",
+      "time4",
+      "time5",
+      "time6"
+    ],
+    "last_columns": [
+      "time35129",
+      "time35130",
+      "time35131",
+      "time35132",
+      "time35133",
+      "time35134",
+      "time35135",
+      ""
+    ],
+    "logical_first_columns": [
+      "id",
+      "time0",
+      "time1",
+      "time2",
+      "time3",
+      "time4",
+      "time5",
+      "time6"
+    ],
+    "logical_last_columns": [
+      "time35128",
+      "time35129",
+      "time35130",
+      "time35131",
+      "time35132",
+      "time35133",
+      "time35134",
+      "time35135"
+    ],
+    "ignored_trailing_columns": 1,
+    "ignored_trailing_column_positions_0based": [
+      35137
+    ],
+    "trailing_column_policy": "exact-empty unnamed columns after the complete id/time core only; each present data cell must also be exactly empty",
+    "row_normalization": {
+      "checked_rows": 5359,
+      "rows_with_empty_trailing_cells_removed": 0,
+      "empty_trailing_cells_removed": 0,
+      "rows_without_declared_trailing_cells": 5359,
+      "rows_with_partial_declared_trailing_cells": 0,
+      "short_core_rows": 0,
+      "legacy_overlong_rows_without_trailing_header": 0,
+      "rejected_nonempty_trailing_rows": 0,
+      "rejected_excess_columns_rows": 0
+    },
+    "expected_time_columns": 35136,
+    "ordered_contiguous_time_indices": true,
+    "duplicate_time_indices": 0,
+    "missing_time_indices_first_30": [],
+    "unexpected_time_indices_first_30": [],
+    "unrecognized_columns_first_30": [],
+    "schema_valid": true
+  },
+  "hlt_profiles_tabsep.csv": {
+    "columns": 35138,
+    "time_columns": 35136,
+    "physical_columns": 35138,
+    "physical_value_columns": 35137,
+    "logical_columns": 35137,
+    "logical_time_columns": 35136,
+    "first_columns": [
+      "id",
+      "time0",
+      "time1",
+      "time2",
+      "time3",
+      "time4",
+      "time5",
+      "time6"
+    ],
+    "last_columns": [
+      "time35129",
+      "time35130",
+      "time35131",
+      "time35132",
+      "time35133",
+      "time35134",
+      "time35135",
+      ""
+    ],
+    "logical_first_columns": [
+      "id",
+      "time0",
+      "time1",
+      "time2",
+      "time3",
+      "time4",
+      "time5",
+      "time6"
+    ],
+    "logical_last_columns": [
+      "time35128",
+      "time35129",
+      "time35130",
+      "time35131",
+      "time35132",
+      "time35133",
+      "time35134",
+      "time35135"
+    ],
+    "ignored_trailing_columns": 1,
+    "ignored_trailing_column_positions_0based": [
+      35137
+    ],
+    "trailing_column_policy": "exact-empty unnamed columns after the complete id/time core only; each present data cell must also be exactly empty",
+    "row_normalization": {
+      "checked_rows": 3,
+      "rows_with_empty_trailing_cells_removed": 0,
+      "empty_trailing_cells_removed": 0,
+      "rows_without_declared_trailing_cells": 3,
+      "rows_with_partial_declared_trailing_cells": 0,
+      "short_core_rows": 0,
+      "legacy_overlong_rows_without_trailing_header": 0,
+      "rejected_nonempty_trailing_rows": 0,
+      "rejected_excess_columns_rows": 0
+    },
+    "expected_time_columns": 35136,
+    "ordered_contiguous_time_indices": true,
+    "duplicate_time_indices": 0,
+    "missing_time_indices_first_30": [],
+    "unexpected_time_indices_first_30": [],
+    "unrecognized_columns_first_30": [],
+    "schema_valid": true,
+    "sampled_rows": [
+      {
+        "site_id": "0",
+        "columns": 35137,
+        "logical_columns": 35137,
+        "ignored_trailing_cells": 0,
+        "first_values": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "last_values": [
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "site_id": "1",
+        "columns": 35137,
+        "logical_columns": 35137,
+        "ignored_trailing_cells": 0,
+        "first_values": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "last_values": [
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "site_id": "2",
+        "columns": 35137,
+        "logical_columns": 35137,
+        "ignored_trailing_cells": 0,
+        "first_values": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "last_values": [
+          "0",
+          "0",
+          "0"
+        ]
+      }
+    ],
+    "sample_only": true
+  }
+}

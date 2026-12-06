@@ -1,0 +1,200 @@
+{
+ "@id": null,
+ "name": "vea_industrial_site_master_data",
+ "title": "VEA industrial site master data",
+ "review": {
+  "path": null,
+  "badge": null
+ },
+ "context": {
+  "contact": "@PHTiem",
+  "grantNo": null,
+  "homepage": "https://doi.org/10.1016/j.enconman.2020.112539",
+  "sourceCode": null,
+  "documentation": null,
+  "fundingAgency": "VEA Bundesverband der Energie-Abnehmer e. V.",
+  "publisherLogo": "https://www.offis.de/typo3conf/ext/offis/Resources/Public/Images/logo-offis.svg",
+  "fundingAgencyLogo": "https://www.vea.de/typo3conf/ext/ifab_sitepackage_extend/Resources/Public/Dist/website/images/logo.svg"
+ },
+ "sources": [],
+ "spatial": {
+  "extent": "Germany",
+  "location": "See zip_code column in the data.",
+  "resolution": "single grid connection points"
+ },
+ "subject": [
+  {
+   "name": "industry sector",
+   "path": "http://openenergy-platform.org/ontology/oeo/OEO_00000227"
+  },
+  {
+   "name": "commercial sector",
+   "path": "http://openenergy-platform.org/ontology/oeo/OEO_00000405"
+  },
+  {
+   "name": "energy demand sector",
+   "path": "http://openenergy-platform.org/ontology/oeo/OEO_00000128"
+  },
+  {
+   "name": "location of",
+   "path": "http://purl.obolibrary.org/obo/RO_0001015"
+  },
+  {
+   "name": "monetary price",
+   "path": "http://openenergy-platform.org/ontology/oeo/OEO_00040003"
+  },
+  {
+   "name": "site",
+   "path": "http://purl.obolibrary.org/obo/BFO_0000029"
+  },
+  {
+   "name": "institution",
+   "path": "http://openenergy-platform.org/ontology/oeo/OEO_00000238"
+  }
+ ],
+ "@context": "https://github.com/OpenEnergyPlatform/oemetadata/blob/develop/metadata/latest/metadata_key_description.md",
+ "_comment": {
+  "null": "If not applicable use: null",
+  "todo": "If a value is not yet available, use: todo",
+  "dates": "Dates and time must follow the ISO8601 including time zone (YYYY-MM-DD or YYYY-MM-DDThh:mm:ss±hh)",
+  "units": "Use a space between numbers and units (100 m)",
+  "review": "Following the OEP Data Review (https://github.com/OpenEnergyPlatform/data-preprocessing/blob/master/data-review/manual/review_manual.md)",
+  "licenses": "License name must follow the SPDX License List (https://spdx.org/licenses/)",
+  "metadata": "Metadata documentation and explanation (https://github.com/OpenEnergyPlatform/oemetadata)",
+  "languages": "Languages must follow the IETF (BCP47) format (en-GB, en-US, de-DE)"
+ },
+ "keywords": [
+  "industrial companies",
+  "energy consumers",
+  "grid fee",
+  "zip code",
+  "grid level"
+ ],
+ "language": [
+  "en-US",
+  "de-DE"
+ ],
+ "licenses": [
+  {
+   "name": "CC-BY-4.0",
+   "path": "https://spdx.org/licenses/CC-BY-4.0.html",
+   "title": "Creative Commons Attribution 4.0 International",
+   "attribution": "VEA Bundesverband der Energie-Abnehmer e. V.",
+   "instruction": "You must give credit to the original author of the work, including a URI or hyperlink to the work, this Public license and a copyright notice. See for further information: https://www.tldrlegal.com/license/creative-commons-attribution-4-0-international-cc-by-4"
+  }
+ ],
+ "temporal": {
+  "timeseries": [],
+  "referenceDate": "2016-01-01"
+ },
+ "resources": [
+  {
+   "name": "vea_industrial_site_master_data",
+   "path": null,
+   "format": null,
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "type": "bigint",
+      "unit": "null",
+      "isAbout": [],
+      "description": "Id used for each industrial site demand data. It is used unifiedly for the master, load and high load times data.",
+      "valueReference": []
+     },
+     {
+      "name": "sector_group_id",
+      "type": "char(1)",
+      "unit": "null",
+      "isAbout": [],
+      "description": "Code for partitioning of German economic sector groups according to \"Klassifikation der Wirtschaftszweige\" (2008)",
+      "valueReference": []
+     },
+     {
+      "name": "sector_group",
+      "type": "text",
+      "unit": "null",
+      "isAbout": [],
+      "description": "Label for partitioning of German economic sector groups according to \"Klassifikation der Wirtschaftszweige\" (2008)",
+      "valueReference": []
+     },
+     {
+      "name": "power_price_over_2500h_eur_per_kw",
+      "type": "float",
+      "unit": "EUR/kW",
+      "isAbout": [],
+      "description": "Applied power price of grid fee from grid operator for peak load in kw if energy consumption divided by peak load lies above 2500h.",
+      "valueReference": []
+     },
+     {
+      "name": "energy_price_over_2500h_eur_per_kwh",
+      "type": "float",
+      "unit": "EUR/kWh",
+      "isAbout": [],
+      "description": "Applied energy price of grid fee from grid operator for total energy consumption if energy consumption divided by peak load lies above 2500h.",
+      "valueReference": []
+     },
+     {
+      "name": "power_price_under_2500h_eur_per_kw",
+      "type": "float",
+      "unit": "EUR/kW",
+      "isAbout": [],
+      "description": "Applied power price of grid fee from grid operator for peak load in kw if energy consumption divided by peak load lies below 2500h.",
+      "valueReference": []
+     },
+     {
+      "name": "energy_price_under_2500h_eur_per_kwh",
+      "type": "float",
+      "unit": "EUR/kWh",
+      "isAbout": [],
+      "description": "Applied energy price of grid fee from grid operator for total energy consumption if energy consumption divided by peak load lies below 2500h.",
+      "valueReference": []
+     },
+     {
+      "name": "zip_code",
+      "type": "char(2)",
+      "unit": "null",
+      "isAbout": [],
+      "description": "The first two digits of the German zip code.",
+      "valueReference": []
+     },
+     {
+      "name": "grid_level",
+      "type": "varchar",
+      "unit": "null",
+      "isAbout": [],
+      "description": "German label for connected grid level (NS for Niederspannung = low voltage, MS/NS for direct connection to transformator between low and medium voltage, MS for Mittelspannung = medium voltage)",
+      "valueReference": []
+     }
+    ],
+    "primaryKey": [],
+    "foreignKeys": []
+   },
+   "dialect": {
+    "delimiter": null,
+    "decimalSeparator": null
+   },
+   "profile": null,
+   "encoding": null
+  }
+ ],
+ "description": "Master data of 5359 industrial sites in Germany for load data set found under TODO. It includes sector group, grid fee price components, zip code areas and connected grid level. All values were valid in the year 2016.",
+ "contributors": [
+  {
+   "date": null,
+   "email": "@PHTiem",
+   "title": "Paul Hendrik Tiemann",
+   "object": "data and metadata",
+   "comment": "Data selection, cleaning and publication."
+  }
+ ],
+ "metaMetadata": {
+  "metadataLicense": {
+   "name": "CC0-1.0",
+   "path": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "title": "Creative Commons Zero v1.0 Universal"
+  },
+  "metadataVersion": "OEP-1.5.2"
+ },
+ "publicationDate": null
+}

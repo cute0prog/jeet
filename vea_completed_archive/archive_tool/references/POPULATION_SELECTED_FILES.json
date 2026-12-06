@@ -1,0 +1,267 @@
+[
+  {
+    "path": "checkpoints/cluster_kmedoids_correlation_k05_seed123.json",
+    "size": 683,
+    "sha256": "cbf3b093c1ed131bb8fdbc1a983561f15351c38cdfcb58a12265f011549061e6"
+  },
+  {
+    "path": "checkpoints/cluster_kmedoids_correlation_k05_seed42.json",
+    "size": 679,
+    "sha256": "df6915377127e54f53846c911e781949c573fac8cd5f2176fe78e69b6266fb9c"
+  },
+  {
+    "path": "checkpoints/cluster_kmedoids_correlation_k05_seed777.json",
+    "size": 683,
+    "sha256": "7af1c9eb94eb4c30d83a7fba4b9ba8436d129bdcabb9e154f41b90e14b78474e"
+  },
+  {
+    "path": "checkpoints/cluster_spectral_nn_k05_seed123.json",
+    "size": 646,
+    "sha256": "783bb7ea6ffd1f901ded0e9dfeed21b147c1da478e5a714c8bd369aa501b19c9"
+  },
+  {
+    "path": "checkpoints/cluster_spectral_nn_k05_seed42.json",
+    "size": 642,
+    "sha256": "28a4890404e9d1445ee5464cc1fe2f4e27191193fb881cd401e50a0ee811da98"
+  },
+  {
+    "path": "checkpoints/cluster_spectral_nn_k05_seed777.json",
+    "size": 646,
+    "sha256": "d42ce83e09152025c21f8bb15a23c6a27ed6ca87ee3dc5abbc37f6dd71a7a96f"
+  },
+  {
+    "path": "checkpoints/cluster_z_kmeans_k05_seed123.json",
+    "size": 635,
+    "sha256": "3f0baf6a415adfda29e39220a3151fe5b4a06a8138d34043c4c168224250e62b"
+  },
+  {
+    "path": "checkpoints/cluster_z_kmeans_k05_seed42.json",
+    "size": 631,
+    "sha256": "101de6b9f5afb04fd3ed720b7798bea5f3c7bc81b8f2a0be4218bc4615fd5816"
+  },
+  {
+    "path": "checkpoints/cluster_z_kmeans_k05_seed777.json",
+    "size": 635,
+    "sha256": "953b368f607d955d9d04e57f2b2ddc5d6603370e7ad61fdef6def08041bc412d"
+  },
+  {
+    "path": "checkpoints/scan.json",
+    "size": 2932,
+    "sha256": "17ea840c231324cfe2ce33af4ef9d3ebe0129b5ad89c76ab4ce8ef8a98e4378c"
+  },
+  {
+    "path": "CLUSTER_ASSIGNMENTS.csv",
+    "size": 33397,
+    "sha256": "06e38958438f65b80fc698d932d405c47f815687552c2d839f4efcd03adbd1ad"
+  },
+  {
+    "path": "CLUSTER_ASSIGNMENTS_ALL_SEEDS.csv",
+    "size": 750776,
+    "sha256": "0cd28d8896283776b3597032c989dfffa09fcc6a37ab62d98b61af8c6a7360a2"
+  },
+  {
+    "path": "CLUSTER_REPRESENTATIVES.json",
+    "size": 1782,
+    "sha256": "9a3eaec9e9148349977377e27e46916ba50129a3e022a5a3eb338a4bd3e53dfb"
+  },
+  {
+    "path": "CLUSTER_SEED_ARI.csv",
+    "size": 391,
+    "sha256": "2177ebd8e7cd939c26e5918ca69dc890515140d9f86a53df6ff228ac9302b724"
+  },
+  {
+    "path": "clusters/kmedoids_correlation_k05_seed123.csv",
+    "size": 22011,
+    "sha256": "27cc75c604325397159c3acc0af0cd85e65d6b0f267fdf8455daa02bfacbb0d1"
+  },
+  {
+    "path": "clusters/kmedoids_correlation_k05_seed123.json",
+    "size": 1253,
+    "sha256": "cac5aab02882084e4947b2ac1edbed1d5a9896886f672a639459ec16f31fbb6e"
+  },
+  {
+    "path": "clusters/kmedoids_correlation_k05_seed42.csv",
+    "size": 22011,
+    "sha256": "f582d6a4256efbb0d43e107c7f7652949a6b68ccd915615ea3bb05c68530f7c5"
+  },
+  {
+    "path": "clusters/kmedoids_correlation_k05_seed42.json",
+    "size": 1251,
+    "sha256": "0833dbad409b9bd6f70581583e638d2c68d8c820ba81a33f6b109c0dd519cf15"
+  },
+  {
+    "path": "clusters/kmedoids_correlation_k05_seed777.csv",
+    "size": 22011,
+    "sha256": "1367c20f64a1e85b21c7aacc0b168fef7902fcab723e33a0dfcc717f7b8df6b4"
+  },
+  {
+    "path": "clusters/kmedoids_correlation_k05_seed777.json",
+    "size": 1251,
+    "sha256": "39b8833bdaffa19b508beecf17f138689352ef0377d72786125144589d12f04e"
+  },
+  {
+    "path": "clusters/spectral_nn_k05_seed123.csv",
+    "size": 22011,
+    "sha256": "5f9f79cdaa293ef54116ff3e6d5c8e38da9082e5c5c8e6e6e56f3bab4f374bfd"
+  },
+  {
+    "path": "clusters/spectral_nn_k05_seed123.json",
+    "size": 906,
+    "sha256": "cc635b08c287f43d5b247f79c8bfc5106319391d9b821d1c8c3dd2504d14f54d"
+  },
+  {
+    "path": "clusters/spectral_nn_k05_seed42.csv",
+    "size": 22011,
+    "sha256": "5f9f79cdaa293ef54116ff3e6d5c8e38da9082e5c5c8e6e6e56f3bab4f374bfd"
+  },
+  {
+    "path": "clusters/spectral_nn_k05_seed42.json",
+    "size": 905,
+    "sha256": "45a98b33e4501ac304a94d2f7dd1377e75d10c6fe3b3285750d8c6aecab397f9"
+  },
+  {
+    "path": "clusters/spectral_nn_k05_seed777.csv",
+    "size": 22011,
+    "sha256": "5f9f79cdaa293ef54116ff3e6d5c8e38da9082e5c5c8e6e6e56f3bab4f374bfd"
+  },
+  {
+    "path": "clusters/spectral_nn_k05_seed777.json",
+    "size": 906,
+    "sha256": "a6cc9728dd038863b0c406261fa1c8deb0f36c9eac5186de1ab1913020b6c060"
+  },
+  {
+    "path": "clusters/z_kmeans_k05_seed123.csv",
+    "size": 22011,
+    "sha256": "470666745a00f2a751b1dd01d5ae89e00f4f57480273bafb1c83208c0da989b2"
+  },
+  {
+    "path": "clusters/z_kmeans_k05_seed123.json",
+    "size": 1004,
+    "sha256": "e5e4b14cc0c8c24745d97ad70e9d5f4447ccf754faccf188d9184e12dc15dd04"
+  },
+  {
+    "path": "clusters/z_kmeans_k05_seed42.csv",
+    "size": 22011,
+    "sha256": "275c3fa8ec2b9c1faba89849de9f46fee7dd97e56ed5e6264c3e7bf82f3201a6"
+  },
+  {
+    "path": "clusters/z_kmeans_k05_seed42.json",
+    "size": 1003,
+    "sha256": "afa0fff35f3ade90d0bb86bbb0f18ab2eafc5137eaf14d6fe0d8c4aab193619b"
+  },
+  {
+    "path": "clusters/z_kmeans_k05_seed777.csv",
+    "size": 22011,
+    "sha256": "8e418e0ee5b94a314849602d3008ecf4f80b414bc02ce000380f279c84479fac"
+  },
+  {
+    "path": "clusters/z_kmeans_k05_seed777.json",
+    "size": 1006,
+    "sha256": "392f83bf79bed3cf915cfd5f4ffb42efc93d4250bc1673ba0516b2d4b764a3ad"
+  },
+  {
+    "path": "CONFIG_SNAPSHOT.json",
+    "size": 2845,
+    "sha256": "ee56fbe5e51758c1df5ac8cf7d02b254ead62d1682c47772dcb849347a37c5f1"
+  },
+  {
+    "path": "ELIGIBLE_IDS.csv",
+    "size": 29413,
+    "sha256": "58eb2b1c8ffaa94e13af8287c6fe648929c882fe89a5bcc43329987b923fbef6"
+  },
+  {
+    "path": "HOURLY_SITE_IDS.csv",
+    "size": 29451,
+    "sha256": "63efe65e8619330f7062f45a2013618d04cc10f86faf2913ceac021b85d26dd1"
+  },
+  {
+    "path": "HOURLY_TIME_AXIS.csv",
+    "size": 314627,
+    "sha256": "125bf4e402b7e7d54071c578e943d66651851b4bd797f67fd965eaa144a45320"
+  },
+  {
+    "path": "POPULATION_AUDIT.csv",
+    "size": 476595,
+    "sha256": "d91385ae9d5711b892ad8d04a87ec7a0403b1a13ba7328454ad402167bd32735"
+  },
+  {
+    "path": "PRIOR_AUDIT_RECEIPT.json",
+    "size": 261,
+    "sha256": "e49cb8b54a1a8fd99f4d84311b847111d2ff8a3c518c1aafe7d8ab3268175084"
+  },
+  {
+    "path": "QUALITY_EVENTS.csv",
+    "size": 143999,
+    "sha256": "7fe7aacc2bf66ca5d211b81d17fa60688909b396a392ff9c6d805c5a0d93c276"
+  },
+  {
+    "path": "README_RESULT_KO.txt",
+    "size": 2842,
+    "sha256": "407a69131870a62e3167dc8a233f22a238c8093b53f12c7a559ce8c0fb617231"
+  },
+  {
+    "path": "RUN_LOG.txt",
+    "size": 1861,
+    "sha256": "2a809efe699454959c906db8044ce1a9d17eaf03c892e65b8fdd9121024eaa37"
+  },
+  {
+    "path": "S300_IDS.csv",
+    "size": 1747,
+    "sha256": "0351b17d319e1885dd2b8d1f53448a74d8c4d5e0bede0347018e3b2ef6336d0b"
+  },
+  {
+    "path": "S600_IDS.csv",
+    "size": 3489,
+    "sha256": "e69f564b7d488e77caa3340685bb0f19652afbb846e505216cec590e9f3802ee"
+  },
+  {
+    "path": "SAMPLE_CLUSTER_COVERAGE.csv",
+    "size": 3568,
+    "sha256": "744c9fe0a9bad80c18323ae1b3fcc4e6c3a073cf37b5919dec3ddfaa8375a9c7"
+  },
+  {
+    "path": "SAMPLE_MEMBERSHIP.csv",
+    "size": 287286,
+    "sha256": "1b6f4a7bdd97be574293976b9e216e686d5fe472f5927f37ef1866c69f86f986"
+  },
+  {
+    "path": "SAMPLE_TRAIN_DISTRIBUTIONS.csv",
+    "size": 3179,
+    "sha256": "22989249ab6f2ab23f5b617c75a30eaff69803f953ae21916609fb297bcc5a82"
+  },
+  {
+    "path": "SAMPLE_W168_MEANS.csv",
+    "size": 31128,
+    "sha256": "8d56440c33420ed970f75b8e9eb29bfcf6c373583ca4b9b242eb83d95592fc1f"
+  },
+  {
+    "path": "SAMPLING_DESIGN.json",
+    "size": 1358,
+    "sha256": "96d0eb32fec9099c52613b0f76aaea234d85bdd0729bbb98dc5ec3851fa6443d"
+  },
+  {
+    "path": "SAMPLING_QUOTAS.csv",
+    "size": 598,
+    "sha256": "f39cdc19c11d4b5620f35bf0049587f1b68065ff24becb9fb6681caf32527a76"
+  },
+  {
+    "path": "SCIENTIFIC_SIGNATURE.json",
+    "size": 4356,
+    "sha256": "dfd605466ea27dd160816b6318fa90f2eaaf302497b44aee7e950a895427483a"
+  },
+  {
+    "path": "SPLIT_QUALITY.csv",
+    "size": 1384261,
+    "sha256": "f5d619de3bdbdaf7f071b7ce77d10cc6844d9c00d7faafeeca7cb8ab343b2e64"
+  },
+  {
+    "path": "SUMMARY.json",
+    "size": 5150,
+    "sha256": "f6426e41a2b740e35a1c042ad0688926374499ad0da44bca4b68eba433fa56c3"
+  },
+  {
+    "path": "W168_TRAIN.csv",
+    "size": 9040384,
+    "sha256": "6cb30af5c49991b14a674fffb72b1a1a6ae41bb1e1f38c2bbc9d0fe7ba32a4ef"
+  }
+]

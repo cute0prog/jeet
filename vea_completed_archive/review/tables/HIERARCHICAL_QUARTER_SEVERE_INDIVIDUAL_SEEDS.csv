@@ -1,0 +1,1 @@
+﻿model,method,seed,site_id,cluster,design_weight,split,month,unit,smape_unit,status,prediction_status,is_global_fallback,n_expected_windows,n_common_windows,n_quality_excluded_windows,n_common_targets,n_nonfinite_prediction_targets,common_key_sha256,mae,rmse,smape,bias,global_mae,gain_pct,absolute_mae_improvement_kw

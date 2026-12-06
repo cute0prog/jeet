@@ -1,0 +1,373 @@
+{
+  "schema": "JEET_VEA_COST_DECISION_V2",
+  "budget_hours": 72.0,
+  "recommended_sample": "S300",
+  "estimates": [
+    {
+      "sample": "S300",
+      "estimate_hours": 115.59801719327244,
+      "within_budget": false,
+      "projected_peak_bytes": 289276416.0,
+      "gpu_total_memory_bytes": 8589672448,
+      "within_memory_80pct": true,
+      "models": [
+        {
+          "model": "dlinear",
+          "observed_from": "D:\\jeet_vea\\vea\\results\\forecast_v2\\VEA_FORECAST_SCOUT_20261205T042936Z_291210f5",
+          "full_cap_forecast_hours_with_50pct_buffer": 1.2259352921744076,
+          "measured_peak_bytes": 233095168,
+          "projected_peak_bytes": 233095168.0,
+          "source_global_actual_steps": 1000,
+          "source_local_cluster_sizes": [
+            39,
+            88,
+            77,
+            74,
+            22
+          ]
+        },
+        {
+          "model": "nlinear",
+          "observed_from": "D:\\jeet_vea\\vea\\results\\forecast_v2\\VEA_FORECAST_SMOKE_20261205T005822Z_097bead6",
+          "full_cap_forecast_hours_with_50pct_buffer": 2.7623029733085316,
+          "measured_peak_bytes": 233005056,
+          "projected_peak_bytes": 233005056.0,
+          "source_global_actual_steps": 50,
+          "source_local_cluster_sizes": [
+            88
+          ]
+        },
+        {
+          "model": "tide",
+          "observed_from": "D:\\jeet_vea\\vea\\results\\forecast_v2\\VEA_FORECAST_SMOKE_20261205T005822Z_097bead6",
+          "full_cap_forecast_hours_with_50pct_buffer": 19.527033793226373,
+          "measured_peak_bytes": 264544768,
+          "projected_peak_bytes": 264544768.0,
+          "source_global_actual_steps": 50,
+          "source_local_cluster_sizes": [
+            88
+          ]
+        },
+        {
+          "model": "tsmixer",
+          "observed_from": "D:\\jeet_vea\\vea\\results\\forecast_v2\\VEA_FORECAST_SMOKE_20261205T005822Z_097bead6",
+          "full_cap_forecast_hours_with_50pct_buffer": 2.2870608800380903,
+          "measured_peak_bytes": 84917248,
+          "projected_peak_bytes": 84917248.0,
+          "source_global_actual_steps": 50,
+          "source_local_cluster_sizes": [
+            88
+          ]
+        },
+        {
+          "model": "itransformer",
+          "observed_from": "D:\\jeet_vea\\vea\\results\\forecast_v2\\VEA_FORECAST_SMOKE_20261205T005822Z_097bead6",
+          "full_cap_forecast_hours_with_50pct_buffer": 3.5467795617186977,
+          "measured_peak_bytes": 127548416,
+          "projected_peak_bytes": 127548416.0,
+          "source_global_actual_steps": 50,
+          "source_local_cluster_sizes": [
+            88
+          ]
+        },
+        {
+          "model": "patchtst",
+          "observed_from": "D:\\jeet_vea\\vea\\results\\forecast_v2\\VEA_FORECAST_SMOKE_20261205T005822Z_097bead6",
+          "full_cap_forecast_hours_with_50pct_buffer": 52.575440311415115,
+          "measured_peak_bytes": 249338368,
+          "projected_peak_bytes": 249338368.0,
+          "source_global_actual_steps": 50,
+          "source_local_cluster_sizes": [
+            88
+          ]
+        },
+        {
+          "model": "nbeats",
+          "observed_from": "D:\\jeet_vea\\vea\\results\\forecast_v2\\VEA_FORECAST_SMOKE_20261205T005822Z_097bead6",
+          "full_cap_forecast_hours_with_50pct_buffer": 16.56892221358085,
+          "measured_peak_bytes": 288408576,
+          "projected_peak_bytes": 288408576.0,
+          "source_global_actual_steps": 50,
+          "source_local_cluster_sizes": [
+            88
+          ]
+        },
+        {
+          "model": "nhits",
+          "observed_from": "D:\\jeet_vea\\vea\\results\\forecast_v2\\VEA_FORECAST_SMOKE_20261205T005822Z_097bead6",
+          "full_cap_forecast_hours_with_50pct_buffer": 17.104542167810365,
+          "measured_peak_bytes": 289276416,
+          "projected_peak_bytes": 289276416.0,
+          "source_global_actual_steps": 50,
+          "source_local_cluster_sizes": [
+            88
+          ]
+        }
+      ]
+    },
+    {
+      "sample": "S600",
+      "estimate_hours": 231.20251416201893,
+      "within_budget": false,
+      "projected_peak_bytes": 578552832.0,
+      "gpu_total_memory_bytes": 8589672448,
+      "within_memory_80pct": true,
+      "models": [
+        {
+          "model": "dlinear",
+          "observed_from": "D:\\jeet_vea\\vea\\results\\forecast_v2\\VEA_FORECAST_SCOUT_20261205T042936Z_291210f5",
+          "full_cap_forecast_hours_with_50pct_buffer": 2.4583503598228678,
+          "measured_peak_bytes": 233095168,
+          "projected_peak_bytes": 466190336.0,
+          "source_global_actual_steps": 1000,
+          "source_local_cluster_sizes": [
+            39,
+            88,
+            77,
+            74,
+            22
+          ]
+        },
+        {
+          "model": "nlinear",
+          "observed_from": "D:\\jeet_vea\\vea\\results\\forecast_v2\\VEA_FORECAST_SMOKE_20261205T005822Z_097bead6",
+          "full_cap_forecast_hours_with_50pct_buffer": 5.524605946617063,
+          "measured_peak_bytes": 233005056,
+          "projected_peak_bytes": 466010112.0,
+          "source_global_actual_steps": 50,
+          "source_local_cluster_sizes": [
+            88
+          ]
+        },
+        {
+          "model": "tide",
+          "observed_from": "D:\\jeet_vea\\vea\\results\\forecast_v2\\VEA_FORECAST_SMOKE_20261205T005822Z_097bead6",
+          "full_cap_forecast_hours_with_50pct_buffer": 39.054067586452746,
+          "measured_peak_bytes": 264544768,
+          "projected_peak_bytes": 529089536.0,
+          "source_global_actual_steps": 50,
+          "source_local_cluster_sizes": [
+            88
+          ]
+        },
+        {
+          "model": "tsmixer",
+          "observed_from": "D:\\jeet_vea\\vea\\results\\forecast_v2\\VEA_FORECAST_SMOKE_20261205T005822Z_097bead6",
+          "full_cap_forecast_hours_with_50pct_buffer": 4.574121760076181,
+          "measured_peak_bytes": 84917248,
+          "projected_peak_bytes": 339668992.0,
+          "source_global_actual_steps": 50,
+          "source_local_cluster_sizes": [
+            88
+          ]
+        },
+        {
+          "model": "itransformer",
+          "observed_from": "D:\\jeet_vea\\vea\\results\\forecast_v2\\VEA_FORECAST_SMOKE_20261205T005822Z_097bead6",
+          "full_cap_forecast_hours_with_50pct_buffer": 7.093559123437395,
+          "measured_peak_bytes": 127548416,
+          "projected_peak_bytes": 510193664.0,
+          "source_global_actual_steps": 50,
+          "source_local_cluster_sizes": [
+            88
+          ]
+        },
+        {
+          "model": "patchtst",
+          "observed_from": "D:\\jeet_vea\\vea\\results\\forecast_v2\\VEA_FORECAST_SMOKE_20261205T005822Z_097bead6",
+          "full_cap_forecast_hours_with_50pct_buffer": 105.15088062283023,
+          "measured_peak_bytes": 249338368,
+          "projected_peak_bytes": 498676736.0,
+          "source_global_actual_steps": 50,
+          "source_local_cluster_sizes": [
+            88
+          ]
+        },
+        {
+          "model": "nbeats",
+          "observed_from": "D:\\jeet_vea\\vea\\results\\forecast_v2\\VEA_FORECAST_SMOKE_20261205T005822Z_097bead6",
+          "full_cap_forecast_hours_with_50pct_buffer": 33.1378444271617,
+          "measured_peak_bytes": 288408576,
+          "projected_peak_bytes": 576817152.0,
+          "source_global_actual_steps": 50,
+          "source_local_cluster_sizes": [
+            88
+          ]
+        },
+        {
+          "model": "nhits",
+          "observed_from": "D:\\jeet_vea\\vea\\results\\forecast_v2\\VEA_FORECAST_SMOKE_20261205T005822Z_097bead6",
+          "full_cap_forecast_hours_with_50pct_buffer": 34.20908433562073,
+          "measured_peak_bytes": 289276416,
+          "projected_peak_bytes": 578552832.0,
+          "source_global_actual_steps": 50,
+          "source_local_cluster_sizes": [
+            88
+          ]
+        }
+      ]
+    }
+  ],
+  "decision_inputs": [
+    "measured job fit time/actual steps",
+    "measured prediction time",
+    "GPU allocated peak",
+    "main max-step ceilings",
+    "declared time budget"
+  ],
+  "forecast_accuracy_used": false,
+  "guaranteed_wall_time": false,
+  "method": "linear per-step/site extrapolation, multivariate quadratic memory, 50% time reserve",
+  "limitations": [
+    "cold start/short-run cost and early stopping can make estimates conservative or inaccurate",
+    "allocated GPU peak omits allocator reserve/other applications; S600 no-OOM is not guaranteed",
+    "transfer fallback in a measured cluster is budgeted using Scratch fit cost for unmeasured cluster sizes",
+    "S300 selected when S600 infeasible; S300 may itself exceed requested budget; inspect estimates"
+  ],
+  "smoke_run": "D:\\jeet_vea\\vea\\results\\forecast_v2\\VEA_FORECAST_SMOKE_20261205T005822Z_097bead6",
+  "scout_run": "D:\\jeet_vea\\vea\\results\\forecast_v2\\VEA_FORECAST_SCOUT_20261205T042936Z_291210f5",
+  "smoke_contract_sha256": "104d1eb8102f25a45fada6d23d2307f73df4fb926a01d83a6dcc8495c6c214c0",
+  "scout_contract_sha256": "388d145328fa6a416b6686313391e77d268c230a5eda2af0b13d3055d0ef056c",
+  "main_settings_used": {
+    "dlinear": {
+      "global_cap": 5000,
+      "local_cap": 2000,
+      "alpha": 0.0001,
+      "base_learning_rate": 0.001,
+      "architecture": {},
+      "architecture_overrides": {},
+      "backend_options": {
+        "windows_batch_size": 128,
+        "inference_windows_batch_size": 128
+      }
+    },
+    "nlinear": {
+      "global_cap": 5000,
+      "local_cap": 2000,
+      "alpha": 0.0001,
+      "base_learning_rate": 0.001,
+      "architecture": {},
+      "architecture_overrides": {},
+      "backend_options": {
+        "windows_batch_size": 128,
+        "inference_windows_batch_size": 128
+      }
+    },
+    "tide": {
+      "global_cap": 9000,
+      "local_cap": 3000,
+      "alpha": 0.0001,
+      "base_learning_rate": 0.0005,
+      "architecture": {},
+      "architecture_overrides": {},
+      "backend_options": {
+        "windows_batch_size": 32,
+        "inference_windows_batch_size": 32
+      }
+    },
+    "tsmixer": {
+      "global_cap": 7000,
+      "local_cap": 3000,
+      "alpha": 0.0001,
+      "base_learning_rate": 0.0005,
+      "architecture": {},
+      "architecture_overrides": {},
+      "backend_options": {
+        "windows_batch_size": 8,
+        "inference_windows_batch_size": 8
+      }
+    },
+    "itransformer": {
+      "global_cap": 5000,
+      "local_cap": 3000,
+      "alpha": 0.0001,
+      "base_learning_rate": 0.0005,
+      "architecture": {
+        "hidden_size": 128,
+        "n_heads": 8,
+        "e_layers": 2
+      },
+      "architecture_overrides": {},
+      "backend_options": {
+        "windows_batch_size": 4,
+        "inference_windows_batch_size": 4
+      }
+    },
+    "patchtst": {
+      "global_cap": 10000,
+      "local_cap": 4500,
+      "alpha": 0.01,
+      "base_learning_rate": 0.0003,
+      "architecture": {
+        "patch_len": 24,
+        "stride": 12,
+        "encoder_layers": 3,
+        "n_heads": 8,
+        "hidden_size": 128,
+        "linear_hidden_size": 256
+      },
+      "architecture_overrides": {},
+      "backend_options": {
+        "windows_batch_size": 32,
+        "inference_windows_batch_size": 32
+      }
+    },
+    "nbeats": {
+      "global_cap": 9000,
+      "local_cap": 4000,
+      "alpha": 0.0001,
+      "base_learning_rate": 0.001,
+      "architecture": {},
+      "architecture_overrides": {},
+      "backend_options": {
+        "windows_batch_size": 64,
+        "inference_windows_batch_size": 64
+      }
+    },
+    "nhits": {
+      "global_cap": 9000,
+      "local_cap": 4000,
+      "alpha": 0.1,
+      "base_learning_rate": 0.001,
+      "architecture": {
+        "n_blocks": [
+          1,
+          1,
+          1
+        ],
+        "mlp_units": [
+          [
+            512,
+            512
+          ],
+          [
+            512,
+            512
+          ],
+          [
+            512,
+            512
+          ]
+        ],
+        "n_pool_kernel_size": [
+          2,
+          2,
+          1
+        ],
+        "n_freq_downsample": [
+          4,
+          2,
+          1
+        ]
+      },
+      "architecture_overrides": {},
+      "backend_options": {
+        "windows_batch_size": 64,
+        "inference_windows_batch_size": 64
+      }
+    }
+  },
+  "created_utc": "2026-12-05T04:56:53.158236+00:00",
+  "selected_sample": "S300",
+  "override_reason": "Time-constrained main study: compact cost review estimates S300 115.6h and S600 231.2h with existing 50pct reserve; preserve all8models/3seeds and original main caps. GPU sharing authorized; no occupancy gate."
+}

@@ -1,0 +1,21 @@
+{
+  "status": "COMPLETE",
+  "job": {
+    "job_id": "tsmixer__s777__global",
+    "model": "tsmixer",
+    "seed": 777,
+    "method": "global",
+    "cluster": null,
+    "n_training_sites": 300
+  },
+  "experiment_signature": "a9aa28b88f0aba3898edb42ac71852600ddb5dc6222cd8a027f7d144b6d03a0c",
+  "seconds": 9.671999999321997,
+  "artifacts": [
+    {
+      "path": "predictions/RESERVED/tsmixer__s777__global.npz",
+      "size": 2812267,
+      "sha256": "da95524928677731c9eded7596dc477f32ba830decdbc56b784f25454f62bf10"
+    }
+  ],
+  "finished_utc": "2026-12-06T00:39:14.276072+00:00"
+}

@@ -1,0 +1,323 @@
+{
+  "schema": "JEET_R1_VEA_NEXT_EXPERIMENT_CONTRACT_V2",
+  "created_at_kst": "2026-12-05T09:07:53+09:00",
+  "state": "MASTER_APPROVED_PREPARATION_FORECAST_RESULTS_NOT_YET_RECEIVED",
+  "authority": "Latest user instruction on 2026-12-05 and this Master D1-D6 adjudication.",
+  "scientific_results_changed": false,
+  "new_training_or_prediction_executed_in_master": false,
+  "preparation": {
+    "population_run": "VEA_POPULATION_20261204T230705Z_05836b73",
+    "scientific_signature": "46aa3a1c424a9ae1def426079f3737155fa2e0e9e3489e9a3c591a34c39c2ffc",
+    "eligible": 2835,
+    "manufacturing_candidates": 2839,
+    "cluster_fits": 9,
+    "forecast_jobs_in_return": 0,
+    "direct_big_array_or_raw_read_in_master": false,
+    "host_full_manifest_verify_report_accepted": true
+  },
+  "partition": {
+    "name": "spectral_nn_k05",
+    "K": 5,
+    "representative_cluster_seed": 42,
+    "neural_seeds_do_not_change_partition": true,
+    "all_five_clusters_required_in_full_scope": true,
+    "population_counts": [
+      374,
+      828,
+      722,
+      697,
+      214
+    ],
+    "alternative_partitions": "Archive actual labels/stability; no alternative forecast repetitions in current scope."
+  },
+  "small_cluster_policy": {
+    "minimum20_hard_fail": false,
+    "warning_below": 20,
+    "new_universal_hard_floor": null,
+    "criteria": [
+      "actual eligible histories and targets",
+      "model n_series and transfer compatibility",
+      "finite common-key predictions and metrics",
+      "explicit support/failure/fallback reporting"
+    ],
+    "do_not_silently_merge_or_remove": true,
+    "fallback_is_not_successful_local_fit": true,
+    "n_neighbors20_is_separate_parameter": true,
+    "eweld_K5_actual_labels_pending": true
+  },
+  "samples": {
+    "technical": "S300",
+    "preferred_main": "S600",
+    "allowed_main_if_resource_limited": "S300",
+    "S300_counts": [
+      39,
+      88,
+      77,
+      74,
+      22
+    ],
+    "S600_counts": [
+      79,
+      175,
+      153,
+      148,
+      45
+    ],
+    "frozen_nested_IDs": true,
+    "new_sampling": false,
+    "decision_basis": "Measured end-to-end cost, memory and schedule; before full matrix and RESERVED forecasting, not forecast ranking.",
+    "separate_training_anchor_calibration_lineage_per_sample": true,
+    "size_factor_n": "Actual participating local-training site count, never population cluster count/weights/windows.",
+    "representativeness_limit": "Both samples omit TRAIN top10 mean-load and top10 peak profiles; no full-population/national inference guarantee."
+  },
+  "models": [
+    "dlinear",
+    "nlinear",
+    "tide",
+    "tsmixer",
+    "itransformer",
+    "patchtst",
+    "nbeats",
+    "nhits"
+  ],
+  "model_seeds": [
+    42,
+    123,
+    777
+  ],
+  "training_methods": [
+    "global",
+    "scratch",
+    "full_ft",
+    "l2sp"
+  ],
+  "outputs": [
+    "global",
+    "scratch",
+    "full_ft_raw",
+    "full_ft_fixed",
+    "full_ft_hierarchical",
+    "l2sp_raw",
+    "l2sp_fixed",
+    "l2sp_hierarchical"
+  ],
+  "cheap_baselines": [
+    "seasonal_naive24h",
+    "seasonal_naive168h"
+  ],
+  "nominal_states": {
+    "per_model_seed": 16,
+    "eight_models_three_seeds_one_partition": 384,
+    "eight_models_three_seeds_three_partitions_Global_shared": 1104,
+    "note": "Total states, not runtime estimate or extra fits after valid reuse."
+  },
+  "stages": [
+    {
+      "name": "shape_preflight",
+      "scope": "8 models: Global plus all five cluster sizes; no reclustering"
+    },
+    {
+      "name": "technical_smoke",
+      "sample": "S300",
+      "model_seeds": [
+        42
+      ],
+      "adaptation_clusters": [
+        1
+      ],
+      "nominal_states": 32,
+      "global_max_steps": 50,
+      "local_max_steps": 20,
+      "performance_evidence": false
+    },
+    {
+      "name": "dlinear_all5_scout",
+      "sample": "S300",
+      "model_seeds": [
+        42
+      ],
+      "adaptation_clusters": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "nominal_states": 16,
+      "global_max_steps": 1000,
+      "local_max_steps": 300,
+      "scope": "development/runtime only; not final main performance"
+    },
+    {
+      "name": "freeze_main_manifest",
+      "scope": "One sample, all8 models,3seeds, actual model settings, preprocessing, support and calibration"
+    },
+    {
+      "name": "main_training_and_DEV",
+      "scope": "same-dataset Global and local Scratch/FT/L2; measure budget within8-model work"
+    },
+    {
+      "name": "RESERVED_evaluation",
+      "scope": "Only after machine-checkable frozen manifest and same calibration scope; no repeated user approval gate"
+    },
+    {
+      "name": "review_export",
+      "scope": "Compact true results, support, status, identities, costs, failures and limitations"
+    }
+  ],
+  "budget": {
+    "defaults_from_original_source": {
+      "dlinear": {
+        "global_max_steps": 5000,
+        "local_max_steps": 2000,
+        "l2sp_alpha": 0.0001
+      },
+      "nlinear": {
+        "global_max_steps": 5000,
+        "local_max_steps": 2000,
+        "l2sp_alpha": 0.0001
+      },
+      "tide": {
+        "global_max_steps": 9000,
+        "local_max_steps": 3000,
+        "l2sp_alpha": 0.0001
+      },
+      "tsmixer": {
+        "global_max_steps": 7000,
+        "local_max_steps": 3000,
+        "l2sp_alpha": 0.0001
+      },
+      "itransformer": {
+        "global_max_steps": 5000,
+        "local_max_steps": 3000,
+        "l2sp_alpha": 0.0001
+      },
+      "patchtst": {
+        "global_max_steps": 10000,
+        "local_max_steps": 4500,
+        "l2sp_alpha": 0.01
+      },
+      "nbeats": {
+        "global_max_steps": 9000,
+        "local_max_steps": 4000,
+        "l2sp_alpha": 0.0001
+      },
+      "nhits": {
+        "global_max_steps": 9000,
+        "local_max_steps": 4000,
+        "l2sp_alpha": 0.1
+      }
+    },
+    "defaults_are_external_optima": false,
+    "force_max_step_completion": false,
+    "early_stopping_and_best_restore": "Preserve original native meaning; record effective values and stopping causes.",
+    "same_local_cap_and_monitor_policy_within_model": true,
+    "learning_rate_multiplier_baseline": {
+      "scratch": 1.0,
+      "full_ft": 0.2,
+      "l2sp": 0.2
+    },
+    "development_adjustment": "Allowed for recorded concrete instability/resource/late-improvement evidence before RESERVED; versioned comparable policy, no favorable per-method cap mixing.",
+    "broad_joint_alpha_cap_grid_required": false,
+    "standalone_EWELD_B5": "PAUSED_BY_USER_20261205; not prerequisite; preserve historical B5 files and B3/B4."
+  },
+  "data": {
+    "raw_unit": "kW",
+    "hourly": "mean of four quarterhour kW readings",
+    "metric_unit": "kW",
+    "time_basis": "2016 nominal index; timezone/DST unresolved",
+    "history_hours": 168,
+    "horizon_hours": 24,
+    "origin_stride_hours": 24,
+    "splits": {
+      "TRAIN": [
+        "2016-01-01",
+        "2016-07-01"
+      ],
+      "MONITOR": [
+        "2016-07-01",
+        "2016-08-01"
+      ],
+      "DEV": [
+        "2016-08-01",
+        "2016-10-01"
+      ],
+      "RESERVED": [
+        "2016-10-01",
+        "2017-01-01"
+      ]
+    },
+    "intervals": "inclusive start, exclusive end; all target hours within split",
+    "causal_prior_observed_history_across_split_boundary_allowed": true,
+    "valid_hour": "all four raw quarterhours finite and nonnegative",
+    "history_valid_fraction": 1.0,
+    "target_valid_fraction": 1.0,
+    "imputation": "NONE",
+    "zero_is_observed": true,
+    "negative_clipping": false,
+    "raw_signed_values_preserved": true,
+    "fixed_train_cohort": true,
+    "future_quality_does_not_exclude_sites": true,
+    "S600_site401": "Retain;7 negative quarterhours in3 RESERVED hours affect only common eligible history/target windows.",
+    "reserved_prior_access": "Quality summaries seen, but no forecasts/errors/tuning; do not claim raw completely unseen."
+  },
+  "calibration": {
+    "method_own_DEV_predictions": true,
+    "lambda_grid_step": 0.05,
+    "lambda_range": [
+      0,
+      1
+    ],
+    "tie_threshold_multiplier": 1.001,
+    "choose": "smallest qualifying lambda;best0 exact-zero candidates",
+    "hierarchy_prior_sites": 75,
+    "stability_floor_gain_percentage_point": 0.1,
+    "round_step": 0.05,
+    "size_n_definition": "actual local training sites",
+    "seed_gain_zero_denominator": "undefined, report finite-gain count; no hidden epsilon",
+    "seed_rules": "Preserve original finite-gain denominator, ddof1, one-finite sd0 and empty branch with explicit reasons.",
+    "one_seed_is_stability_validation": false
+  },
+  "metrics": {
+    "primary": "MAE",
+    "secondary": [
+      "RMSE",
+      "sMAPE"
+    ],
+    "smape_zero_over_zero": 0,
+    "gain_when_global_mae_zero": "NA plus count; keep absolute differences",
+    "aggregation": "site metric -> same-site equal3seed metric mean -> site-equal summary",
+    "negative_gain_pct": "<0",
+    "severe_gain_pct": "<=-5",
+    "required_views": [
+      "model",
+      "cluster",
+      "seed",
+      "month",
+      "support",
+      "failure/fallback"
+    ],
+    "design_weighted": "supplementary, not automatic unbiased full-population learned-model performance",
+    "new_inferential_statistics_in_master": false
+  },
+  "windows": {
+    "root": "D:\\jeet_vea",
+    "input": "D:\\jeet_vea\\vea\\inputs\\load-profile-data",
+    "python": "C:\\Users\\jjunnie\\JEET_VEA\\.venv_paper310\\Scripts\\python.exe",
+    "population_root": "D:\\jeet_vea\\vea\\results\\population\\VEA_POPULATION_20261204T230705Z_05836b73"
+  },
+  "deliverable": "JEET_R1_VEA_K5_8MODEL_FORECAST_TOOLS_V2.zip",
+  "additional_user_approval_gate": false,
+  "submission_targets": {
+    "primary": "2026-12-11",
+    "fallback": "2026-12-14"
+  },
+  "not_claimed": [
+    "VEA forecast performance complete",
+    "VEA partition-invariant prediction",
+    "all2835 forecasted",
+    "independent legal companies",
+    "national representativeness",
+    "new EWELD holdout"
+  ]
+}

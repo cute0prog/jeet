@@ -1,0 +1,19 @@
+{
+  "raw_load_unit": "kW",
+  "status": "LOCAL_README_DECLARATION_CONFIRMED",
+  "load_section_evidence": "Float values with decimal point \".\" (english representation) and unit of the quarterhourly load values is kilowatt (kW).",
+  "source_file": "documentation/Readme.md",
+  "metadata_tariff_units_are_not_load_units": true,
+  "interval_minutes": 15,
+  "derived_energy_formula": "sum(interval kW) * 0.25 h",
+  "power_conversion_applied_to_input": false,
+  "timezone": "UNRESOLVED",
+  "spatial_resolution_reference": "single grid connection points",
+  "source_references": {
+    "record_v1_0": "https://zenodo.org/records/13734730",
+    "record_v1_0_1": "https://zenodo.org/records/13910298",
+    "readme": "https://zenodo.org/records/13734730/files/Readme.md?download=1",
+    "metadata": "https://zenodo.org/records/13734730/files/master_data.metadata.json?download=1",
+    "v1_0_1_change": "Provide integrated zip file."
+  }
+}

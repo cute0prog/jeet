@@ -1,0 +1,130 @@
+{
+  "status": "COMPLETE",
+  "job": {
+    "job_id": "itransformer__s42__c0__scratch",
+    "model": "itransformer",
+    "seed": 42,
+    "method": "scratch",
+    "cluster": 0,
+    "n_training_sites": 39
+  },
+  "attempt": "attempt_001",
+  "attempt_directory": "jobs/itransformer__s42__c0__scratch/attempt_001",
+  "experiment_signature": "a9aa28b88f0aba3898edb42ac71852600ddb5dc6222cd8a027f7d144b6d03a0c",
+  "fit": {
+    "status": "COMPLETE",
+    "model": "itransformer",
+    "method": "scratch",
+    "seed": 42,
+    "local_fit_success": true,
+    "actual_steps": 3000,
+    "best_step": 2900,
+    "best_monitor_mae": 23.124414443969727,
+    "max_steps": 3000,
+    "cap_hit": true,
+    "stopping_reason": "CAP_REACHED",
+    "validation_checks": 30,
+    "last_five_checks_relative_improvement": 0.019815030288761918,
+    "best_in_final_10_percent_of_cap": true,
+    "fit_seconds": 77.1720977993682,
+    "transfer": {
+      "method": "scratch",
+      "compatible": true,
+      "transferred_parameter_fraction": 0.0
+    },
+    "state_path": "model_state.pt",
+    "state_sha256": "37215925b08c3a8f32fa94cd1aee7ed16302f5276374dc4880f4fcab390d26d2",
+    "n_training_sites": 39,
+    "train_hours": 4368,
+    "monitor_hours": 744,
+    "actual_learning_rate": 0.0005,
+    "scheduler": {
+      "kind": "StepLR",
+      "step_size": 2500,
+      "gamma": 0.5,
+      "interval": "step",
+      "cap_dependent": false
+    },
+    "cuda_peak_allocated_bytes": 48232960,
+    "best_restored": true,
+    "continuation": false,
+    "interrupted_fit_policy": "RESTART_NEW_ATTEMPT_NOT_CONTINUATION"
+  },
+  "prediction_seconds": 3.5,
+  "artifacts": [
+    {
+      "path": "jobs/itransformer__s42__c0__scratch/attempt_001/FIT_COMPLETE.json",
+      "size": 1126,
+      "sha256": "d63a0cccaff05a356d221e93e951f33badcbe9cf122cb348af922930a6143344"
+    },
+    {
+      "path": "jobs/itransformer__s42__c0__scratch/attempt_001/effective_spec.json",
+      "size": 1036,
+      "sha256": "7531f719930bde426ece77649e40c09f36d85f79e622dfd06d9cdd442b560ed5"
+    },
+    {
+      "path": "jobs/itransformer__s42__c0__scratch/attempt_001/series_ids.json",
+      "size": 427,
+      "sha256": "2c85f734c4014fd056e21e8d5b4ca95777f33e13d8fe77897d62fa2c7f2379c5"
+    },
+    {
+      "path": "jobs/itransformer__s42__c0__scratch/attempt_001/model_state.pt",
+      "size": 4856626,
+      "sha256": "37215925b08c3a8f32fa94cd1aee7ed16302f5276374dc4880f4fcab390d26d2"
+    },
+    {
+      "path": "jobs/itransformer__s42__c0__scratch/attempt_001/INITIALIZATION.json",
+      "size": 276,
+      "sha256": "163b966fb9e67fb64736a11ac2fbabe1ec0729e9d90b6fc91758634deb4d3802"
+    },
+    {
+      "path": "jobs/itransformer__s42__c0__scratch/attempt_001/NATIVE_FIT_INITIALIZATION.json",
+      "size": 307,
+      "sha256": "8ba89bc5962690969e5e0f324cd60b94da54016d1ed0e82168f0c201adf1505b"
+    },
+    {
+      "path": "jobs/itransformer__s42__c0__scratch/attempt_001/constructor_audit.json",
+      "size": 2133,
+      "sha256": "1d551abc30358bbb07899fa6fb8b4484b09c174f940eb9f9f1aecd70c6dcf16c"
+    },
+    {
+      "path": "jobs/itransformer__s42__c0__scratch/attempt_001/transfer_audit.json",
+      "size": 94,
+      "sha256": "f8480743e4e4f8e6578e7ab574e4205bc6ff28d1ae5f8a856caf043031dee562"
+    },
+    {
+      "path": "jobs/itransformer__s42__c0__scratch/attempt_001/runtime.json",
+      "size": 2386,
+      "sha256": "45d892082f29d0251195dce1c41ad4f80af551c9181ece22aae7442035c88d13"
+    },
+    {
+      "path": "jobs/itransformer__s42__c0__scratch/attempt_001/training_audit.json",
+      "size": 3977,
+      "sha256": "b1fe7d91be0749b9c0be7434f18fe866602ee72fa2c289434347822e9425edff"
+    },
+    {
+      "path": "predictions/DEV/itransformer__s42__c0__scratch.npz",
+      "size": 246809,
+      "sha256": "f093a840aeebbc8c8c66a7187662971e57650b83c36bb854f2cae77dab79e7e9"
+    }
+  ],
+  "finished_utc": "2026-12-05T05:36:52.922409+00:00",
+  "fallback_is_local_fit": false,
+  "runtime": {
+    "python": "3.10.10",
+    "executable": "C:\\Users\\jjunnie\\JEET_VEA\\.venv_paper310\\Scripts\\python.exe",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "packages": {
+      "torch": "2.5.1+cu121",
+      "neuralforecast": "3.1.9",
+      "pytorch-lightning": "2.5.6",
+      "numpy": "1.26.4",
+      "pandas": "2.2.3",
+      "scipy": "1.14.1",
+      "scikit-learn": "1.7.2",
+      "threadpoolctl": "3.6.0"
+    },
+    "backend": "2.0.0",
+    "hostname": "DESKTOP-D3MEIOR"
+  }
+}

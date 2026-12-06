@@ -1,0 +1,2 @@
+# Preserve original hashes across Windows/Linux checkout.
+** -text -filter -ident -working-tree-encoding

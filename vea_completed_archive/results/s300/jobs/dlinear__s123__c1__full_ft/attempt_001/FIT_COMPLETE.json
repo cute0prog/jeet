@@ -1,0 +1,52 @@
+{
+  "status": "COMPLETE",
+  "model": "dlinear",
+  "method": "full_ft",
+  "seed": 123,
+  "local_fit_success": true,
+  "actual_steps": 1400,
+  "best_step": 600,
+  "best_monitor_mae": 37.610130310058594,
+  "max_steps": 2000,
+  "cap_hit": false,
+  "stopping_reason": "EARLY_STOPPING",
+  "validation_checks": 14,
+  "last_five_checks_relative_improvement": 0.0,
+  "best_in_final_10_percent_of_cap": false,
+  "fit_seconds": 33.509688599966466,
+  "transfer": {
+    "compatible": true,
+    "allow_partial": false,
+    "minimum_fraction": 0.5,
+    "transferred_parameter_fraction": 1.0,
+    "transferred_parameter_numel": 8112,
+    "total_parameter_numel": 8112,
+    "skipped_state_keys": [],
+    "missing_state_keys": [],
+    "compatible_parameter_names": [
+      "linear_season.bias",
+      "linear_season.weight",
+      "linear_trend.bias",
+      "linear_trend.weight"
+    ],
+    "reason": "PASS",
+    "global_state_sha256": "8c5bb5b570843e616c7796c5458fc91477f593ca674462e5ef39395a0a61a6e6"
+  },
+  "state_path": "model_state.pt",
+  "state_sha256": "dd62ba715dbb04c9fdca15d10dd33f5734db744bdb9d3265027ee702ffba061c",
+  "n_training_sites": 88,
+  "train_hours": 4368,
+  "monitor_hours": 744,
+  "actual_learning_rate": 0.0002,
+  "scheduler": {
+    "kind": "StepLR",
+    "step_size": 2500,
+    "gamma": 0.5,
+    "interval": "step",
+    "cap_dependent": false
+  },
+  "cuda_peak_allocated_bytes": 233058816,
+  "best_restored": true,
+  "continuation": false,
+  "interrupted_fit_policy": "RESTART_NEW_ATTEMPT_NOT_CONTINUATION"
+}

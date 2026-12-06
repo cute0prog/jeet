@@ -1,0 +1,785 @@
+{
+  "status": "PASS",
+  "check_count": 90,
+  "checks_failed": 0,
+  "scope": {
+    "raw_site_seed_metric_rows": 288000,
+    "site_seed_mean_rows": 96000,
+    "summary_rows": 1920,
+    "seed_summary_rows": 5760,
+    "sites": 300,
+    "seeds": [
+      42,
+      123,
+      777
+    ],
+    "unit": "kW",
+    "raw_arrays_reopened": false,
+    "new_fit_predict": 0,
+    "new_p_or_CI": false
+  },
+  "main_findings": {
+    "hierarchical_better_global_16_of_16": true,
+    "hierarchical_worse_fixed_16_of_16": true,
+    "hierarchical_lower_negative_rate_than_raw_and_fixed_16_of_16": true,
+    "full_ft_vs_l2sp": {
+      "raw": {
+        "full_ft_lower": 5,
+        "l2sp_lower": 3,
+        "exact_tie": 0
+      },
+      "fixed": {
+        "full_ft_lower": 5,
+        "l2sp_lower": 3,
+        "exact_tie": 0
+      },
+      "hierarchical": {
+        "full_ft_lower": 5,
+        "l2sp_lower": 3,
+        "exact_tie": 0
+      }
+    },
+    "hierarchical_seed_mean_mae_directions": {
+      "hier_mean_mae_lower_global": 48,
+      "total": 48
+    },
+    "quarter_hierarchical_negative_site_rate_pct_range": [
+      0.0,
+      7.33333333333333
+    ],
+    "quarter_hierarchical_severe_count": 0,
+    "monthly_hierarchical_severe_three_seed_mean_combinations": [
+      {
+        "model": "tsmixer",
+        "method": "full_ft_hierarchical",
+        "site_id": 887,
+        "month": "2016-11",
+        "gain_pct": -6.305033720872723
+      },
+      {
+        "model": "tsmixer",
+        "method": "l2sp_hierarchical",
+        "site_id": 887,
+        "month": "2016-11",
+        "gain_pct": -6.26174745242194
+      },
+      {
+        "model": "nbeats",
+        "method": "full_ft_hierarchical",
+        "site_id": 3673,
+        "month": "2016-12",
+        "gain_pct": -5.130513151373557
+      }
+    ],
+    "monthly_severe_individual_seed_combinations": 22,
+    "tsmixer_actual_scope": [
+      {
+        "method": "full_ft_hierarchical",
+        "all_sites": 300,
+        "fallback_sites": 278,
+        "actual_sites": 22,
+        "actual_negative_count": 1,
+        "actual_negative_rate_pct": 4.545454545454546,
+        "actual_mae_kw": 122.25636170529837,
+        "actual_global_mae_kw": 126.39232182204833,
+        "actual_mean_site_gain_pct": 3.403655824749789
+      },
+      {
+        "method": "l2sp_hierarchical",
+        "all_sites": 300,
+        "fallback_sites": 278,
+        "actual_sites": 22,
+        "actual_negative_count": 1,
+        "actual_negative_rate_pct": 4.545454545454546,
+        "actual_mae_kw": 122.25774029838193,
+        "actual_global_mae_kw": 126.39232182204833,
+        "actual_mean_site_gain_pct": 3.4037430636718016
+      }
+    ],
+    "l2_hier_mean_site_gain_pct_range": [
+      0.2496078246692654,
+      2.7467762245791443
+    ],
+    "l2_hier_macro_mae_reduction_pct_range": [
+      0.3408184149602337,
+      2.9255239728246822
+    ],
+    "naive_values": {
+      "seasonal_naive168h": {
+        "mae": 105.37250837341486,
+        "rmse": 177.74711981721148,
+        "smape": 29.691161779761305
+      },
+      "seasonal_naive24h": {
+        "mae": 141.89957963820953,
+        "rmse": 223.481991455228,
+        "smape": 38.90105314602588
+      }
+    },
+    "neural_vs_naive": {
+      "seasonal_naive168h": {
+        "neural_outputs": 64,
+        "neural_lower_mae": 64,
+        "neural_lower_smape": 20,
+        "global_lower_mae": 8
+      },
+      "seasonal_naive24h": {
+        "neural_outputs": 64,
+        "neural_lower_mae": 64,
+        "neural_lower_smape": 64,
+        "global_lower_mae": 8
+      }
+    },
+    "calibration_zero_count": 8
+  },
+  "checks": [
+    {
+      "check": "raw row count",
+      "pass": true,
+      "detail": 288000
+    },
+    {
+      "check": "site-seed mean row count",
+      "pass": true,
+      "detail": 96000
+    },
+    {
+      "check": "summary row count",
+      "pass": true,
+      "detail": 1920
+    },
+    {
+      "check": "seed summary row count",
+      "pass": true,
+      "detail": 5760
+    },
+    {
+      "check": "primary row count",
+      "pass": true,
+      "detail": 80
+    },
+    {
+      "check": "models_methods_sites_seeds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "unique raw keys",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "unique mean keys",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "all raw complete finite support",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "all means three declared seeds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "all per-site-month keys same across model method seed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "all target counts",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "seed mean mae",
+      "pass": true,
+      "detail": {
+        "n": 96000,
+        "max_abs_diff": 4.547473508864641e-13
+      }
+    },
+    {
+      "check": "seed mean rmse",
+      "pass": true,
+      "detail": {
+        "n": 96000,
+        "max_abs_diff": 9.094947017729282e-13
+      }
+    },
+    {
+      "check": "seed mean smape",
+      "pass": true,
+      "detail": {
+        "n": 96000,
+        "max_abs_diff": 8.526512829121202e-14
+      }
+    },
+    {
+      "check": "seed mean bias",
+      "pass": true,
+      "detail": {
+        "n": 96000,
+        "max_abs_diff": 2.2737367544323206e-13
+      }
+    },
+    {
+      "check": "site gain from mean MAE",
+      "pass": true,
+      "detail": {
+        "n": 96000,
+        "max_abs_diff": 4.2663650390295516e-11
+      }
+    },
+    {
+      "check": "source global site MAE",
+      "pass": true,
+      "detail": {
+        "n": 96000,
+        "max_abs_diff": 0.0
+      }
+    },
+    {
+      "check": "absolute site gain",
+      "pass": true,
+      "detail": {
+        "n": 96000,
+        "max_abs_diff": 6.821210263296962e-13
+      }
+    },
+    {
+      "check": "month-to-quarter mae",
+      "pass": true,
+      "detail": {
+        "n": 72000,
+        "max_abs_diff": 6.821210263296962e-13
+      }
+    },
+    {
+      "check": "month-to-quarter smape",
+      "pass": true,
+      "detail": {
+        "n": 72000,
+        "max_abs_diff": 8.526512829121202e-14
+      }
+    },
+    {
+      "check": "month-to-quarter bias",
+      "pass": true,
+      "detail": {
+        "n": 72000,
+        "max_abs_diff": 1.7053025658242404e-13
+      }
+    },
+    {
+      "check": "month-to-quarter rmse",
+      "pass": true,
+      "detail": {
+        "n": 72000,
+        "max_abs_diff": 9.094947017729282e-13
+      }
+    },
+    {
+      "check": "all1920 summary mae",
+      "pass": true,
+      "detail": {
+        "n": 1920,
+        "max_abs_diff": 5.684341886080802e-14
+      }
+    },
+    {
+      "check": "all1920 summary rmse",
+      "pass": true,
+      "detail": {
+        "n": 1920,
+        "max_abs_diff": 1.1368683772161603e-13
+      }
+    },
+    {
+      "check": "all1920 summary smape",
+      "pass": true,
+      "detail": {
+        "n": 1920,
+        "max_abs_diff": 1.4210854715202004e-14
+      }
+    },
+    {
+      "check": "all1920 summary bias",
+      "pass": true,
+      "detail": {
+        "n": 1920,
+        "max_abs_diff": 2.1316282072803006e-14
+      }
+    },
+    {
+      "check": "all1920 summary mean_gain_pct",
+      "pass": true,
+      "detail": {
+        "n": 1920,
+        "max_abs_diff": 2.842170943040401e-14
+      }
+    },
+    {
+      "check": "all1920 summary median_gain_pct",
+      "pass": true,
+      "detail": {
+        "n": 1920,
+        "max_abs_diff": 2.842170943040401e-14
+      }
+    },
+    {
+      "check": "all1920 summary worst_site_gain_pct",
+      "pass": true,
+      "detail": {
+        "n": 1920,
+        "max_abs_diff": 0.0
+      }
+    },
+    {
+      "check": "all1920 summary improvement_rate",
+      "pass": true,
+      "detail": {
+        "n": 1920,
+        "max_abs_diff": 1.1102230246251565e-16
+      }
+    },
+    {
+      "check": "all1920 summary negative_transfer_rate",
+      "pass": true,
+      "detail": {
+        "n": 1920,
+        "max_abs_diff": 1.1102230246251565e-16
+      }
+    },
+    {
+      "check": "all1920 summary severe_negative_transfer_rate",
+      "pass": true,
+      "detail": {
+        "n": 1920,
+        "max_abs_diff": 1.1102230246251565e-16
+      }
+    },
+    {
+      "check": "all1920 summary absolute_mae_improvement_kw",
+      "pass": true,
+      "detail": {
+        "n": 1920,
+        "max_abs_diff": 5.684341886080802e-14
+      }
+    },
+    {
+      "check": "all1920 summary n_sites_complete",
+      "pass": true,
+      "detail": {
+        "n": 1920,
+        "max_abs_diff": 0.0
+      }
+    },
+    {
+      "check": "all1920 summary n_fallback_sites",
+      "pass": true,
+      "detail": {
+        "n": 1920,
+        "max_abs_diff": 0.0
+      }
+    },
+    {
+      "check": "all1920 summary design_weight_sum_on_complete_sites",
+      "pass": true,
+      "detail": {
+        "n": 1920,
+        "max_abs_diff": 2.2737367544323206e-13
+      }
+    },
+    {
+      "check": "all1920 summary design_weighted_mae",
+      "pass": true,
+      "detail": {
+        "n": 1920,
+        "max_abs_diff": 8.526512829121202e-14
+      }
+    },
+    {
+      "check": "all1920 summary design_weighted_rmse",
+      "pass": true,
+      "detail": {
+        "n": 1920,
+        "max_abs_diff": 1.7053025658242404e-13
+      }
+    },
+    {
+      "check": "all1920 summary design_weighted_smape",
+      "pass": true,
+      "detail": {
+        "n": 1920,
+        "max_abs_diff": 1.7763568394002505e-14
+      }
+    },
+    {
+      "check": "all1920 summary design_weighted_bias",
+      "pass": true,
+      "detail": {
+        "n": 1920,
+        "max_abs_diff": 2.842170943040401e-14
+      }
+    },
+    {
+      "check": "all5760 seed summary mae",
+      "pass": true,
+      "detail": {
+        "n": 5760,
+        "max_abs_diff": 8.526512829121202e-14
+      }
+    },
+    {
+      "check": "all5760 seed summary rmse",
+      "pass": true,
+      "detail": {
+        "n": 5760,
+        "max_abs_diff": 1.1368683772161603e-13
+      }
+    },
+    {
+      "check": "all5760 seed summary smape",
+      "pass": true,
+      "detail": {
+        "n": 5760,
+        "max_abs_diff": 2.1316282072803006e-14
+      }
+    },
+    {
+      "check": "all5760 seed summary bias",
+      "pass": true,
+      "detail": {
+        "n": 5760,
+        "max_abs_diff": 2.842170943040401e-14
+      }
+    },
+    {
+      "check": "all5760 seed summary mean_gain_pct",
+      "pass": true,
+      "detail": {
+        "n": 5760,
+        "max_abs_diff": 6.821210263296962e-13
+      }
+    },
+    {
+      "check": "all5760 seed summary median_gain_pct",
+      "pass": true,
+      "detail": {
+        "n": 5760,
+        "max_abs_diff": 9.79216707719388e-13
+      }
+    },
+    {
+      "check": "all5760 seed summary worst_site_gain_pct",
+      "pass": true,
+      "detail": {
+        "n": 5760,
+        "max_abs_diff": 5.205436082178494e-11
+      }
+    },
+    {
+      "check": "all5760 seed summary improvement_rate",
+      "pass": true,
+      "detail": {
+        "n": 5760,
+        "max_abs_diff": 1.1102230246251565e-16
+      }
+    },
+    {
+      "check": "all5760 seed summary negative_transfer_rate",
+      "pass": true,
+      "detail": {
+        "n": 5760,
+        "max_abs_diff": 1.1102230246251565e-16
+      }
+    },
+    {
+      "check": "all5760 seed summary severe_negative_transfer_rate",
+      "pass": true,
+      "detail": {
+        "n": 5760,
+        "max_abs_diff": 1.1102230246251565e-16
+      }
+    },
+    {
+      "check": "all5760 seed summary absolute_mae_improvement_kw",
+      "pass": true,
+      "detail": {
+        "n": 5760,
+        "max_abs_diff": 5.684341886080802e-14
+      }
+    },
+    {
+      "check": "all5760 seed summary n_sites_complete",
+      "pass": true,
+      "detail": {
+        "n": 5760,
+        "max_abs_diff": 0.0
+      }
+    },
+    {
+      "check": "all5760 seed summary n_fallback_sites",
+      "pass": true,
+      "detail": {
+        "n": 5760,
+        "max_abs_diff": 0.0
+      }
+    },
+    {
+      "check": "all5760 seed summary design_weight_sum_on_complete_sites",
+      "pass": true,
+      "detail": {
+        "n": 5760,
+        "max_abs_diff": 2.2737367544323206e-13
+      }
+    },
+    {
+      "check": "all5760 seed summary design_weighted_mae",
+      "pass": true,
+      "detail": {
+        "n": 5760,
+        "max_abs_diff": 1.1368683772161603e-13
+      }
+    },
+    {
+      "check": "all5760 seed summary design_weighted_rmse",
+      "pass": true,
+      "detail": {
+        "n": 5760,
+        "max_abs_diff": 1.7053025658242404e-13
+      }
+    },
+    {
+      "check": "all5760 seed summary design_weighted_smape",
+      "pass": true,
+      "detail": {
+        "n": 5760,
+        "max_abs_diff": 2.842170943040401e-14
+      }
+    },
+    {
+      "check": "all5760 seed summary design_weighted_bias",
+      "pass": true,
+      "detail": {
+        "n": 5760,
+        "max_abs_diff": 3.552713678800501e-14
+      }
+    },
+    {
+      "check": "all80 primary mae",
+      "pass": true,
+      "detail": {
+        "n": 80,
+        "max_abs_diff": 2.842170943040401e-14
+      }
+    },
+    {
+      "check": "all80 primary rmse",
+      "pass": true,
+      "detail": {
+        "n": 80,
+        "max_abs_diff": 2.842170943040401e-14
+      }
+    },
+    {
+      "check": "all80 primary smape",
+      "pass": true,
+      "detail": {
+        "n": 80,
+        "max_abs_diff": 1.0658141036401503e-14
+      }
+    },
+    {
+      "check": "all80 primary bias",
+      "pass": true,
+      "detail": {
+        "n": 80,
+        "max_abs_diff": 3.552713678800501e-15
+      }
+    },
+    {
+      "check": "all80 primary mean_gain_pct",
+      "pass": true,
+      "detail": {
+        "n": 80,
+        "max_abs_diff": 1.4210854715202004e-14
+      }
+    },
+    {
+      "check": "all80 primary median_gain_pct",
+      "pass": true,
+      "detail": {
+        "n": 80,
+        "max_abs_diff": 7.105427357601002e-15
+      }
+    },
+    {
+      "check": "all80 primary worst_site_gain_pct",
+      "pass": true,
+      "detail": {
+        "n": 80,
+        "max_abs_diff": 0.0
+      }
+    },
+    {
+      "check": "all80 primary improvement_rate",
+      "pass": true,
+      "detail": {
+        "n": 80,
+        "max_abs_diff": 1.1102230246251565e-16
+      }
+    },
+    {
+      "check": "all80 primary negative_transfer_rate",
+      "pass": true,
+      "detail": {
+        "n": 80,
+        "max_abs_diff": 1.1102230246251565e-16
+      }
+    },
+    {
+      "check": "all80 primary severe_negative_transfer_rate",
+      "pass": true,
+      "detail": {
+        "n": 80,
+        "max_abs_diff": 1.1102230246251565e-16
+      }
+    },
+    {
+      "check": "all80 primary absolute_mae_improvement_kw",
+      "pass": true,
+      "detail": {
+        "n": 80,
+        "max_abs_diff": 2.1316282072803006e-14
+      }
+    },
+    {
+      "check": "all80 primary n_sites_complete",
+      "pass": true,
+      "detail": {
+        "n": 80,
+        "max_abs_diff": 0.0
+      }
+    },
+    {
+      "check": "all80 primary n_fallback_sites",
+      "pass": true,
+      "detail": {
+        "n": 80,
+        "max_abs_diff": 0.0
+      }
+    },
+    {
+      "check": "all80 primary design_weight_sum_on_complete_sites",
+      "pass": true,
+      "detail": {
+        "n": 80,
+        "max_abs_diff": 0.0
+      }
+    },
+    {
+      "check": "all80 primary design_weighted_mae",
+      "pass": true,
+      "detail": {
+        "n": 80,
+        "max_abs_diff": 4.263256414560601e-14
+      }
+    },
+    {
+      "check": "all80 primary design_weighted_rmse",
+      "pass": true,
+      "detail": {
+        "n": 80,
+        "max_abs_diff": 4.263256414560601e-14
+      }
+    },
+    {
+      "check": "all80 primary design_weighted_smape",
+      "pass": true,
+      "detail": {
+        "n": 80,
+        "max_abs_diff": 7.105427357601002e-15
+      }
+    },
+    {
+      "check": "all80 primary design_weighted_bias",
+      "pass": true,
+      "detail": {
+        "n": 80,
+        "max_abs_diff": 3.552713678800501e-15
+      }
+    },
+    {
+      "check": "hier better global16",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "hier worse fixed16",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "hier lower negative than raw16",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "hier lower negative than fixed16",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "quarter hierarchical severe zero",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "monthly hierarchical severe three combinations two sites",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "quarter per-seed hierarchy severe zero",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "monthly per-seed severe22",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "tsmixer fallback278 each hierarchy",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "tsmixer fallback mae global equality",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "calibration80",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "only8 hierarchy zero cells tsmixer",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "size factor actual n/(n+75)",
+      "pass": true,
+      "detail": {
+        "n": 80,
+        "max_abs_diff": 0.0
+      }
+    }
+  ]
+}

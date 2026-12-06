@@ -1,0 +1,21 @@
+{
+  "status": "COMPLETE",
+  "job": {
+    "job_id": "itransformer__s42__c1__full_ft",
+    "model": "itransformer",
+    "seed": 42,
+    "method": "full_ft",
+    "cluster": 1,
+    "n_training_sites": 88
+  },
+  "experiment_signature": "a9aa28b88f0aba3898edb42ac71852600ddb5dc6222cd8a027f7d144b6d03a0c",
+  "seconds": 6.25,
+  "artifacts": [
+    {
+      "path": "predictions/RESERVED/itransformer__s42__c1__full_ft.npz",
+      "size": 817583,
+      "sha256": "49b31d006b39a270ce409b5ca5061b05ad189fcf29999f246530d913219ec3ba"
+    }
+  ],
+  "finished_utc": "2026-12-06T00:40:25.638470+00:00"
+}

@@ -1,0 +1,278 @@
+{
+  "schema_version": 1,
+  "release": "VEA_POPULATION_V1",
+  "date_kst": "2026-12-05",
+  "baseline_git_commit_from_user_log": "cdd88533b6347040616226a80830bc17b454ced6",
+  "implementation": {
+    "review_date_kst": "2026-12-05",
+    "scope": "W168 and clustering implementation reference; no VEA raw data or scientific clustering has been executed in this review.",
+    "reference_module": {
+      "name": "cluster_reference.py",
+      "sha256": "350947fdfb75042141b8da30f1a242d856d97f1aa3dbfd6c81e7cbf14e34b87b",
+      "bytes": 12620
+    },
+    "implementation_evidence": {
+      "archive_name": "25-jeet_final_20260903_v2.zip",
+      "archive_sha256": "187a92e21b4d0b7a0fc7aa6a868a5d160f5eee20bba41a57c3e5aa418821fbfe",
+      "source_member": "src/jeet_final/k5_partition_bank.py",
+      "source_member_sha256": "408a1572ade3a3909f169e8b08e6959ca429f2ce14b5b4d6e0dc9925ce3b2987",
+      "w168_source_member": "src/jeet_final/w168_cluster_profiles.py",
+      "w168_source_member_sha256": "672bae3e76ffcb19388b1d3b0809a95eee41f0cba3633a02889652724df82280",
+      "config_member": "config/stage06e_k5_partition_bank.json",
+      "config_member_sha256": "c9fb13fb67c9a69d49082b96a32b1e50a326db8c81778ef23ab857556a2c5479",
+      "verbatim_function_source_sha256": {
+        "row_z_normalize": "d6f0a5b85e0f962ba4f6dbb4f3d4fcaa50e67f67d360efa8fd27db139f04e543",
+        "pc1_vector": "a78f7d3e48da6febc4b25ff492b902b2eeebe8df67dd55962bef810d8e64dab5",
+        "_kmedoids_plus_plus": "139f6be0aa433d5e6021f3f946bcfa71e8cd14e6b9b9756da4972d0fd796b6bd",
+        "kmedoids_alternate": "1ee3e0d27d9663df08dd4679ecc99fa7db7d76a314c1c12f6b0f7cf91cb26b17"
+      },
+      "original_random_seeds": [
+        42,
+        123,
+        777,
+        2024,
+        2025
+      ],
+      "original_method_settings": {
+        "spectral_nn": {
+          "enabled": true,
+          "family": "graph",
+          "n_neighbors": 20,
+          "assign_labels": "kmeans",
+          "n_init": 20
+        },
+        "z_kmeans": {
+          "enabled": true,
+          "family": "shape_no_shift",
+          "n_init": 50,
+          "max_iter": 1000
+        },
+        "kmedoids_correlation": {
+          "enabled": true,
+          "family": "robust_distance",
+          "n_init": 5,
+          "max_iter": 100
+        }
+      }
+    },
+    "frozen_method_authorities": [
+      {
+        "filename": "07-METHODS_MAIN_TEXT_COMPRESSED_V1_2_FINAL-1-.md",
+        "section": "3.4",
+        "sha256": "ddcdb519018612831a32c0c762f2cdc6f963edbc4977ed42de223ae1bce8f135"
+      },
+      {
+        "filename": "10-SUPPLEMENTARY_METHODS_REPRODUCIBILITY_V1-1-.md",
+        "section": "S3",
+        "sha256": "877bc4efce10a3a08d63a9f8b33cfbb5fbd3919915cee782236c0d2aed6644cd"
+      }
+    ],
+    "vea_seed_choice": {
+      "seeds": [
+        42,
+        123,
+        777
+      ],
+      "decision_owner": "root/user-authorized next-stage implementation",
+      "deviation_from_original": "Three external-validation clustering seeds instead of original five; same mean pairwise ARI and exact smaller-seed tie rule."
+    },
+    "adaptations": [
+      "Retained four named source function bodies verbatim.",
+      "Retained the original explicitly passed SpectralClustering and KMeans parameters for the three selected methods.",
+      "Canonical label mapping and seed stability tables use plain Python containers instead of pandas DataFrames.",
+      "Added input validation, full partition identifier aliases, float64 conversion, and canonical-cluster medoid index mapping.",
+      "Omitted original optional confidence/metric columns; they do not affect the retained assignment computation.",
+      "W168 NumPy helper implements source mean-of-slot-means formula; caller supplies TRAIN-only hourly values and nominal weekday-hour indices.",
+      "No original tolerances/eigensolver defaults reconstructed or changed; library versions must be recorded.",
+      "Positive-constant W168 remains valid under original readiness checks; source correlation NaNs are mapped to zero. Caller should flag rather than silently exclude such rows."
+    ],
+    "validation": {
+      "status": "PASS",
+      "runtime": {
+        "python": "3.12.16",
+        "numpy": "2.3.5",
+        "scikit_learn": "1.8.0"
+      },
+      "cases": [
+        "Python 3.10 syntax parse.",
+        "spectral_nn: exact labels, canonical mapping and all original extras matched direct execution of extracted source on 100x168 synthetic matrix, seed42.",
+        "z_kmeans: exact labels, canonical mapping and all original extras matched direct execution of extracted source on same matrix, seed42.",
+        "kmedoids_correlation: exact labels, canonical mapping and all original extras matched direct execution of extracted source on same matrix, seed42.",
+        "Seed ARI rows and representative statistic matched source, including exact tie selecting seed42.",
+        "W168 unequal slot-count case used the equal-weight mean of slot means rather than all-hour mean.",
+        "Zero-scale and missing-slot W168 cases returned not-ready; row z-normalization kept positive constants at zero."
+      ],
+      "limits": "Same-runtime source-equivalence check; not bitwise equivalence to archived original executed results or the Windows target environment."
+    },
+    "public_functions": {
+      "fit_partition": "(method: str, x: np.ndarray, seed: int, k: int=5) -> dict(labels, mapping, fit_seconds, extras)",
+      "seed_pairwise_stability": "(assignments: dict[int, np.ndarray]) -> dict(representative_seed, pairwise, mean_ari_by_seed, mean_seed_ari, minimum_seed_ari, representative_mean_ari)",
+      "w168_from_hourly": "(train_hourly: np.ndarray, weekday_hour_slots: np.ndarray, minimum_observations_per_slot=1, reject_negative_slot_means=True) -> dict"
+    }
+  },
+  "sampling_design": {
+    "status": "DESIGN_RECOMMENDATION_FOR_ROOT_IMPLEMENTATION",
+    "scope": "TRAIN-only eligibility, W168, three all-eligible partitions, one nested S300/S600 design; no forecast training",
+    "sources": [
+      "outputs/jeet_portable_20261204/package/payload/vea/configs/weekend_work_plan.json",
+      "outputs/jeet_portable_20261204/delivery/JEET_R1_PORTABLE_WORKFLOW_AND_WEEKEND_PLAN_V3_20261204.txt",
+      "project_sources/10-SUPPLEMENTARY_METHODS_REPRODUCIBILITY_V1-1-.md S3"
+    ],
+    "time_split": {
+      "train": [
+        "2016-01-01T00:00:00",
+        "2016-07-01T00:00:00"
+      ],
+      "monitor": [
+        "2016-07-01T00:00:00",
+        "2016-08-01T00:00:00"
+      ],
+      "dev": [
+        "2016-08-01T00:00:00",
+        "2016-10-01T00:00:00"
+      ],
+      "reserved": [
+        "2016-10-01T00:00:00",
+        "2017-01-01T00:00:00"
+      ],
+      "boundary": "start inclusive, end exclusive; nominal calendar; no timezone/DST conversion"
+    },
+    "raw_to_hourly": {
+      "power_kw": "mean of each consecutive 4 raw quarter-hour kW values, with a complete-four observation mask",
+      "energy_kwh": "sum of each consecutive 4 raw quarter-hour kW values times 0.25 h; name separately",
+      "raw_observed_mask": "all 4 raw values finite; independent of their signs",
+      "usable_nonnegative_mask": "all 4 raw values finite and all 4 values >= 0",
+      "do_not_hide_negatives": "test signs before hourly averaging; store signed hourly value separately from usability mask",
+      "zeros": "preserve exactly; no interpolation or arbitrary near-zero tolerance"
+    },
+    "train_eligibility_recommended": {
+      "scope": "C sites with exact one-to-one master/load IDs",
+      "expected_quarter_hours": 17472,
+      "expected_hours": 4368,
+      "all_raw_train_values_finite": true,
+      "negative_raw_train_count": 0,
+      "w168_all_slots_present": true,
+      "w168_slot_count": 168,
+      "w168_denominator": "mean of the 168 observed weekday-hour means, strictly > 0 and finite",
+      "w168_values": "all finite",
+      "zero_fraction_exclusion_threshold": null,
+      "long_zero_run_exclusion_threshold": null,
+      "exclude_flat_positive_profiles": false,
+      "flat_profile_note": "Record flat W168 flag; frozen methods explicitly handle small row std and nonfinite correlation distances. Avoid a new exclusion that changes the population without justification.",
+      "future_values_used_for_eligibility": false,
+      "status_reason_output": [
+        "source_candidate",
+        "primary_eligible",
+        "hold_or_exclusion_reason",
+        "n_observed_train_quarters",
+        "negative_train_count",
+        "zero_fraction_train",
+        "longest_zero_run_train",
+        "w168_denom",
+        "w168_valid",
+        "flat_w168_flag"
+      ]
+    },
+    "clustering": {
+      "methods": [
+        "spectral_nn_k05",
+        "z_kmeans_k05",
+        "kmedoids_correlation_k05"
+      ],
+      "primary": "spectral_nn_k05",
+      "reason": "Preserves original five-seed representative partition procedure; clustering is a one-time CPU preprocessing task, separate from the user's 1-3 forecasting seeds.",
+      "representative_rule": "For each method, highest mean pairwise ARI to its other seeds; exact tie -> smaller numeric seed.",
+      "if_budget_reduced": "Declare a new external-validation design/version, do not imply original five-seed selection was run.",
+      "no_test_error_selection": true,
+      "raw_label_and_canonical_label": "Preserve raw labels. Canonical labels may sort groups by minimum exact-string site ID for reproducible reporting; do not change membership.",
+      "root_adopted_seeds": [
+        42,
+        123,
+        777
+      ],
+      "root_adopted_reason": "User budget: explicit VEA adaptation to three clustering seeds, preserving original max mean pairwise ARI plus smaller-seed tie rule. Do not claim original five-seed procedure ran.",
+      "recommended_seeds_original_review": [
+        42,
+        123,
+        777,
+        2024,
+        2025
+      ]
+    },
+    "sampling": {
+      "new_vea_design_not_claimed_original": "minimum-one capped sequential highest-averages apportionment",
+      "sampling_seed_recommended": 20261205,
+      "targets": [
+        300,
+        600
+      ],
+      "strata": "representative primary spectral partition",
+      "allocation_steps": [
+        "Validate K nonempty strata, N>=600, target>=K; abort rather than silently shrink target.",
+        "Initialize n_h=1 for each nonempty stratum.",
+        "Until total n=600, among strata with n_h<N_h choose h maximizing N_h/(n_h+1). Compare rational priorities by integer cross-products; exact ties use stable canonical label.",
+        "Snapshot n_h at total 300 and total 600. This guarantees n300_h<=n600_h<=N_h.",
+        "Create one seeded uniform random permutation per stratum on site IDs sorted as exact strings.",
+        "Use first n300_h and first n600_h entries. Never pick only centroids/medoids or redraw based on forecasts."
+      ],
+      "rng_recommended": "Explicit PCG64, per-stratum SeedSequence([sampling_seed,canonical_label]); record NumPy version and random order. Transfer frozen membership rather than rerun on another PC.",
+      "inclusion_probability": "pi_s,h=n_s,h/N_h for s=300,600; same for every ID in the stratum",
+      "design_weight": "w_s,h=N_h/n_s,h; retain primary stratum ID for all alternative-method reporting",
+      "sampling_membership_columns": [
+        "site_id",
+        "primary_label",
+        "z_kmeans_label",
+        "kmedoids_label",
+        "N_h",
+        "n300_h",
+        "n600_h",
+        "sampling_seed",
+        "within_stratum_random_rank",
+        "in_S300",
+        "in_S600",
+        "pi300",
+        "pi600",
+        "weight300",
+        "weight600"
+      ],
+      "small_strata": "If N_h=1, that site is in both samples with weight1. More generally capacity constraint caps each count. Do not invent minimum10 for all groups because it may be infeasible.",
+      "if_alternative_cluster_empty": "Record REVIEW_REQUIRED for coverage; do not silently redraw. A pre-fixed S600 can be evaluated later as the larger cohort, or methods need a declared structural policy.",
+      "scientific_claim": "Probability sample of the defined TRAIN-eligible VEA manufacturing population; no claim of German national representativeness or full-population forecasting."
+    },
+    "representativeness": {
+      "population_reference": "eligible population only; also report raw C2839 flow counts",
+      "per_method": [
+        "population and S300/S600 label counts",
+        "sample and population shares",
+        "zero-sampled alternative clusters",
+        "primary-design-weighted shares for alternative labels"
+      ],
+      "train_only_features": [
+        "mean_kw",
+        "peak_kw",
+        "std_kw",
+        "cv_std_over_positive_mean",
+        "zero_fraction_raw_quarters",
+        "longest_zero_hours",
+        "168 W168 coordinates"
+      ],
+      "summaries": [
+        "unweighted population/sample quantiles",
+        "unweighted mean and standardized mean difference using population sd",
+        "primary-design-weighted means and shares",
+        "optional ECDF max difference without p-values",
+        "mean W168 slot curves and max absolute mean-curve difference"
+      ],
+      "do_not_use_for_selection": "annual energy, future negatives, future zeros, forecast errors, or ad-hoc sample redrawing to make metrics look good",
+      "no_automatic_representative_pass_claim": true
+    }
+  },
+  "official_documentation": [
+    "https://zenodo.org/records/13910298",
+    "https://zenodo.org/records/13734730/files/Readme.md?download=1",
+    "https://scikit-learn.org/1.5/modules/generated/sklearn.cluster.SpectralClustering.html",
+    "https://scikit-learn.org/1.5/modules/generated/sklearn.cluster.KMeans.html",
+    "https://scikit-learn.org/1.5/modules/generated/sklearn.metrics.adjusted_rand_score.html"
+  ],
+  "scope": "Population preparation, clustering and probability sampling; no forecast training, prediction, or reserved-error evaluation."
+}

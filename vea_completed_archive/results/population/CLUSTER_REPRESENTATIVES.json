@@ -1,0 +1,86 @@
+{
+  "spectral_nn_k05": {
+    "representative_seed": 42,
+    "pairwise": [
+      {
+        "seed_a": 42,
+        "seed_b": 123,
+        "ari": 1.0
+      },
+      {
+        "seed_a": 42,
+        "seed_b": 777,
+        "ari": 1.0
+      },
+      {
+        "seed_a": 123,
+        "seed_b": 777,
+        "ari": 1.0
+      }
+    ],
+    "mean_ari_by_seed": {
+      "42": 1.0,
+      "123": 1.0,
+      "777": 1.0
+    },
+    "mean_seed_ari": 1.0,
+    "minimum_seed_ari": 1.0,
+    "representative_mean_ari": 1.0
+  },
+  "z_kmeans_k05": {
+    "representative_seed": 42,
+    "pairwise": [
+      {
+        "seed_a": 42,
+        "seed_b": 123,
+        "ari": 0.997851679762588
+      },
+      {
+        "seed_a": 42,
+        "seed_b": 777,
+        "ari": 0.9757567817565528
+      },
+      {
+        "seed_a": 123,
+        "seed_b": 777,
+        "ari": 0.9736641566163015
+      }
+    ],
+    "mean_ari_by_seed": {
+      "42": 0.9868042307595704,
+      "123": 0.9857579181894447,
+      "777": 0.9747104691864271
+    },
+    "mean_seed_ari": 0.9824242060451475,
+    "minimum_seed_ari": 0.9736641566163015,
+    "representative_mean_ari": 0.9868042307595704
+  },
+  "kmedoids_correlation_k05": {
+    "representative_seed": 123,
+    "pairwise": [
+      {
+        "seed_a": 42,
+        "seed_b": 123,
+        "ari": 0.9330058172898114
+      },
+      {
+        "seed_a": 42,
+        "seed_b": 777,
+        "ari": 0.6837436278292087
+      },
+      {
+        "seed_a": 123,
+        "seed_b": 777,
+        "ari": 0.7544910005958693
+      }
+    ],
+    "mean_ari_by_seed": {
+      "42": 0.80837472255951,
+      "123": 0.8437484089428403,
+      "777": 0.719117314212539
+    },
+    "mean_seed_ari": 0.7904134819049631,
+    "minimum_seed_ari": 0.6837436278292087,
+    "representative_mean_ari": 0.8437484089428403
+  }
+}
