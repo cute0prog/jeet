@@ -1,0 +1,32 @@
+{
+  "current_inputs": [
+    {
+      "name": "JEET_R1_VEA_RESERVED_REVIEW_AND_MAIN_HANDOFF_V1_20261206(1).zip",
+      "library_file_id": "libfile_fde3_f-58774716bdcc81919686aac772777afb_088da33fd7ec8191aa35cfa777e143ca",
+      "bytes": 66737891,
+      "sha256": "2b4c426c63d3b012660cb1b9a2d11eab62ce5477cab84a38ed95d3485d024f46",
+      "content_access": "provided scratch attachment"
+    },
+    {
+      "name": "VEA_RESERVED_FINAL_REVIEW_KO_V1_20261206(1).md",
+      "library_file_id": "libfile_fde3_f-119e0fab109481919d9d56314dd26615_088da33fd7ec8191aa35cfa777e143ca",
+      "bytes": 22516,
+      "sha256": "4c329ee4803ba5d020de4364e50fbe67e4ea0816d50e53e67afccca912ec470e",
+      "content_access": "provided scratch attachment"
+    },
+    {
+      "name": "VEA_TO_MAIN_HANDOFF_V1_20261206(1).txt",
+      "library_file_id": "libfile_fde3_f-4b9ae966aea48191b3a44d3dcac79473_088da33fd7ec8191aa35cfa777e143ca",
+      "bytes": 4177,
+      "sha256": "1b8d61cd1e4eb089476c9d0283c832e4b723f79065a5d7bb2c5ef32b4d073e0f",
+      "content_access": "provided scratch attachment"
+    }
+  ],
+  "inner_compact": {
+    "name": "VEA_FORECAST_MAIN_20261205T045711Z_59a4e73f_RESERVED_COMPLETE_EVIDENCE.zip",
+    "bytes": 41668536,
+    "sha256": "b3b922cbec3b0c55ae5864403870190e9ec64d8ecbf7d7c98afe42a581203fe2"
+  },
+  "prior_source_manifest": "source_records/prior_population/EXTRACTION_PROVENANCE.json",
+  "original_raw_arrays_weights_and_all_metric_rows_included": false
+}

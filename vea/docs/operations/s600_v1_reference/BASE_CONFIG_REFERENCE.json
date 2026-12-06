@@ -1,0 +1,189 @@
+{
+  "schema": "JEET_R1_VEA_FORECAST_CONFIG_V2",
+  "version": "2.0.0",
+  "models": [
+    "dlinear",
+    "nlinear",
+    "tide",
+    "tsmixer",
+    "itransformer",
+    "patchtst",
+    "nbeats",
+    "nhits"
+  ],
+  "main_seeds": [
+    42,
+    123,
+    777
+  ],
+  "default_budget_hours": 72,
+  "model_settings": {
+    "dlinear": {
+      "global_cap": 5000,
+      "local_cap": 2000,
+      "alpha": 0.0001,
+      "base_learning_rate": 0.001,
+      "architecture": {},
+      "architecture_overrides": {},
+      "backend_options": {
+        "windows_batch_size": 128,
+        "inference_windows_batch_size": 128
+      }
+    },
+    "nlinear": {
+      "global_cap": 5000,
+      "local_cap": 2000,
+      "alpha": 0.0001,
+      "base_learning_rate": 0.001,
+      "architecture": {},
+      "architecture_overrides": {},
+      "backend_options": {
+        "windows_batch_size": 128,
+        "inference_windows_batch_size": 128
+      }
+    },
+    "tide": {
+      "global_cap": 9000,
+      "local_cap": 3000,
+      "alpha": 0.0001,
+      "base_learning_rate": 0.0005,
+      "architecture": {},
+      "architecture_overrides": {},
+      "backend_options": {
+        "windows_batch_size": 32,
+        "inference_windows_batch_size": 32
+      }
+    },
+    "tsmixer": {
+      "global_cap": 7000,
+      "local_cap": 3000,
+      "alpha": 0.0001,
+      "base_learning_rate": 0.0005,
+      "architecture": {},
+      "architecture_overrides": {},
+      "backend_options": {
+        "windows_batch_size": 8,
+        "inference_windows_batch_size": 8
+      }
+    },
+    "itransformer": {
+      "global_cap": 5000,
+      "local_cap": 3000,
+      "alpha": 0.0001,
+      "base_learning_rate": 0.0005,
+      "architecture": {
+        "hidden_size": 128,
+        "n_heads": 8,
+        "e_layers": 2
+      },
+      "architecture_overrides": {},
+      "backend_options": {
+        "windows_batch_size": 4,
+        "inference_windows_batch_size": 4
+      }
+    },
+    "patchtst": {
+      "global_cap": 10000,
+      "local_cap": 4500,
+      "alpha": 0.01,
+      "base_learning_rate": 0.0003,
+      "architecture": {
+        "patch_len": 24,
+        "stride": 12,
+        "encoder_layers": 3,
+        "n_heads": 8,
+        "hidden_size": 128,
+        "linear_hidden_size": 256
+      },
+      "architecture_overrides": {},
+      "backend_options": {
+        "windows_batch_size": 32,
+        "inference_windows_batch_size": 32
+      }
+    },
+    "nbeats": {
+      "global_cap": 9000,
+      "local_cap": 4000,
+      "alpha": 0.0001,
+      "base_learning_rate": 0.001,
+      "architecture": {},
+      "architecture_overrides": {},
+      "backend_options": {
+        "windows_batch_size": 64,
+        "inference_windows_batch_size": 64
+      }
+    },
+    "nhits": {
+      "global_cap": 9000,
+      "local_cap": 4000,
+      "alpha": 0.1,
+      "base_learning_rate": 0.001,
+      "architecture": {
+        "n_blocks": [
+          1,
+          1,
+          1
+        ],
+        "mlp_units": [
+          [
+            512,
+            512
+          ],
+          [
+            512,
+            512
+          ],
+          [
+            512,
+            512
+          ]
+        ],
+        "n_pool_kernel_size": [
+          2,
+          2,
+          1
+        ],
+        "n_freq_downsample": [
+          4,
+          2,
+          1
+        ]
+      },
+      "architecture_overrides": {},
+      "backend_options": {
+        "windows_batch_size": 64,
+        "inference_windows_batch_size": 64
+      }
+    }
+  },
+  "training_policy": {
+    "batch_size": 32,
+    "valid_batch_size": 32,
+    "windows_batch_size": 64,
+    "inference_windows_batch_size": 64,
+    "num_threads": 8,
+    "checkpoint_stride": 250,
+    "minimum_transfer_fraction": 0.5,
+    "training_step_size": 1,
+    "lr_scheduler_step": 2500,
+    "lr_scheduler_gamma": 0.5
+  },
+  "mask_policy": {
+    "valid_hour": "four original quarterhour readings finite and nonnegative",
+    "history_hours": 168,
+    "horizon_hours": 24,
+    "origin_stride_hours": 24,
+    "history_required_fraction": 1.0,
+    "target_required_fraction": 1.0,
+    "imputation": "NONE",
+    "zero_is_observed": true,
+    "signed_values_preserved": true,
+    "shared_panel_history_gate": true,
+    "panel_gate_rationale": "TSMixer/iTransformer Global input requires every frozen cohort channel; an invalid history in any channel excludes that origin across all compared models/methods without imputation. Individual target validity remains per-site. Extra panel exclusions are reported separately.",
+    "reserved_quality_known_but_no_forecasts_errors_tuning": true
+  },
+  "default_device": "auto",
+  "resume_policy": "verified complete states reused; interrupted/failed states restart in new preserved attempt, not optimizer continuation",
+  "oom_policy": "no silent method-specific backoff; preserve failures; before RESERVED create reasoned new development config with common batch settings within model and new experiment lineage",
+  "scope": "Eight models, frozen Spectral K5, one fixed S300 or S600 sample, three prediction seeds; no standalone EWELD B5 prerequisite"
+}

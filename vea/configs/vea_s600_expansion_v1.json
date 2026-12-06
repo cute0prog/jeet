@@ -1,0 +1,33 @@
+{
+  "schema": "JEET_VEA_S600_EXTENSION_CONFIG_V1",
+  "version": "1.0.0",
+  "scope": "ONE_FIXED_S600_AFTER_ACCEPTED_S300",
+  "authority_reference": "vea/docs/operations/s600_v1_reference",
+  "reference_manifest_sha256": "7861a873a12dc673a251ea62569bd9c04c3365e48e771cf8dc05ae3b78bfcc7c",
+  "s300_run_relative": "vea/results/forecast_v2/VEA_FORECAST_MAIN_20261205T045711Z_59a4e73f",
+  "population_relative": "vea/results/population/VEA_POPULATION_20261204T230705Z_05836b73",
+  "s300_experiment_signature": "a9aa28b88f0aba3898edb42ac71852600ddb5dc6222cd8a027f7d144b6d03a0c",
+  "s300_contract_sha256": "61c1d14b9838938a8ab071cd18280628bd289ec8b409d6b6272e84da3ad02187",
+  "s300_reserved_seal_sha256": "820b69428826871f5019060a957b10bb34bb1a576fa017e0b78b0976ffbb086e",
+  "original_source_hashes": {
+    "vea_forecast_backend_v2.py": "cbc18390c27ed7ed214cb7af1de47561ac04dff9ad0ad524458f5c6c81b30c77",
+    "vea_forecast_data_v2.py": "8db41d0e00b3e0eec45951574fb14ee83832119983fd915e54b0fdcea9b85f47",
+    "vea_forecast_science_v2.py": "b0f4fac108955405982e8b664ce8552e0659a6bf3da1d072561bf8ebfba91297",
+    "vea_forecast_v2.py": "1dd4bb1d60c80c5b36487c32095b638ba7f6afbc89f3f65912ed935b046c5fc0"
+  },
+  "s600_sorted_ids_sha256": "06459b0ef8199afa2fa6662fec66d16923cf41064dbc939f768507476baaa1b6",
+  "budget_hours": 72,
+  "cost_buffer_fraction": 0.25,
+  "deadline_kst": "2026-12-09T23:59:59+09:00",
+  "technical_probe": {
+    "seed": 42,
+    "cluster": 1,
+    "global_steps": 200,
+    "local_steps": 100,
+    "input_origins": 3,
+    "history_role": "DEV",
+    "target_values_or_errors_used": false,
+    "production_fits_reused": false
+  },
+  "development_change_reason": "Master 2026-12-06 authorized exactly one previously frozen nested S600 sample-expansion sensitivity after observing accepted S300 RESERVED; original S300 preserved, no new independent time holdout, no additional parameter/model/seed search."
+}

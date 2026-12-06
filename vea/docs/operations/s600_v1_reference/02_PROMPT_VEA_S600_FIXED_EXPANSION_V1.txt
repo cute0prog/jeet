@@ -1,0 +1,185 @@
+[VEA 전담 — S300 수용 후 고정 S600 표본 확대]
+기준일: 2026-12-06, Asia/Seoul
+원고: JEET EETE-D-26-03518
+
+0. 목적과 한 개 산출물
+
+Master는 VEA S300·Spectral K5·8모델·3seed의 RESERVED 결과를 수용했다.
+사용자가 실제 작업이 예상보다 빠르게 끝나 600/900/1200개로 확대할 필요가 있는지 검토를 요청했고,
+이번 추가 범위는 사전에 정해진 nested S600 한 가지로 정리했다.
+S300은 원 기본 외부 사례로 보존하고 S600은 표본 확대 민감도로 보고한다.
+900/1200, 다른 군집법, 추가 seed, max_steps/alpha/n0 탐색을 자동 추가하지 않는다.
+
+이번 채팅 산출물은 다음 ZIP 한 개다.
+JEET_R1_VEA_S600_FIXED_EXPANSION_TOOLS_V1.zip
+
+확대 계약, 실제 설치/검사/학습/재개/평가/수집 명령과 필요한 최소 도구 보완을 완성한다.
+기존 V2가 이미 S600을 지원하면 그 실행 경로를 사용한다. 불필요한 전체 재구현은 하지 않는다.
+사용자 PC에서 실행하지 않은 학습/shape/속도를 완료 또는 실측이라고 보고하지 않는다.
+
+1. 첨부와 기준 근거
+
+직접 첨부한 JEET_R1_VEA_S300_MASTER_ACCEPTANCE_AND_S600_HANDOFF_20261206_V1.zip을 먼저 읽는다.
+
+- 01_MASTER_REVIEW_KO.md
+- MASTER_DECISION_AND_S600_SCOPE.json
+- evidence/VEA_S300_NUMERIC_MASTER_REVIEW.md
+- evidence/VEA_RUNTIME_SCALING_REVIEW.md
+- evidence/VEA_SAMPLING_INTEGRITY_REVIEW.md
+- source_records/current_run/의 실제 S300 계약/설정/상태/보정 요약
+- source_records/prior_population/의 저장 S300/S600 ID·설계·membership·품질 이벤트
+
+이 패키지는 원 66MB 결과 전체, raw arrays, weights를 포함한 백업이 아니다.
+기존 전담 채팅과 사용자 PC의 실제 소스·Population·Main을 계속 사용한다.
+프로젝트-only 채팅에서 Library 접근을 요구하지 않는다. 필요한 자료가 실제로 없으면 특정 파일만 명시한다.
+
+2. 보존할 현재 실행
+
+Root: D:\jeet_vea
+Population: D:\jeet_vea\vea\results\population\VEA_POPULATION_20261204T230705Z_05836b73
+S300 Main: D:\jeet_vea\vea\results\forecast_v2\VEA_FORECAST_MAIN_20261205T045711Z_59a4e73f
+
+S300 experiment signature:
+a9aa28b88f0aba3898edb42ac71852600ddb5dc6222cd8a027f7d144b6d03a0c
+Population signature:
+46aa3a1c424a9ae1def426079f3737155fa2e0e9e3489e9a3c591a34c39c2ffc
+Population manifest SHA256:
+61cbab1459b55bfad816b4bfd813c100a5f18ab1eeb5412cf38ec6bbeffe3f38
+
+S300의 가중치·예측·계약·DEV 계수·92일 원 결과와 원본 완료 기록을 덮어쓰지 않는다.
+S600은 별도 runID/fingerprint와 명확한 sample 이름으로 생성한다.
+기존 환경 Python 3.10.10/PyTorch 2.5.1+cu121/NeuralForecast 3.1.9/Lightning 2.5.6을 근거로 한다.
+venv 경로와 PowerShell 진입점의 실제 이름은 현재 설치 소스·명령 기록에서 확인해 제시한다.
+다른 PC의 경로나 존재하지 않는 명령을 추정해서 쓰지 않는다.
+
+3. 저장 표본을 그대로 사용
+
+TRAIN 적격 제조업 프로파일 2835, frozen Spectral K5 seed 42를 유지한다.
+S300 39/88/77/74/22와 S600 79/175/153/148/45의 원 membership을 그대로 사용한다.
+S300은 S600에 완전히 포함된다. 추가 수는 40/87/76/74/23이다.
+원 sampling seed 20261205, 군집별 uniform permutation prefix, 저장 rank·quota·weight를 검증한다.
+원 할당은 minimum-one capped highest-averages이다. 임의의 다른 층화추출로 바꾸지 않는다.
+
+S600 정렬 ID 목록의 원 hash:
+06459b0ef8199afa2fa6662fec66d16923cf41064dbc939f768507476baaa1b6
+
+위 hash는 정렬 ID를 compact JSON/UTF8로 인코딩한 값이며 CSV 전체 hash가 아니다.
+S600_IDS.csv 및 SAMPLE_MEMBERSHIP.csv의 원파일 hash는 첨부 manifest로 확인한다.
+둘 다 TRAIN 평균/피크 상위 10프로파일이 포함되지 않는다. 표본 재추첨·상위 대상 추가로 같은 S600을 변형하지 않는다.
+
+4. 고정 실험과 새로운 학습
+
+모델 8개: DLinear/NLinear/TiDE/TSMixer/iTransformer/PatchTST/NBEATS/NHITS.
+학습 seed 42/123/777, 동일 고객 반복 실행이며 900 또는 1800개 독립 표본이 아니다.
+TRAIN 2016년 1–6월, MONITOR 7월, DEV 8–9월, RESERVED 10–12월.
+input 168h, horizon 24h, origin stride 24h.
+원자료 kW의 시간 평균, 기존 valid_hour/history/target/mask/scaler 정책을 유지한다.
+0은 유효 관측값이다. 음수/비유한값은 원값을 보존하고 현재 mask 규칙으로 처리한다.
+각 시간의 4개 15분값이 finite/nonnegative이어야 유효하며, 전체 패널 168h 이력 gate를 유지한다.
+누락 대치, clipping, epsilon 변경, 사후 고객 제외는 하지 않는다.
+
+S600 Global을 새로 학습하고 그 Global을 해당 모델/seed의 FullFT/L2-SP 초기값 및 anchor로 사용한다.
+S600 Scratch/local 전이 학습과 DEV 계수 80개를 새로 계산한다.
+S300 가중치·계수를 S600 학습 완료나 재사용 완료로 표시하지 않는다.
+원자료·전처리 cache·Population/cluster/sample metadata는 검증 후 재사용 가능하다.
+현재 모델별 max_steps, alpha, lr, architecture, batch, windows_batch_size, scheduler,
+early stopping, best checkpoint 복원 규칙을 유지한다.
+n0=75 유지, 실제 local TRAIN 참여 대상 수를 n으로 사용한다.
+표본 수와 함께 size factor도 달라지는 것을 기록한다.
+동일 step 상한은 동일 epoch/고객당 동일 학습 노출을 뜻하지 않으므로 그렇게 주장하지 않는다.
+OOM 등의 문제로 설정 변경이 필요하면 해당 실패와 원인을 보존하고 새 DEV 설정 계보로 구분한다.
+어떤 한 방법에만 조용히 batch/cap을 줄이거나 RESERVED 성능으로 설정을 선택하지 않는다.
+
+5. TSMixer 실제 전이 범위 검사
+
+S300에서 278/300은 structural Global fallback, 22개만 실제 local 전이였다.
+현재 기록상 전이 원소 60968, local 원소 60968+1604n이므로 최소 전이 비율 0.5는 n<=38에서만 충족한다.
+같은 architecture/규칙의 S600 예상 전이 비율은 32.4844/17.8442/19.8995/20.4344/45.7896%다.
+5군집 모두 Global fallback이 예상되지만, 이는 아직 새 shape 실측 결과가 아니다.
+S600 실제 shape를 생성하고 전이 가능 원소 수/분모/ratio/판정을 기록한다.
+통과시키려고 0.5 기준, architecture 또는 군집 배정을 바꾸지 않는다.
+TSMixer가 모두 fallback이고 다른 7모델이 정상 작동하면 logical 384 = actual fit 354 + fallback 30이다.
+Global 24/Scratch 120/FullFT 105/L2SP 105 실제 fit, FT 15+L2SP 15 fallback이 예상된다.
+actual fit와 fallback, 실제 adapted 대상 coverage를 분리한다. fallback을 지역 학습 성공으로 세지 않는다.
+TSMixer Global/Scratch와 명시적 fallback 결과는 표에 유지하되 지역 전이 효과로 해석하지 않는다.
+예상과 다르면 실제 원소·shape·소스 차이를 기록하고 근거로 설명한다.
+
+6. S600의 예상 품질 지원 변화
+
+저장 품질 기록에서 S600에만 추가되는 ID401은 2016-10-22에 음수 15분값 7개가 있다.
+18:15/18:30/18:45/19:00/21:00/21:15/21:30이며 18시·19시·21시 3시간이 무효가 된다.
+TRAIN/MONITOR/DEV에는 해당 음수가 없다. S600의 보고된 비유한값 수는 전 구간 0이다.
+현재 규칙으로 예상하면 10/22는 ID401의 target 평가가 제외되고,
+10/23–10/29의 7개 원점은 168h 전체 패널 이력 조건으로 모든 대상에서 제외된다.
+예상 S600 site-origins 50999, target-hours 1223976,
+공통 S300은 85원점/대상, target-hours 612000이다.
+이 수치는 METADATA_DERIVATION_NOT_ACTUAL_S600_KEY_BUILD로 표기한다.
+PC에서 실제 S600 keys/support를 생성·검증하고 확정한다. 예상과 다르면 정의/시간축/mask를 확인한다.
+92원점이 아니라는 이유로 ID401를 제외하거나 음수를 0으로 변경하지 않는다.
+RESERVED 품질 지원은 기존 계약의 허용 범위에서 확인하되 성능을 표본 선택에 사용하지 않는다.
+
+7. 핵심 비교: 같은 대상과 같은 시간 키
+
+S300 원 92일 결과는 그대로 보존한다.
+추가 결과는 다음과 같이 별도 산출한다.
+
+A. S600 전체 적격 지원 결과.
+B. S600 학습 모델의 기존 S300 대상 결과.
+C. S600 학습 모델의 추가 300(S600\S300) 결과.
+D. 기존 S300 예측을 B와 정확히 같은 site/origin/horizon keys로 재집계한 결과.
+
+B와 D에서 실제 target값/hash도 같은지 검사한다.
+예상대로 85원점이면 기존 S300 모델의 캐시 예측을 같은 85원점에서 무학습 재평가한다.
+기존 92일 요약과 새 85일 요약을 그대로 paired 차이로 쓰지 않는다.
+월별 요약 CSV만으로 임의 7일을 제거할 수 없다. 사용자 PC의 원 prediction cache 또는 정확한 origin별 loss를 사용한다.
+이 비교 때문에 S300을 재학습하지 않는다. 캐시가 없으면 없는 사실을 명시하고 필요 최소 입력을 특정한다.
+각 run의 relative gain은 각 run의 Global 기준으로 산출하며,
+공통 키에서 절대 MAE 차이/mean-relative gain/전체 MAE 감소율을 구분한다.
+평가 계산은 seed별 metric → 대상 안 3seed 평균 → 대상 동일 가중 평균이다. prediction ensemble이 아니다.
+설계 가중 요약은 보조표로 유지하고 전수 학습 성능의 불편 추정이라고 주장하지 않는다.
+
+8. 비용 갱신과 운영
+
+S300 실측 fit 합 15.099596h, DEV predict 25.4271min, Final 전체 40.7119min.
+과거 계획 S300 115.598h/S600 231.203h는 짧은 smoke 외삽이다.
+과거 BUDGET_REPORT는 보존하고 실제 main 모델별 시간/step과 S600 대표 실측으로 새 예상을 작성한다.
+단순 N 비례 fit 30.1992h는 참고 산술이며 측정/상한/완료 보장이 아니다.
+성능을 보는 scout가 아닌 실행 가능성·shape·시간 검사는 가능하다.
+기술 smoke와 production 상태를 분리하고 smoke를 본 학습 완료로 계산하지 않는다.
+기존 72h 예산과 12/9 주요 실험 마무리 목표에 맞춰 예상 종료와 실제 진행을 보인다.
+12월 10일 취합·12월 11일 1차 제출, 12월 14일 2차 제출 목표는 자동 변경하지 않는다.
+다른 GPU 프로세스 조회, VEA/EWELD 간 공통 GPU mutex를 차단 조건으로 추가하지 않는다.
+동일 run/작업공간 동시 쓰기 보호와 자기 CUDA 기능 검사는 유지한다.
+완료 상태 검증 재사용과 실패 작업의 새 attempt를 지원한다.
+원 정책은 interrupted fit의 optimizer 연속 재개가 아니라 새 attempt 재시작임을 정확히 안내한다.
+
+9. 반환 지표·파일
+
+전체 600/공통 300/추가 300 및 기존 S300 공통 키 재평가의 MAE/RMSE/sMAPE,
+Global/Scratch/FullFT/L2-SP/Raw/Fixed/Hierarchical/24h·168h naive를 포함한다.
+negative gain<0, severe gain<=-5%, tie를 구분하고 월·군집·seed별 예외를 함께 산출한다.
+월별 심한 악화 조합을 독립 고객 수로 세지 않는다.
+fallback 적용 대상과 실제 전이 대상을 분리한 TSMixer 표를 포함한다.
+공통 key 수·제외 원점·제외 대상-origin·정확한 target 일치·80 DEV cell·새 실행 계보·비용을 반환한다.
+CI/p-value는 이번 확대 범위에 추가하지 않고 기존 KEPCO/EWELD 통계를 복사하지 않는다.
+kWh와 kW를 섞어 전체 평균 MAE를 계산하지 않는다.
+
+S300의 RESERVED_site_metrics.csv.gz는 23.75MB여서 20MiB 수집 제한으로 누락됐던 이력이 있다.
+S600 필수 metrics는 파일 크기 때문에 조용히 skip하지 않는다.
+필수 파일 allowlist/분할/sidecar+manifest 중 검증 가능한 방식으로 전부 전달한다.
+분할 시 행수·키 coverage·원본 hash 또는 정확한 재조립 hash·각 part 해시·압축 방식을 기록한다.
+부분 실패에도 완료 자료와 실패표를 회수할 수 있는 Collect/PackTransfer를 지원한다.
+
+10. 과학적 해석과 최종 납품
+
+S600의 고정 membership은 S300 성능 이전에 정해졌지만, 이번 확대 실행 결정은 S300 RESERVED 관찰 후다.
+새로운 독립 시간 holdout, 성능을 전혀 보지 않은 전체 실험 설계로 표현하지 않는다.
+S300을 기본 사례로 보존하고 S600을 확대 민감도로 보고한다.
+S600 결과가 좋거나 나빠도 보존하며 더 유리한 표본만 선택하지 않는다.
+기존 R4.1 A4/다른 채팅 완료 상태를 이 도구 제작으로 변경하지 않는다.
+기존 'S300 후 S600 중복 회피' 비용 권고는 현재 실측과 사용자 확대 요청에 따라 이번 한 번의 S600으로 구체화한다.
+동일 S300 진단의 재실행이나 새 사용자 승인을 불필요한 선행 조건으로 넣지 않는다.
+
+ZIP 한 개 안에 새 계약·필요한 코드/PS 최소 보완·실제 사용 명령·재개/부분 회수·검증 기록·manifest를 완성한다.
+Windows/GPU를 실제로 검증하지 못했다면 그 범위를 명시한다.
+마지막에 사용자가 실행할 정확한 PowerShell 명령과 Master로 돌려보낼 결과 파일 위치를 안내한다.
