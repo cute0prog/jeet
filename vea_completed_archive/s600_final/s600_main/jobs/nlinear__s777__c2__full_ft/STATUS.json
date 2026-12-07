@@ -1,0 +1,68 @@
+{
+  "status": "COMPLETE",
+  "attempt": "attempt_001",
+  "started_utc": "2026-12-06T07:09:37.709284+00:00",
+  "pid": 19564,
+  "host": "DESKTOP-D3MEIOR",
+  "restart_of_prior_attempt": false,
+  "optimizer_continuation": false,
+  "job": {
+    "job_id": "nlinear__s777__c2__full_ft",
+    "model": "nlinear",
+    "seed": 777,
+    "method": "full_ft",
+    "cluster": 2,
+    "n_training_sites": 153
+  },
+  "fit": {
+    "status": "COMPLETE",
+    "model": "nlinear",
+    "method": "full_ft",
+    "seed": 777,
+    "local_fit_success": true,
+    "actual_steps": 2000,
+    "best_step": 1500,
+    "best_monitor_mae": 52.54372024536133,
+    "max_steps": 2000,
+    "cap_hit": true,
+    "stopping_reason": "CAP_REACHED",
+    "validation_checks": 20,
+    "last_five_checks_relative_improvement": 0.002726332599078614,
+    "best_in_final_10_percent_of_cap": false,
+    "fit_seconds": 64.07340830005705,
+    "transfer": {
+      "compatible": true,
+      "allow_partial": false,
+      "minimum_fraction": 0.5,
+      "transferred_parameter_fraction": 1.0,
+      "transferred_parameter_numel": 4056,
+      "total_parameter_numel": 4056,
+      "skipped_state_keys": [],
+      "missing_state_keys": [],
+      "compatible_parameter_names": [
+        "linear.bias",
+        "linear.weight"
+      ],
+      "reason": "PASS",
+      "global_state_sha256": "392616af15f02da6052de1fa3a51cd6f53ceea409e6b3098b5f30f5c6397c191"
+    },
+    "state_path": "model_state.pt",
+    "state_sha256": "fa59eb1ad1cb8612c0fa3b312609ac009e8458e88b0f665bfe1b1d557ef7a73f",
+    "n_training_sites": 153,
+    "train_hours": 4368,
+    "monitor_hours": 744,
+    "actual_learning_rate": 0.0002,
+    "scheduler": {
+      "kind": "StepLR",
+      "step_size": 2500,
+      "gamma": 0.5,
+      "interval": "step",
+      "cap_dependent": false
+    },
+    "cuda_peak_allocated_bytes": 232991232,
+    "best_restored": true,
+    "continuation": false,
+    "interrupted_fit_policy": "RESTART_NEW_ATTEMPT_NOT_CONTINUATION"
+  },
+  "finished_utc": "2026-12-06T07:10:46.818945+00:00"
+}

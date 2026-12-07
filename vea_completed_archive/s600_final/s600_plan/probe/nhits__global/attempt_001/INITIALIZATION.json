@@ -1,0 +1,8 @@
+{
+  "method": "global",
+  "pre_fit_state_content_sha256": "5d186c50986640db35804e62f93e736f3f48ab9662a60706e4e1c31031e953e6",
+  "global_state_sha256": null,
+  "transferred_parameter_fraction": 0.0,
+  "random_initialization": true,
+  "native_use_init_models": false
+}

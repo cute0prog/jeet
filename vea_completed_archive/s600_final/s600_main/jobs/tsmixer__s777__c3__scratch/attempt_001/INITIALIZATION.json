@@ -1,0 +1,8 @@
+{
+  "method": "scratch",
+  "pre_fit_state_content_sha256": "427e902a95d45990fd60c15861d2e02cefd369f07e6327ad6fb648f304caa0fd",
+  "global_state_sha256": null,
+  "transferred_parameter_fraction": 0.0,
+  "random_initialization": true,
+  "native_use_init_models": false
+}

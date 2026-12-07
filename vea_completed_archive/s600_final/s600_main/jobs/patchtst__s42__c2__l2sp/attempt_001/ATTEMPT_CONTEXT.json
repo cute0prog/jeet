@@ -1,0 +1,17 @@
+{
+  "status": "RUNNING",
+  "attempt": "attempt_001",
+  "started_utc": "2026-12-06T15:49:26.990591+00:00",
+  "pid": 19564,
+  "host": "DESKTOP-D3MEIOR",
+  "restart_of_prior_attempt": false,
+  "optimizer_continuation": false,
+  "job": {
+    "job_id": "patchtst__s42__c2__l2sp",
+    "model": "patchtst",
+    "seed": 42,
+    "method": "l2sp",
+    "cluster": 2,
+    "n_training_sites": 153
+  }
+}

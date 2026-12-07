@@ -1,0 +1,17 @@
+{
+  "status": "RUNNING",
+  "attempt": "attempt_001",
+  "started_utc": "2026-12-07T01:01:09.178073+00:00",
+  "pid": 19564,
+  "host": "DESKTOP-D3MEIOR",
+  "restart_of_prior_attempt": false,
+  "optimizer_continuation": false,
+  "job": {
+    "job_id": "nbeats__s777__c2__scratch",
+    "model": "nbeats",
+    "seed": 777,
+    "method": "scratch",
+    "cluster": 2,
+    "n_training_sites": 153
+  }
+}

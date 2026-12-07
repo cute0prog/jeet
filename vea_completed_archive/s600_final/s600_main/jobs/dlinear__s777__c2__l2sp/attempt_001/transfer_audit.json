@@ -1,0 +1,32 @@
+{
+  "compatible": true,
+  "allow_partial": false,
+  "minimum_fraction": 0.5,
+  "transferred_parameter_fraction": 1.0,
+  "transferred_parameter_numel": 8112,
+  "total_parameter_numel": 8112,
+  "skipped_state_keys": [],
+  "missing_state_keys": [],
+  "compatible_parameter_names": [
+    "linear_season.bias",
+    "linear_season.weight",
+    "linear_trend.bias",
+    "linear_trend.weight"
+  ],
+  "reason": "PASS",
+  "global_state_sha256": "285952b30176f1edee3dbe6e762822f187735077cce99207475a7d574479728d",
+  "l2sp": {
+    "alpha": 0.0001,
+    "epsilon": 1e-08,
+    "normalized_by_anchor_energy": true,
+    "formula": "mean_over_anchored_trainable_tensors(mean((theta-anchor)^2)/(mean(anchor^2)+1e-8))",
+    "anchor_tensors": 4,
+    "anchor_names": [
+      "linear_season.bias",
+      "linear_season.weight",
+      "linear_trend.bias",
+      "linear_trend.weight"
+    ],
+    "anchor_storage": "CPU_dict_outside_state_dict; device_cache_on_use"
+  }
+}

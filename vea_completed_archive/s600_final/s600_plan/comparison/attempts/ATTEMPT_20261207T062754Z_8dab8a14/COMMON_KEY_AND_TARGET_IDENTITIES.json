@@ -1,0 +1,48 @@
+{
+  "A_S600_ALL": {
+    "key_sha256": "0a84dc59104c7956ec8a1f3006b5e9229ac93123c9e7a7266299286be8188816",
+    "target_sha256": "be41f81112868758a74bb9a51972852a697de6f30ec084a0b9c14aebabfd1e64",
+    "site_count": 600,
+    "candidate_origins": 92,
+    "horizon": 24,
+    "valid_site_origins": 50999,
+    "valid_target_hours": 1223976,
+    "target_encoding": "finite common targets, origin/site/horizon C order, little-endian float64",
+    "unit": "kW"
+  },
+  "B_S600_ORIGINAL300_COMMON": {
+    "key_sha256": "1fbe1103f714b996a9acf415dc6b234ea9faabddbe6e73ab1a24c0427df9bc3c",
+    "target_sha256": "00f6b27cd0c30a643302d0d46792a286cf14eccd8b860843577f0d105d66ace7",
+    "site_count": 300,
+    "candidate_origins": 92,
+    "horizon": 24,
+    "valid_site_origins": 25500,
+    "valid_target_hours": 612000,
+    "target_encoding": "finite common targets, origin/site/horizon C order, little-endian float64",
+    "unit": "kW"
+  },
+  "C_S600_ADDITIONAL300": {
+    "key_sha256": "56ae6083d893c1dc031a02dee10a4dc19e507d34257f5ba75be6b7ce5431404d",
+    "target_sha256": "ff9223ce2be08c07acb93fe84a69c896d19503b60623723eb18c0a21523bca48",
+    "site_count": 300,
+    "candidate_origins": 92,
+    "horizon": 24,
+    "valid_site_origins": 25499,
+    "valid_target_hours": 611976,
+    "target_encoding": "finite common targets, origin/site/horizon C order, little-endian float64",
+    "unit": "kW"
+  },
+  "D_S300_COMMON": {
+    "key_sha256": "1fbe1103f714b996a9acf415dc6b234ea9faabddbe6e73ab1a24c0427df9bc3c",
+    "target_sha256": "00f6b27cd0c30a643302d0d46792a286cf14eccd8b860843577f0d105d66ace7",
+    "site_count": 300,
+    "candidate_origins": 92,
+    "horizon": 24,
+    "valid_site_origins": 25500,
+    "valid_target_hours": 612000,
+    "target_encoding": "finite common targets, origin/site/horizon C order, little-endian float64",
+    "unit": "kW"
+  },
+  "B_D_exact_target_identity_equal": true,
+  "counts_are_actual_key_builds_on_this_host": true
+}

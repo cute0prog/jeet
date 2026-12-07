@@ -1,0 +1,215 @@
+{
+  "status": "COMPLETE",
+  "actual_steps": 4000,
+  "best_step": 3600,
+  "best_monitor_mae": 24.0837345123291,
+  "max_steps": 4000,
+  "validation_checks": 40,
+  "history": [
+    {
+      "step": 100,
+      "monitor_mae_native": 26.144424438476562,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 200,
+      "monitor_mae_native": 25.99797821044922,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 300,
+      "monitor_mae_native": 25.78399658203125,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 400,
+      "monitor_mae_native": 25.899009704589844,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 500,
+      "monitor_mae_native": 26.159317016601562,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 600,
+      "monitor_mae_native": 26.34596824645996,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 700,
+      "monitor_mae_native": 25.97626304626465,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 800,
+      "monitor_mae_native": 25.945022583007812,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 900,
+      "monitor_mae_native": 25.957122802734375,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 1000,
+      "monitor_mae_native": 25.912450790405273,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 1100,
+      "monitor_mae_native": 25.57118797302246,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 1200,
+      "monitor_mae_native": 26.14475440979004,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 1300,
+      "monitor_mae_native": 26.099435806274414,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 1400,
+      "monitor_mae_native": 25.646936416625977,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 1500,
+      "monitor_mae_native": 25.654996871948242,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 1600,
+      "monitor_mae_native": 25.813344955444336,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 1700,
+      "monitor_mae_native": 25.316049575805664,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 1800,
+      "monitor_mae_native": 25.457534790039062,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 1900,
+      "monitor_mae_native": 25.917272567749023,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 2000,
+      "monitor_mae_native": 25.015798568725586,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 2100,
+      "monitor_mae_native": 24.88678741455078,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 2200,
+      "monitor_mae_native": 25.315567016601562,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 2300,
+      "monitor_mae_native": 25.34761619567871,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 2400,
+      "monitor_mae_native": 25.18317222595215,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 2500,
+      "monitor_mae_native": 25.821243286132812,
+      "learning_rate": 0.0001
+    },
+    {
+      "step": 2600,
+      "monitor_mae_native": 24.65608024597168,
+      "learning_rate": 0.0001
+    },
+    {
+      "step": 2700,
+      "monitor_mae_native": 24.868911743164062,
+      "learning_rate": 0.0001
+    },
+    {
+      "step": 2800,
+      "monitor_mae_native": 24.582061767578125,
+      "learning_rate": 0.0001
+    },
+    {
+      "step": 2900,
+      "monitor_mae_native": 24.5730037689209,
+      "learning_rate": 0.0001
+    },
+    {
+      "step": 3000,
+      "monitor_mae_native": 24.44830322265625,
+      "learning_rate": 0.0001
+    },
+    {
+      "step": 3100,
+      "monitor_mae_native": 24.496713638305664,
+      "learning_rate": 0.0001
+    },
+    {
+      "step": 3200,
+      "monitor_mae_native": 24.181793212890625,
+      "learning_rate": 0.0001
+    },
+    {
+      "step": 3300,
+      "monitor_mae_native": 24.493576049804688,
+      "learning_rate": 0.0001
+    },
+    {
+      "step": 3400,
+      "monitor_mae_native": 24.4837589263916,
+      "learning_rate": 0.0001
+    },
+    {
+      "step": 3500,
+      "monitor_mae_native": 24.243642807006836,
+      "learning_rate": 0.0001
+    },
+    {
+      "step": 3600,
+      "monitor_mae_native": 24.0837345123291,
+      "learning_rate": 0.0001
+    },
+    {
+      "step": 3700,
+      "monitor_mae_native": 24.115514755249023,
+      "learning_rate": 0.0001
+    },
+    {
+      "step": 3800,
+      "monitor_mae_native": 24.120756149291992,
+      "learning_rate": 0.0001
+    },
+    {
+      "step": 3900,
+      "monitor_mae_native": 24.404653549194336,
+      "learning_rate": 0.0001
+    },
+    {
+      "step": 4000,
+      "monitor_mae_native": 24.241605758666992,
+      "learning_rate": 0.0001
+    }
+  ],
+  "native_initialization_content_sha256": "b591f620526496b8c20bafb352100309133f5370e2ab1bfa0a919541e019627b",
+  "elapsed_seconds": 258.07021159958094,
+  "stopping_reason": "CAP_REACHED",
+  "checkpoint_continuation_supported": false,
+  "interrupted_fit_policy": "RESTART_IN_NEW_ATTEMPT_WITH_ORIGINAL_INITIALIZATION"
+}

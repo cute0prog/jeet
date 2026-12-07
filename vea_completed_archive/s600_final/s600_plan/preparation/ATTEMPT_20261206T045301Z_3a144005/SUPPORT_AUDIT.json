@@ -1,0 +1,154 @@
+{
+  "status": "PASS",
+  "measurement": "ACTUAL_POPULATION_ARRAY_MASKS",
+  "expected_metadata_derivation": {
+    "common_site_origins": 50999,
+    "common_target_hours": 1223976,
+    "common_s300_target_hours": 612000,
+    "panel_history_excluded_days": [
+      "2016-10-23",
+      "2016-10-24",
+      "2016-10-25",
+      "2016-10-26",
+      "2016-10-27",
+      "2016-10-28",
+      "2016-10-29"
+    ]
+  },
+  "observed": {
+    "common_site_origins": 50999,
+    "common_target_hours": 1223976,
+    "common_s300_target_hours": 612000,
+    "panel_history_excluded_days": [
+      "2016-10-23",
+      "2016-10-24",
+      "2016-10-25",
+      "2016-10-26",
+      "2016-10-27",
+      "2016-10-28",
+      "2016-10-29"
+    ]
+  },
+  "splits": {
+    "MONITOR": {
+      "candidate_origins": 31,
+      "candidate_site_origins": 18600,
+      "base_quality_valid_site_origins": 18600,
+      "invalid_history_site_origins": 0,
+      "invalid_target_site_origins": 0,
+      "incomplete_panel_history_origins": 0,
+      "additional_panel_history_excluded_site_origins": 0,
+      "common_site_origins": 18600,
+      "common_target_hours": 446400,
+      "sample": "S600",
+      "split": "MONITOR",
+      "short_dev": false,
+      "key_digest": "902fc4643fede2a78967a9a7af5257c25eb2cb9317da07a81b59b0a95acf7afe",
+      "zero_is_observed": true,
+      "imputation": "NONE",
+      "multivariate_shared_panel_history_gate": true
+    },
+    "DEV": {
+      "candidate_origins": 61,
+      "candidate_site_origins": 36600,
+      "base_quality_valid_site_origins": 36600,
+      "invalid_history_site_origins": 0,
+      "invalid_target_site_origins": 0,
+      "incomplete_panel_history_origins": 0,
+      "additional_panel_history_excluded_site_origins": 0,
+      "common_site_origins": 36600,
+      "common_target_hours": 878400,
+      "sample": "S600",
+      "split": "DEV",
+      "short_dev": false,
+      "key_digest": "4be371ac40728c403cfd9572c4bb71efb2860ad92bfb56877630ae15c3b12443",
+      "zero_is_observed": true,
+      "imputation": "NONE",
+      "multivariate_shared_panel_history_gate": true
+    },
+    "RESERVED": {
+      "candidate_origins": 92,
+      "candidate_site_origins": 55200,
+      "base_quality_valid_site_origins": 55192,
+      "invalid_history_site_origins": 7,
+      "invalid_target_site_origins": 1,
+      "incomplete_panel_history_origins": 7,
+      "additional_panel_history_excluded_site_origins": 4193,
+      "common_site_origins": 50999,
+      "common_target_hours": 1223976,
+      "sample": "S600",
+      "split": "RESERVED",
+      "short_dev": false,
+      "key_digest": "7c3dc4d0bd6d72a78ad584f8443a8e072c1626c22340937c20685e72a61a5a8b",
+      "zero_is_observed": true,
+      "imputation": "NONE",
+      "multivariate_shared_panel_history_gate": true
+    }
+  },
+  "excluded_origins": [
+    {
+      "origin_hour": 7080,
+      "origin": "2016-10-22T00",
+      "whole_panel_history_excluded": false,
+      "excluded_site_origins": 1,
+      "invalid_target_ids": [
+        "401"
+      ]
+    },
+    {
+      "origin_hour": 7104,
+      "origin": "2016-10-23T00",
+      "whole_panel_history_excluded": true,
+      "excluded_site_origins": 600,
+      "invalid_target_ids": []
+    },
+    {
+      "origin_hour": 7128,
+      "origin": "2016-10-24T00",
+      "whole_panel_history_excluded": true,
+      "excluded_site_origins": 600,
+      "invalid_target_ids": []
+    },
+    {
+      "origin_hour": 7152,
+      "origin": "2016-10-25T00",
+      "whole_panel_history_excluded": true,
+      "excluded_site_origins": 600,
+      "invalid_target_ids": []
+    },
+    {
+      "origin_hour": 7176,
+      "origin": "2016-10-26T00",
+      "whole_panel_history_excluded": true,
+      "excluded_site_origins": 600,
+      "invalid_target_ids": []
+    },
+    {
+      "origin_hour": 7200,
+      "origin": "2016-10-27T00",
+      "whole_panel_history_excluded": true,
+      "excluded_site_origins": 600,
+      "invalid_target_ids": []
+    },
+    {
+      "origin_hour": 7224,
+      "origin": "2016-10-28T00",
+      "whole_panel_history_excluded": true,
+      "excluded_site_origins": 600,
+      "invalid_target_ids": []
+    },
+    {
+      "origin_hour": 7248,
+      "origin": "2016-10-29T00",
+      "whole_panel_history_excluded": true,
+      "excluded_site_origins": 600,
+      "invalid_target_ids": []
+    }
+  ],
+  "common_s300_valid_origins_per_site": [
+    85
+  ],
+  "common_s300_key_digest": "94f53ca874b02b59ea03c83f21ba1e4b1d8bf71bcbd12fb1244fa5826ed59e50",
+  "reserved_targets_read": false,
+  "performance_used_for_sample_selection": false
+}

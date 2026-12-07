@@ -1,0 +1,21 @@
+{
+  "status": "COMPLETE",
+  "job": {
+    "job_id": "tide__s777__global",
+    "model": "tide",
+    "seed": 777,
+    "method": "global",
+    "cluster": null,
+    "n_training_sites": 600
+  },
+  "experiment_signature": "cbfe544a9a9a049d3666aa47749a14d5a5b8d165adee0d1d40bb9bd93a8664ef",
+  "seconds": 19.234000000171363,
+  "artifacts": [
+    {
+      "path": "predictions/RESERVED/tide__s777__global.npz",
+      "size": 5209292,
+      "sha256": "e842a291a978ab45f81b3b98fcd55a8576ebc1c4338ed744145b34eec4ae85bd"
+    }
+  ],
+  "finished_utc": "2026-12-07T05:50:06.523519+00:00"
+}

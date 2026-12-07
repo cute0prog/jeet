@@ -1,0 +1,17 @@
+{
+  "plan_relative": "vea/results/s600_expansion_v1/VEA_S600_PLAN_20261206T045301Z_85472e23",
+  "plan_signature": "294cf00c3ca849c7709b93c1f78d5fc4b2bd3a1e8101ad13d3a8121e1b3dc515",
+  "parent_s300_signature": "a9aa28b88f0aba3898edb42ac71852600ddb5dc6222cd8a027f7d144b6d03a0c",
+  "extension_sources": {
+    "vea/code/vea_s600_expansion_v1.py": "ad2868222b4a16a6c24b397fbd190e8a09ebc476b1ccae75b104e48948fcd661",
+    "vea/code/vea_s600_compare_v1.py": "e673abc5e439dfdf3bf876db0c0cf9d05e8a682cd745b95007f5d8c9b42e0b86",
+    "vea/scripts/RUN_VEA_S600_V1.ps1": "10d0097ed647fa4a7736041d30fde639af8ef2b88d218631ee46028179eeac68",
+    "vea/configs/vea_s600_expansion_v1.json": "3571e0359de73a08297fb4d71bf7e64f3ab5d5abe5d471891266ad0113b4bc2c"
+  },
+  "reference_manifest_sha256": "7861a873a12dc673a251ea62569bd9c04c3365e48e771cf8dc05ae3b78bfcc7c",
+  "preparation_seal_sha256": "b2ec3510d33961475ae11019722c1d4ef2906ebd28a3281f87e32d2e9a6baa1a",
+  "probe_seal_sha256": "5ff178a36930ad2aa7a1b49914396be809ccb5777233064c30fe7e64a7e58e70",
+  "membership_fixed_before_s300_results": true,
+  "expansion_decision_after_s300_reserved": true,
+  "comparison_definition": "old S300 caches and S600 forecasts on exact common site/origin/horizon/targets; no refit of S300"
+}

@@ -1,0 +1,16 @@
+{
+  "compatible": true,
+  "allow_partial": false,
+  "minimum_fraction": 0.5,
+  "transferred_parameter_fraction": 1.0,
+  "transferred_parameter_numel": 4056,
+  "total_parameter_numel": 4056,
+  "skipped_state_keys": [],
+  "missing_state_keys": [],
+  "compatible_parameter_names": [
+    "linear.bias",
+    "linear.weight"
+  ],
+  "reason": "PASS",
+  "global_state_sha256": "392616af15f02da6052de1fa3a51cd6f53ceea409e6b3098b5f30f5c6397c191"
+}

@@ -1,0 +1,86 @@
+{
+  "status": "PASS",
+  "completed_technical_states": 32,
+  "expected_technical_states": 32,
+  "failures": [],
+  "production_states_completed": 0,
+  "runtime": {
+    "python": "3.10.10",
+    "executable": "C:\\Users\\jjunnie\\JEET_VEA\\.venv_paper310\\Scripts\\python.exe",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "packages": {
+      "torch": "2.5.1+cu121",
+      "neuralforecast": "3.1.9",
+      "pytorch-lightning": "2.5.6",
+      "numpy": "1.26.4",
+      "pandas": "2.2.3",
+      "scipy": "1.14.1",
+      "scikit-learn": "1.7.2",
+      "threadpoolctl": "3.6.0"
+    },
+    "backend": "2.0.0",
+    "cuda_runtime": "12.1",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce GTX 1080",
+    "neuralforecast_source_files": [
+      {
+        "package_path": "core.py",
+        "sha256": "5a253f3b69282035e033d9cf6ce9ec87ddbea2a14e805f19a3b3b2e80eb52328",
+        "bytes": 115198
+      },
+      {
+        "package_path": "common/_base_model.py",
+        "sha256": "7eaa521bcc161004718ec202c2a23dac4fe64b31b21a1eed963628d61e409822",
+        "bytes": 112766
+      },
+      {
+        "package_path": "common/_scalers.py",
+        "sha256": "8c010e4c3c88bc3e84e044a227f5fe3a4c5c0abea1168199cd8970f561090e9f",
+        "bytes": 18098
+      },
+      {
+        "package_path": "models/dlinear.py",
+        "sha256": "da8e4f4df56bcdcb23cd5919025238747ebbabdf60994e4acc255449dd6ea821",
+        "bytes": 8897
+      },
+      {
+        "package_path": "models/nlinear.py",
+        "sha256": "da46da82e6dac833265b80a24453e406768917928b30b78591a83fa1f66e638d",
+        "bytes": 7410
+      },
+      {
+        "package_path": "models/tide.py",
+        "sha256": "ab54ae07d46a2fd0c4201a50dca144e2cfedee4c2291cd944b1378b84a34cc60",
+        "bytes": 14117
+      },
+      {
+        "package_path": "models/tsmixer.py",
+        "sha256": "414cebd810582a0cef1239dee2f1daa7d87745a2ca59c7c4fdddffa6fa8d8ee1",
+        "bytes": 11623
+      },
+      {
+        "package_path": "models/itransformer.py",
+        "sha256": "65cdc205aa72dab7aff6c79f7ca4f1ff01553054f45628eb24209fd5cf60a4ad",
+        "bytes": 10575
+      },
+      {
+        "package_path": "models/patchtst.py",
+        "sha256": "05abba098a018acf07d0c7f2dd79e14cf0ca6a757a8de7e4645a1947d4ccf929",
+        "bytes": 36341
+      },
+      {
+        "package_path": "models/nbeats.py",
+        "sha256": "3ef1e78d8cf9bff35a17d93ac36d5fcd7d575573ee6ef05a545bd17f81301bb9",
+        "bytes": 23674
+      },
+      {
+        "package_path": "models/nhits.py",
+        "sha256": "2f93f2b7332ba26514f70270c913b12a957c7c05f65bcb7cd0d8cc8b08165bd2",
+        "bytes": 18421
+      }
+    ],
+    "hostname": "DESKTOP-D3MEIOR",
+    "gpu_total_memory_bytes": 8589672448,
+    "cuda_arithmetic": "PASS"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "status": "COMPLETE",
+  "actual_steps": 1600,
+  "best_step": 800,
+  "best_monitor_mae": 99.51067352294922,
+  "max_steps": 4000,
+  "validation_checks": 16,
+  "history": [
+    {
+      "step": 100,
+      "monitor_mae_native": 103.5811996459961,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 200,
+      "monitor_mae_native": 102.27597045898438,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 300,
+      "monitor_mae_native": 101.39360046386719,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 400,
+      "monitor_mae_native": 103.9380111694336,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 500,
+      "monitor_mae_native": 100.68205261230469,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 600,
+      "monitor_mae_native": 101.20287322998047,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 700,
+      "monitor_mae_native": 103.71268463134766,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 800,
+      "monitor_mae_native": 99.51067352294922,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 900,
+      "monitor_mae_native": 99.55567932128906,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 1000,
+      "monitor_mae_native": 100.30331420898438,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 1100,
+      "monitor_mae_native": 99.77644348144531,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 1200,
+      "monitor_mae_native": 103.3680419921875,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 1300,
+      "monitor_mae_native": 100.37753295898438,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 1400,
+      "monitor_mae_native": 99.64432525634766,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 1500,
+      "monitor_mae_native": 100.04082489013672,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 1600,
+      "monitor_mae_native": 99.61006164550781,
+      "learning_rate": 0.0002
+    }
+  ],
+  "native_initialization_content_sha256": "3eebfdc6bb5ab8895fd83f63168ddf37391736aaa60f384ac265b6c717bd067d",
+  "elapsed_seconds": 137.10931470058858,
+  "stopping_reason": "EARLY_STOPPING",
+  "checkpoint_continuation_supported": false,
+  "interrupted_fit_policy": "RESTART_IN_NEW_ATTEMPT_WITH_ORIGINAL_INITIALIZATION"
+}

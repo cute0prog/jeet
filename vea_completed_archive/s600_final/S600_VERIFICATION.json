@@ -1,0 +1,284 @@
+{
+  "status": "PASS_WITH_DECLARED_VERIFICATION_BOUNDARIES",
+  "source_archives": [
+    {
+      "file": "VEA_FORECAST_S600_MAIN_20261206T052958Z_cdbd5780_REVIEW_20261207T053527Z_00d892da.zip",
+      "sha256": "58af4a1eeb1cd192dc6d043e12b86c17bc68e4a46123f87142484f520bc4e7a6",
+      "sidecar_match": true,
+      "manifest_count": 5280,
+      "bad": [],
+      "verification": {
+        "status": "PASS",
+        "completed_job_artifacts_verified": 384,
+        "expected_jobs": 384,
+        "scientific_complete": false,
+        "partial_is_not_full_comparison": true,
+        "experiment_signature": "cbfe544a9a9a049d3666aa47749a14d5a5b8d165adee0d1d40bb9bd93a8664ef"
+      },
+      "comparison": {
+        "status": "NOT_COMPLETED"
+      }
+    },
+    {
+      "file": "VEA_FORECAST_S600_MAIN_20261206T052958Z_cdbd5780_REVIEW_20261207T062734Z_4ce2874b.zip",
+      "sha256": "6a9f42627d36620effa4509027fdaf0d00dedab21a3b09b12f1836d19842135e",
+      "sidecar_match": true,
+      "manifest_count": 5672,
+      "bad": [],
+      "verification": {
+        "status": "PASS",
+        "completed_job_artifacts_verified": 384,
+        "expected_jobs": 384,
+        "scientific_complete": true,
+        "partial_is_not_full_comparison": true,
+        "experiment_signature": "cbfe544a9a9a049d3666aa47749a14d5a5b8d165adee0d1d40bb9bd93a8664ef"
+      },
+      "comparison": {
+        "status": "NOT_COMPLETED"
+      }
+    },
+    {
+      "file": "VEA_FORECAST_S600_MAIN_20261206T052958Z_cdbd5780_REVIEW_20261207T064041Z_3666f727.zip",
+      "sha256": "f3c53a3365ee350dd3b0092530b31cb0bb3ebec053241788880aeece1b0e5088",
+      "sidecar_match": true,
+      "manifest_count": 5709,
+      "bad": [],
+      "verification": {
+        "status": "PASS",
+        "completed_job_artifacts_verified": 384,
+        "expected_jobs": 384,
+        "scientific_complete": true,
+        "partial_is_not_full_comparison": true,
+        "experiment_signature": "cbfe544a9a9a049d3666aa47749a14d5a5b8d165adee0d1d40bb9bd93a8664ef"
+      },
+      "comparison": {
+        "status": "PASS",
+        "attempt_directory": "D:\\jeet_vea\\vea\\results\\s600_expansion_v1\\VEA_S600_PLAN_20261206T045301Z_85472e23\\comparison\\attempts\\ATTEMPT_20261207T062754Z_8dab8a14",
+        "comparison_signature": "0f72cd6b984c708a21f4ff1249b58ecb07dd8d363c934f6d697d941de15eb053",
+        "artifact_count": 33
+      }
+    },
+    {
+      "file": "VEA_FORECAST_S600_MAIN_20261206T052958Z_cdbd5780_REVIEW_20261207T064143Z_817803f3.zip",
+      "sha256": "b394fd98ed64824f2c53776ddc07f2aa73497d4089cc808aa769cb26ece380cf",
+      "sidecar_match": true,
+      "manifest_count": 5710,
+      "bad": [],
+      "verification": {
+        "status": "PASS",
+        "completed_job_artifacts_verified": 384,
+        "expected_jobs": 384,
+        "scientific_complete": true,
+        "partial_is_not_full_comparison": true,
+        "experiment_signature": "cbfe544a9a9a049d3666aa47749a14d5a5b8d165adee0d1d40bb9bd93a8664ef"
+      },
+      "comparison": {
+        "status": "PASS",
+        "attempt_directory": "D:\\jeet_vea\\vea\\results\\s600_expansion_v1\\VEA_S600_PLAN_20261206T045301Z_85472e23\\comparison\\attempts\\ATTEMPT_20261207T062754Z_8dab8a14",
+        "comparison_signature": "0f72cd6b984c708a21f4ff1249b58ecb07dd8d363c934f6d697d941de15eb053",
+        "artifact_count": 33
+      }
+    }
+  ],
+  "completion_seals": {
+    "s600_main/DEV_COMPLETE.json": {
+      "count": 391,
+      "bad": []
+    },
+    "s600_main/RESERVED_COMPLETE.json": {
+      "count": 392,
+      "bad": []
+    },
+    "s600_plan/comparison/attempts/ATTEMPT_20261207T062754Z_8dab8a14/COMPARISON_COMPLETE.json": {
+      "count": 33,
+      "bad": []
+    }
+  },
+  "s300_lineage_exact_original_file_checks": [
+    {
+      "path": "RUN_CONTRACT.json",
+      "size_match": true,
+      "sha256_match": true
+    },
+    {
+      "path": "RUN_CONTRACT_IDENTITY.json",
+      "size_match": true,
+      "sha256_match": true
+    },
+    {
+      "path": "CALIBRATION.json",
+      "size_match": true,
+      "sha256_match": true
+    },
+    {
+      "path": "DEV_COMPLETE.json",
+      "size_match": true,
+      "sha256_match": true
+    },
+    {
+      "path": "RESERVED_STARTED.json",
+      "size_match": true,
+      "sha256_match": true
+    },
+    {
+      "path": "RESERVED_COMPLETE.json",
+      "size_match": true,
+      "sha256_match": true
+    },
+    {
+      "path": "INPUT_AND_KEYS_MANIFEST.json",
+      "size_match": true,
+      "sha256_match": true
+    }
+  ],
+  "s300_authority_reference_semantic_match_original": true,
+  "fixed_contract_fields_equal": {
+    "models": true,
+    "seeds": true,
+    "clusters": true,
+    "history": true,
+    "horizon": true,
+    "origin_stride": true,
+    "unit": true,
+    "partition": true,
+    "cluster_seed": true,
+    "population_manifest_sha256": true,
+    "population_signature": true,
+    "model_settings": true,
+    "training_policy": true,
+    "mask_policy": true,
+    "methods": true,
+    "source_hashes": true,
+    "config_sha256": false,
+    "runtime_contract": true
+  },
+  "s600_contains_s300": true,
+  "support": {
+    "S600_all_site_origins": 50999,
+    "S300_common_site_origins": 25500,
+    "S300_original_site_origins": 27600,
+    "common_mask_equals_s600_subset": true,
+    "recorded_target_hash_equal_B_D": true
+  },
+  "seed_metric_aggregation": [
+    {
+      "group": "A_S600_ALL",
+      "raw_rows": 576000,
+      "mean_rows": 192000,
+      "keys_equal": true,
+      "max_abs_diff": {
+        "mae": 1.3642420526593924e-12,
+        "rmse": 9.094947017729282e-13,
+        "smape": 8.526512829121202e-14,
+        "bias": 2.2737367544323206e-13
+      }
+    },
+    {
+      "group": "B_S600_ORIGINAL300_COMMON",
+      "raw_rows": 288000,
+      "mean_rows": 96000,
+      "keys_equal": true,
+      "max_abs_diff": {
+        "mae": 9.094947017729282e-13,
+        "rmse": 9.094947017729282e-13,
+        "smape": 8.526512829121202e-14,
+        "bias": 2.2737367544323206e-13
+      }
+    },
+    {
+      "group": "C_S600_ADDITIONAL300",
+      "raw_rows": 288000,
+      "mean_rows": 96000,
+      "keys_equal": true,
+      "max_abs_diff": {
+        "mae": 1.3642420526593924e-12,
+        "rmse": 9.094947017729282e-13,
+        "smape": 5.684341886080802e-14,
+        "bias": 1.1368683772161603e-13
+      }
+    },
+    {
+      "group": "D_S300_COMMON",
+      "raw_rows": 288000,
+      "mean_rows": 96000,
+      "keys_equal": true,
+      "max_abs_diff": {
+        "mae": 9.094947017729282e-13,
+        "rmse": 9.094947017729282e-13,
+        "smape": 8.526512829121202e-14,
+        "bias": 2.2737367544323206e-13
+      }
+    }
+  ],
+  "main_summary_reaggregation": [
+    {
+      "group": "A_S600_ALL",
+      "rows": 192000,
+      "main_rows": 48000,
+      "mae_max_abs_diff": 1.4210854715202004e-14,
+      "negative_rate_max_abs_diff": 1.1102230246251565e-16,
+      "severe_rate_max_abs_diff": 1.1102230246251565e-16
+    },
+    {
+      "group": "B_S600_ORIGINAL300_COMMON",
+      "rows": 96000,
+      "main_rows": 24000,
+      "mae_max_abs_diff": 2.842170943040401e-14,
+      "negative_rate_max_abs_diff": 1.1102230246251565e-16,
+      "severe_rate_max_abs_diff": 1.1102230246251565e-16
+    },
+    {
+      "group": "C_S600_ADDITIONAL300",
+      "rows": 96000,
+      "main_rows": 24000,
+      "mae_max_abs_diff": 2.842170943040401e-14,
+      "negative_rate_max_abs_diff": 1.1102230246251565e-16,
+      "severe_rate_max_abs_diff": 6.938893903907228e-17
+    },
+    {
+      "group": "D_S300_COMMON",
+      "rows": 96000,
+      "main_rows": 24000,
+      "mae_max_abs_diff": 2.842170943040401e-14,
+      "negative_rate_max_abs_diff": 1.1102230246251565e-16,
+      "severe_rate_max_abs_diff": 1.1102230246251565e-16
+    }
+  ],
+  "monthly_severe_reaggregation": [
+    {
+      "group": "A_S600_ALL",
+      "computed_rows": 18,
+      "stored_rows": 18,
+      "unique_sites": 3,
+      "keys_match": true,
+      "worst_gain_pct": -13.717212033156066
+    },
+    {
+      "group": "B_S600_ORIGINAL300_COMMON",
+      "computed_rows": 8,
+      "stored_rows": 8,
+      "unique_sites": 1,
+      "keys_match": true,
+      "worst_gain_pct": -8.779781142385115
+    },
+    {
+      "group": "C_S600_ADDITIONAL300",
+      "computed_rows": 10,
+      "stored_rows": 10,
+      "unique_sites": 2,
+      "keys_match": true,
+      "worst_gain_pct": -13.717212033156066
+    },
+    {
+      "group": "D_S300_COMMON",
+      "computed_rows": 3,
+      "stored_rows": 3,
+      "unique_sites": 2,
+      "keys_match": true,
+      "worst_gain_pct": -6.305033720872723
+    }
+  ],
+  "dev_job_done_files_preserved": 384,
+  "dev_artifacts_preserved": true,
+  "scope_limit": "No GPU retraining, no raw target or prediction-tensor-based metric recomputation; B/D target hash equality is the sealed local comparison record, not independent raw target rehash. Source code bodies not all re-opened; contract hash and recorded lineage checks only."
+}

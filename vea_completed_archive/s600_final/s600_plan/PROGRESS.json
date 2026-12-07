@@ -1,0 +1,17 @@
+{
+  "utc": "2026-12-07T06:27:01.632179+00:00",
+  "counts": {
+    "COMPLETE": 354,
+    "FALLBACK_GLOBAL": 30
+  },
+  "logical_processed": 384,
+  "logical_expected": 384,
+  "actual_completed_fits": 354,
+  "structural_fallbacks": 30,
+  "actual_successful_fit_hours": 23.387553081910593,
+  "frozen_planning_hours_with_buffer": 62.96942924429346,
+  "not_an_optimizer_continuation": true,
+  "new_independent_holdout": false,
+  "deadline_kst": "2026-12-09T23:59:59+09:00",
+  "estimate_not_a_guarantee": true
+}

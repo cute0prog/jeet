@@ -1,0 +1,70 @@
+{
+  "status": "COMPLETE",
+  "attempt": "attempt_001",
+  "started_utc": "2026-12-06T06:14:21.072585+00:00",
+  "pid": 19564,
+  "host": "DESKTOP-D3MEIOR",
+  "restart_of_prior_attempt": false,
+  "optimizer_continuation": false,
+  "job": {
+    "job_id": "dlinear__s777__c1__full_ft",
+    "model": "dlinear",
+    "seed": 777,
+    "method": "full_ft",
+    "cluster": 1,
+    "n_training_sites": 175
+  },
+  "fit": {
+    "status": "COMPLETE",
+    "model": "dlinear",
+    "method": "full_ft",
+    "seed": 777,
+    "local_fit_success": true,
+    "actual_steps": 1500,
+    "best_step": 700,
+    "best_monitor_mae": 41.60670471191406,
+    "max_steps": 2000,
+    "cap_hit": false,
+    "stopping_reason": "EARLY_STOPPING",
+    "validation_checks": 15,
+    "last_five_checks_relative_improvement": 0.01378721310975827,
+    "best_in_final_10_percent_of_cap": false,
+    "fit_seconds": 52.35966600012034,
+    "transfer": {
+      "compatible": true,
+      "allow_partial": false,
+      "minimum_fraction": 0.5,
+      "transferred_parameter_fraction": 1.0,
+      "transferred_parameter_numel": 8112,
+      "total_parameter_numel": 8112,
+      "skipped_state_keys": [],
+      "missing_state_keys": [],
+      "compatible_parameter_names": [
+        "linear_season.bias",
+        "linear_season.weight",
+        "linear_trend.bias",
+        "linear_trend.weight"
+      ],
+      "reason": "PASS",
+      "global_state_sha256": "285952b30176f1edee3dbe6e762822f187735077cce99207475a7d574479728d"
+    },
+    "state_path": "model_state.pt",
+    "state_sha256": "d80ba3f3e9a8ad0295adc099c5b5b424fa37b892f48e4fb20a89d689731afa85",
+    "n_training_sites": 175,
+    "train_hours": 4368,
+    "monitor_hours": 744,
+    "actual_learning_rate": 0.0002,
+    "scheduler": {
+      "kind": "StepLR",
+      "step_size": 2500,
+      "gamma": 0.5,
+      "interval": "step",
+      "cap_dependent": false
+    },
+    "cuda_peak_allocated_bytes": 233058816,
+    "best_restored": true,
+    "continuation": false,
+    "interrupted_fit_policy": "RESTART_NEW_ATTEMPT_NOT_CONTINUATION"
+  },
+  "finished_utc": "2026-12-06T06:15:19.041786+00:00"
+}

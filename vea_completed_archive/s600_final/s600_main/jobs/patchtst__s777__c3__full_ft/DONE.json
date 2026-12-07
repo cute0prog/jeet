@@ -1,0 +1,195 @@
+{
+  "status": "COMPLETE",
+  "job": {
+    "job_id": "patchtst__s777__c3__full_ft",
+    "model": "patchtst",
+    "seed": 777,
+    "method": "full_ft",
+    "cluster": 3,
+    "n_training_sites": 148
+  },
+  "attempt": "attempt_001",
+  "attempt_directory": "jobs/patchtst__s777__c3__full_ft/attempt_001",
+  "experiment_signature": "cbfe544a9a9a049d3666aa47749a14d5a5b8d165adee0d1d40bb9bd93a8664ef",
+  "fit": {
+    "status": "COMPLETE",
+    "model": "patchtst",
+    "method": "full_ft",
+    "seed": 777,
+    "local_fit_success": true,
+    "actual_steps": 2000,
+    "best_step": 1200,
+    "best_monitor_mae": 130.63870239257812,
+    "max_steps": 4500,
+    "cap_hit": false,
+    "stopping_reason": "EARLY_STOPPING",
+    "validation_checks": 20,
+    "last_five_checks_relative_improvement": 0.01748307577845518,
+    "best_in_final_10_percent_of_cap": false,
+    "fit_seconds": 475.70437039993703,
+    "transfer": {
+      "compatible": true,
+      "allow_partial": false,
+      "minimum_fraction": 0.5,
+      "transferred_parameter_fraction": 1.0,
+      "transferred_parameter_numel": 445467,
+      "total_parameter_numel": 445467,
+      "skipped_state_keys": [],
+      "missing_state_keys": [],
+      "compatible_parameter_names": [
+        "model.backbone.W_P.bias",
+        "model.backbone.W_P.weight",
+        "model.backbone.W_pos",
+        "model.backbone.encoder.layers.0.ff.0.bias",
+        "model.backbone.encoder.layers.0.ff.0.weight",
+        "model.backbone.encoder.layers.0.ff.3.bias",
+        "model.backbone.encoder.layers.0.ff.3.weight",
+        "model.backbone.encoder.layers.0.norm_attn.1.bias",
+        "model.backbone.encoder.layers.0.norm_attn.1.weight",
+        "model.backbone.encoder.layers.0.norm_ffn.1.bias",
+        "model.backbone.encoder.layers.0.norm_ffn.1.weight",
+        "model.backbone.encoder.layers.0.self_attn.W_K.bias",
+        "model.backbone.encoder.layers.0.self_attn.W_K.weight",
+        "model.backbone.encoder.layers.0.self_attn.W_Q.bias",
+        "model.backbone.encoder.layers.0.self_attn.W_Q.weight",
+        "model.backbone.encoder.layers.0.self_attn.W_V.bias",
+        "model.backbone.encoder.layers.0.self_attn.W_V.weight",
+        "model.backbone.encoder.layers.0.self_attn.sdp_attn.scale",
+        "model.backbone.encoder.layers.0.self_attn.to_out.0.bias",
+        "model.backbone.encoder.layers.0.self_attn.to_out.0.weight",
+        "model.backbone.encoder.layers.1.ff.0.bias",
+        "model.backbone.encoder.layers.1.ff.0.weight",
+        "model.backbone.encoder.layers.1.ff.3.bias",
+        "model.backbone.encoder.layers.1.ff.3.weight",
+        "model.backbone.encoder.layers.1.norm_attn.1.bias",
+        "model.backbone.encoder.layers.1.norm_attn.1.weight",
+        "model.backbone.encoder.layers.1.norm_ffn.1.bias",
+        "model.backbone.encoder.layers.1.norm_ffn.1.weight",
+        "model.backbone.encoder.layers.1.self_attn.W_K.bias",
+        "model.backbone.encoder.layers.1.self_attn.W_K.weight",
+        "model.backbone.encoder.layers.1.self_attn.W_Q.bias",
+        "model.backbone.encoder.layers.1.self_attn.W_Q.weight",
+        "model.backbone.encoder.layers.1.self_attn.W_V.bias",
+        "model.backbone.encoder.layers.1.self_attn.W_V.weight",
+        "model.backbone.encoder.layers.1.self_attn.sdp_attn.scale",
+        "model.backbone.encoder.layers.1.self_attn.to_out.0.bias",
+        "model.backbone.encoder.layers.1.self_attn.to_out.0.weight",
+        "model.backbone.encoder.layers.2.ff.0.bias",
+        "model.backbone.encoder.layers.2.ff.0.weight",
+        "model.backbone.encoder.layers.2.ff.3.bias",
+        "model.backbone.encoder.layers.2.ff.3.weight",
+        "model.backbone.encoder.layers.2.norm_attn.1.bias",
+        "model.backbone.encoder.layers.2.norm_attn.1.weight",
+        "model.backbone.encoder.layers.2.norm_ffn.1.bias",
+        "model.backbone.encoder.layers.2.norm_ffn.1.weight",
+        "model.backbone.encoder.layers.2.self_attn.W_K.bias",
+        "model.backbone.encoder.layers.2.self_attn.W_K.weight",
+        "model.backbone.encoder.layers.2.self_attn.W_Q.bias",
+        "model.backbone.encoder.layers.2.self_attn.W_Q.weight",
+        "model.backbone.encoder.layers.2.self_attn.W_V.bias",
+        "model.backbone.encoder.layers.2.self_attn.W_V.weight",
+        "model.backbone.encoder.layers.2.self_attn.sdp_attn.scale",
+        "model.backbone.encoder.layers.2.self_attn.to_out.0.bias",
+        "model.backbone.encoder.layers.2.self_attn.to_out.0.weight",
+        "model.head.linear.bias",
+        "model.head.linear.weight"
+      ],
+      "reason": "PASS",
+      "global_state_sha256": "6bd76d329ccba1fd1ca3e3a97c2e345bc9636bf66dad4051837462386bfd34fe"
+    },
+    "state_path": "model_state.pt",
+    "state_sha256": "e8853ecd4976775aeb49cd06fdce59a8c34027c19a2e0b3d69fd8ed8aadec6a9",
+    "n_training_sites": 148,
+    "train_hours": 4368,
+    "monitor_hours": 744,
+    "actual_learning_rate": 5.9999999999999995e-05,
+    "scheduler": {
+      "kind": "StepLR",
+      "step_size": 2500,
+      "gamma": 0.5,
+      "interval": "step",
+      "cap_dependent": false
+    },
+    "cuda_peak_allocated_bytes": 247559168,
+    "best_restored": true,
+    "continuation": false,
+    "interrupted_fit_policy": "RESTART_NEW_ATTEMPT_NOT_CONTINUATION"
+  },
+  "prediction_seconds": 6.45299999974668,
+  "artifacts": [
+    {
+      "path": "jobs/patchtst__s777__c3__full_ft/attempt_001/FIT_COMPLETE.json",
+      "size": 4725,
+      "sha256": "29fbb36938893f41f987a6a239a5a56cc246be20a9e6026f2ddbfc1ced7a8fa3"
+    },
+    {
+      "path": "jobs/patchtst__s777__c3__full_ft/attempt_001/effective_spec.json",
+      "size": 1129,
+      "sha256": "fe08e038cbaa48e9a13db7f34d4d856ba5b0c5ef88d1423ff8def9fa0b571602"
+    },
+    {
+      "path": "jobs/patchtst__s777__c3__full_ft/attempt_001/series_ids.json",
+      "size": 1597,
+      "sha256": "e4a2190b476ffadb8a93a5b576e4372279b5daa0d912eefcccbfce42343739b8"
+    },
+    {
+      "path": "jobs/patchtst__s777__c3__full_ft/attempt_001/model_state.pt",
+      "size": 1812690,
+      "sha256": "e8853ecd4976775aeb49cd06fdce59a8c34027c19a2e0b3d69fd8ed8aadec6a9"
+    },
+    {
+      "path": "jobs/patchtst__s777__c3__full_ft/attempt_001/INITIALIZATION.json",
+      "size": 339,
+      "sha256": "1456a4031615431a8eb2e6877197dbd7ace54991856d0c029a15ab10a65dd455"
+    },
+    {
+      "path": "jobs/patchtst__s777__c3__full_ft/attempt_001/NATIVE_FIT_INITIALIZATION.json",
+      "size": 307,
+      "sha256": "3091c78d4cb322095635d5ec8ebcf4c21f41ac27c3b3f1b61df8a55057395455"
+    },
+    {
+      "path": "jobs/patchtst__s777__c3__full_ft/attempt_001/constructor_audit.json",
+      "size": 2240,
+      "sha256": "2669af3a108ae99f9dbea4d20b0249ddff1717e2f878facafb2d5f3c346e9d11"
+    },
+    {
+      "path": "jobs/patchtst__s777__c3__full_ft/attempt_001/transfer_audit.json",
+      "size": 3542,
+      "sha256": "681669b2ba74fa53e9276afaa9c9c9e71ddd475c4ca818f1be366d0f42eaa527"
+    },
+    {
+      "path": "jobs/patchtst__s777__c3__full_ft/attempt_001/runtime.json",
+      "size": 2386,
+      "sha256": "45d892082f29d0251195dce1c41ad4f80af551c9181ece22aae7442035c88d13"
+    },
+    {
+      "path": "jobs/patchtst__s777__c3__full_ft/attempt_001/training_audit.json",
+      "size": 3133,
+      "sha256": "34bb7b2c643368fda77654339247105146ff87ffd8108d20e1aea3c356eff904"
+    },
+    {
+      "path": "predictions/DEV/patchtst__s777__c3__full_ft.npz",
+      "size": 906216,
+      "sha256": "9ad88f705a507c5c518f8ca674d9fe700c27e7adbc6d1e8e6724c643562d4d09"
+    }
+  ],
+  "finished_utc": "2026-12-06T21:21:36.160067+00:00",
+  "fallback_is_local_fit": false,
+  "runtime": {
+    "python": "3.10.10",
+    "executable": "C:\\Users\\jjunnie\\JEET_VEA\\.venv_paper310\\Scripts\\python.exe",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "packages": {
+      "torch": "2.5.1+cu121",
+      "neuralforecast": "3.1.9",
+      "pytorch-lightning": "2.5.6",
+      "numpy": "1.26.4",
+      "pandas": "2.2.3",
+      "scipy": "1.14.1",
+      "scikit-learn": "1.7.2",
+      "threadpoolctl": "3.6.0"
+    },
+    "backend": "2.0.0",
+    "hostname": "DESKTOP-D3MEIOR"
+  }
+}

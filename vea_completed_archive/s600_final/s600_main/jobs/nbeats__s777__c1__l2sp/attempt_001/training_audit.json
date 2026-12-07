@@ -1,0 +1,95 @@
+{
+  "status": "COMPLETE",
+  "actual_steps": 1600,
+  "best_step": 800,
+  "best_monitor_mae": 40.65604782104492,
+  "max_steps": 4000,
+  "validation_checks": 16,
+  "history": [
+    {
+      "step": 100,
+      "monitor_mae_native": 55.21970748901367,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 200,
+      "monitor_mae_native": 49.55613327026367,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 300,
+      "monitor_mae_native": 49.194000244140625,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 400,
+      "monitor_mae_native": 51.47385787963867,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 500,
+      "monitor_mae_native": 46.47495651245117,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 600,
+      "monitor_mae_native": 43.38982009887695,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 700,
+      "monitor_mae_native": 44.555877685546875,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 800,
+      "monitor_mae_native": 40.65604782104492,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 900,
+      "monitor_mae_native": 45.28474044799805,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 1000,
+      "monitor_mae_native": 43.691802978515625,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 1100,
+      "monitor_mae_native": 40.869441986083984,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 1200,
+      "monitor_mae_native": 53.57334899902344,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 1300,
+      "monitor_mae_native": 44.14115524291992,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 1400,
+      "monitor_mae_native": 43.004608154296875,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 1500,
+      "monitor_mae_native": 54.23786926269531,
+      "learning_rate": 0.0002
+    },
+    {
+      "step": 1600,
+      "monitor_mae_native": 42.16642761230469,
+      "learning_rate": 0.0002
+    }
+  ],
+  "native_initialization_content_sha256": "503e6a1173f4e882e2a984f8d5ef77e80b58d6f7dae5f418e96cf58ca6a25e2b",
+  "elapsed_seconds": 174.70726039912552,
+  "stopping_reason": "EARLY_STOPPING",
+  "checkpoint_continuation_supported": false,
+  "interrupted_fit_policy": "RESTART_IN_NEW_ATTEMPT_WITH_ORIGINAL_INITIALIZATION"
+}

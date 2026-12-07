@@ -1,0 +1,143 @@
+{
+  "status": "COMPLETE",
+  "job": {
+    "job_id": "dlinear__s123__c4__full_ft",
+    "model": "dlinear",
+    "seed": 123,
+    "method": "full_ft",
+    "cluster": 4,
+    "n_training_sites": 45
+  },
+  "attempt": "attempt_001",
+  "attempt_directory": "jobs/dlinear__s123__c4__full_ft/attempt_001",
+  "experiment_signature": "cbfe544a9a9a049d3666aa47749a14d5a5b8d165adee0d1d40bb9bd93a8664ef",
+  "fit": {
+    "status": "COMPLETE",
+    "model": "dlinear",
+    "method": "full_ft",
+    "seed": 123,
+    "local_fit_success": true,
+    "actual_steps": 2000,
+    "best_step": 2000,
+    "best_monitor_mae": 164.71240234375,
+    "max_steps": 2000,
+    "cap_hit": true,
+    "stopping_reason": "CAP_REACHED",
+    "validation_checks": 20,
+    "last_five_checks_relative_improvement": 0.004658686914920965,
+    "best_in_final_10_percent_of_cap": true,
+    "fit_seconds": 34.662604599259794,
+    "transfer": {
+      "compatible": true,
+      "allow_partial": false,
+      "minimum_fraction": 0.5,
+      "transferred_parameter_fraction": 1.0,
+      "transferred_parameter_numel": 8112,
+      "total_parameter_numel": 8112,
+      "skipped_state_keys": [],
+      "missing_state_keys": [],
+      "compatible_parameter_names": [
+        "linear_season.bias",
+        "linear_season.weight",
+        "linear_trend.bias",
+        "linear_trend.weight"
+      ],
+      "reason": "PASS",
+      "global_state_sha256": "bf273d07861f48a2649aea8524bbeb872468cdf82d6ffacf62251fbd5eea7769"
+    },
+    "state_path": "model_state.pt",
+    "state_sha256": "eb075b75e9fd0fe074c77d5a8cee3e0716c2ec9b12653bb0b890ce44f5f1733c",
+    "n_training_sites": 45,
+    "train_hours": 4368,
+    "monitor_hours": 744,
+    "actual_learning_rate": 0.0002,
+    "scheduler": {
+      "kind": "StepLR",
+      "step_size": 2500,
+      "gamma": 0.5,
+      "interval": "step",
+      "cap_dependent": false
+    },
+    "cuda_peak_allocated_bytes": 233058816,
+    "best_restored": true,
+    "continuation": false,
+    "interrupted_fit_policy": "RESTART_NEW_ATTEMPT_NOT_CONTINUATION"
+  },
+  "prediction_seconds": 2.468999999575317,
+  "artifacts": [
+    {
+      "path": "jobs/dlinear__s123__c4__full_ft/attempt_001/FIT_COMPLETE.json",
+      "size": 1576,
+      "sha256": "aa14ec5c32231578cd9889503a53fa427b9cf74531869db1663bb4dcfcd8cc0f"
+    },
+    {
+      "path": "jobs/dlinear__s123__c4__full_ft/attempt_001/effective_spec.json",
+      "size": 968,
+      "sha256": "33e7117fd92464508d050a7b48f9cebcfa6f6e32fac49dbc8873a9c36f010d55"
+    },
+    {
+      "path": "jobs/dlinear__s123__c4__full_ft/attempt_001/series_ids.json",
+      "size": 494,
+      "sha256": "b1b6bba075bfa28fa70f9a5022cd152d7a2ffa044524f896d8af967ded2723a2"
+    },
+    {
+      "path": "jobs/dlinear__s123__c4__full_ft/attempt_001/model_state.pt",
+      "size": 34472,
+      "sha256": "eb075b75e9fd0fe074c77d5a8cee3e0716c2ec9b12653bb0b890ce44f5f1733c"
+    },
+    {
+      "path": "jobs/dlinear__s123__c4__full_ft/attempt_001/INITIALIZATION.json",
+      "size": 339,
+      "sha256": "048494584c722d2e9ac84994429cd731a3fa17def3fc1e027883fc306bf7f01d"
+    },
+    {
+      "path": "jobs/dlinear__s123__c4__full_ft/attempt_001/NATIVE_FIT_INITIALIZATION.json",
+      "size": 307,
+      "sha256": "1f686662a7cdd0461c3e134ff31880055d3efe889f2adba90d344491a7a2c29b"
+    },
+    {
+      "path": "jobs/dlinear__s123__c4__full_ft/attempt_001/constructor_audit.json",
+      "size": 2047,
+      "sha256": "8d5c634c1b04c925f32810c668608015a1b4a85d4b707e41e73968c0152e993a"
+    },
+    {
+      "path": "jobs/dlinear__s123__c4__full_ft/attempt_001/transfer_audit.json",
+      "size": 522,
+      "sha256": "a2dbff7f4a3bb9395522647d59f80146728db19ed273e3f830660e6089de1d9b"
+    },
+    {
+      "path": "jobs/dlinear__s123__c4__full_ft/attempt_001/runtime.json",
+      "size": 2386,
+      "sha256": "45d892082f29d0251195dce1c41ad4f80af551c9181ece22aae7442035c88d13"
+    },
+    {
+      "path": "jobs/dlinear__s123__c4__full_ft/attempt_001/training_audit.json",
+      "size": 2806,
+      "sha256": "2113f03b79def5852b46eda864d26b7e540eecdc5dc0acdbaba76527a3dac339"
+    },
+    {
+      "path": "predictions/DEV/dlinear__s123__c4__full_ft.npz",
+      "size": 267028,
+      "sha256": "b3ebdafdfcff2298e081f039445474dc1964dbfcaa1e27353e93d0746eb1a9f1"
+    }
+  ],
+  "finished_utc": "2026-12-06T06:05:28.953908+00:00",
+  "fallback_is_local_fit": false,
+  "runtime": {
+    "python": "3.10.10",
+    "executable": "C:\\Users\\jjunnie\\JEET_VEA\\.venv_paper310\\Scripts\\python.exe",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "packages": {
+      "torch": "2.5.1+cu121",
+      "neuralforecast": "3.1.9",
+      "pytorch-lightning": "2.5.6",
+      "numpy": "1.26.4",
+      "pandas": "2.2.3",
+      "scipy": "1.14.1",
+      "scikit-learn": "1.7.2",
+      "threadpoolctl": "3.6.0"
+    },
+    "backend": "2.0.0",
+    "hostname": "DESKTOP-D3MEIOR"
+  }
+}

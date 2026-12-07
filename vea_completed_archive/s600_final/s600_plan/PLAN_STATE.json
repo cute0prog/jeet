@@ -1,0 +1,9 @@
+{
+  "phase": "RESERVED_COMPLETE",
+  "updated_utc": "2026-12-07T06:40:06.391323+00:00",
+  "preparation_relative": "preparation/ATTEMPT_20261206T045301Z_3a144005",
+  "budget_relative": "budgets/BUDGET_20261206T052957Z_5257d5dc",
+  "run_relative": "vea/results/forecast_v2/VEA_FORECAST_S600_MAIN_20261206T052958Z_cdbd5780",
+  "experiment_signature": "cbfe544a9a9a049d3666aa47749a14d5a5b8d165adee0d1d40bb9bd93a8664ef",
+  "comparison_complete": true
+}

@@ -1,0 +1,57 @@
+{
+  "status": "COMPLETE",
+  "attempt": "attempt_001",
+  "started_utc": "2026-12-07T02:08:33.523980+00:00",
+  "pid": 19564,
+  "host": "DESKTOP-D3MEIOR",
+  "restart_of_prior_attempt": false,
+  "optimizer_continuation": false,
+  "job": {
+    "job_id": "nhits__s42__c1__scratch",
+    "model": "nhits",
+    "seed": 42,
+    "method": "scratch",
+    "cluster": 1,
+    "n_training_sites": 175
+  },
+  "fit": {
+    "status": "COMPLETE",
+    "model": "nhits",
+    "method": "scratch",
+    "seed": 42,
+    "local_fit_success": true,
+    "actual_steps": 1600,
+    "best_step": 800,
+    "best_monitor_mae": 49.62417221069336,
+    "max_steps": 4000,
+    "cap_hit": false,
+    "stopping_reason": "EARLY_STOPPING",
+    "validation_checks": 16,
+    "last_five_checks_relative_improvement": 0.026551317690598306,
+    "best_in_final_10_percent_of_cap": false,
+    "fit_seconds": 156.2301106993109,
+    "transfer": {
+      "method": "scratch",
+      "compatible": true,
+      "transferred_parameter_fraction": 0.0
+    },
+    "state_path": "model_state.pt",
+    "state_sha256": "cfb67858addc85cf08634cc66b2eb0b1aa534fcc513bd73abbf75deb8ac86fa7",
+    "n_training_sites": 175,
+    "train_hours": 4368,
+    "monitor_hours": 744,
+    "actual_learning_rate": 0.001,
+    "scheduler": {
+      "kind": "StepLR",
+      "step_size": 2500,
+      "gamma": 0.5,
+      "interval": "step",
+      "cap_dependent": false
+    },
+    "cuda_peak_allocated_bytes": 278008320,
+    "best_restored": true,
+    "continuation": false,
+    "interrupted_fit_policy": "RESTART_NEW_ATTEMPT_NOT_CONTINUATION"
+  },
+  "finished_utc": "2026-12-07T02:11:17.450787+00:00"
+}

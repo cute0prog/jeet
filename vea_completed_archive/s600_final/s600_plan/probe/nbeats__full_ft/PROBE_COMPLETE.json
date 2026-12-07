@@ -1,0 +1,192 @@
+{
+  "created_utc": "2026-12-06T05:01:17.451952+00:00",
+  "status": "COMPLETE",
+  "plan_signature": "294cf00c3ca849c7709b93c1f78d5fc4b2bd3a1e8101ad13d3a8121e1b3dc515",
+  "attempt_relative": "attempt_001",
+  "model": "nbeats",
+  "method": "full_ft",
+  "seed": 42,
+  "cluster": 1,
+  "planned_sites": 175,
+  "fit": {
+    "status": "COMPLETE",
+    "model": "nbeats",
+    "method": "full_ft",
+    "seed": 42,
+    "local_fit_success": true,
+    "actual_steps": 100,
+    "best_step": 100,
+    "best_monitor_mae": 52.29090881347656,
+    "max_steps": 100,
+    "cap_hit": true,
+    "stopping_reason": "CAP_REACHED",
+    "validation_checks": 1,
+    "last_five_checks_relative_improvement": 0.0,
+    "best_in_final_10_percent_of_cap": true,
+    "fit_seconds": 10.453804799355567,
+    "transfer": {
+      "compatible": true,
+      "allow_partial": false,
+      "minimum_fraction": 0.5,
+      "transferred_parameter_fraction": 1.0,
+      "transferred_parameter_numel": 2781666,
+      "total_parameter_numel": 2781666,
+      "skipped_state_keys": [],
+      "missing_state_keys": [],
+      "compatible_parameter_names": [
+        "blocks.0.layers.0.bias",
+        "blocks.0.layers.0.weight",
+        "blocks.0.layers.1.bias",
+        "blocks.0.layers.1.weight",
+        "blocks.0.layers.3.bias",
+        "blocks.0.layers.3.weight",
+        "blocks.0.layers.5.bias",
+        "blocks.0.layers.5.weight",
+        "blocks.0.layers.7.bias",
+        "blocks.0.layers.7.weight",
+        "blocks.1.basis.backcast_basis",
+        "blocks.1.basis.forecast_basis",
+        "blocks.1.layers.0.bias",
+        "blocks.1.layers.0.weight",
+        "blocks.1.layers.1.bias",
+        "blocks.1.layers.1.weight",
+        "blocks.1.layers.3.bias",
+        "blocks.1.layers.3.weight",
+        "blocks.1.layers.5.bias",
+        "blocks.1.layers.5.weight",
+        "blocks.1.layers.7.bias",
+        "blocks.1.layers.7.weight",
+        "blocks.2.basis.backcast_basis",
+        "blocks.2.basis.forecast_basis",
+        "blocks.2.layers.0.bias",
+        "blocks.2.layers.0.weight",
+        "blocks.2.layers.1.bias",
+        "blocks.2.layers.1.weight",
+        "blocks.2.layers.3.bias",
+        "blocks.2.layers.3.weight",
+        "blocks.2.layers.5.bias",
+        "blocks.2.layers.5.weight",
+        "blocks.2.layers.7.bias",
+        "blocks.2.layers.7.weight"
+      ],
+      "reason": "PASS",
+      "global_state_sha256": "c86f940cee3fe0a53220c8626fb1065626383904e8e0fcf986dd600ae3c07cc6"
+    },
+    "state_path": "model_state.pt",
+    "state_sha256": "268c5536445d74a9a725a4eca03317e22de0e26a578026c790b13e4f96bf4c2a",
+    "n_training_sites": 175,
+    "train_hours": 4368,
+    "monitor_hours": 744,
+    "actual_learning_rate": 0.0002,
+    "scheduler": {
+      "kind": "StepLR",
+      "step_size": 2500,
+      "gamma": 0.5,
+      "interval": "step",
+      "cap_dependent": false
+    },
+    "cuda_peak_allocated_bytes": 277316096,
+    "best_restored": true,
+    "continuation": false,
+    "interrupted_fit_policy": "RESTART_NEW_ATTEMPT_NOT_CONTINUATION"
+  },
+  "fit_call_wall_seconds": 11.186999999918044,
+  "prediction_seconds": 0.7029999997466803,
+  "prediction_origins": 3,
+  "prediction_digest": "972e1fb9114ef58baffa3a518d2dd065abeb401928083250b7c66b8dcb32d770",
+  "target_values_or_errors_used": false,
+  "production_states_completed": 0,
+  "settings_for_timing_only": {
+    "batch_size": 32,
+    "valid_batch_size": 32,
+    "windows_batch_size": 64,
+    "inference_windows_batch_size": 64,
+    "num_threads": 8,
+    "checkpoint_stride": 250,
+    "minimum_transfer_fraction": 0.5,
+    "training_step_size": 1,
+    "lr_scheduler_step": 2500,
+    "lr_scheduler_gamma": 0.5,
+    "model": "nbeats",
+    "seed": 42,
+    "method": "full_ft",
+    "max_steps": 100,
+    "alpha": 0.0001,
+    "history": 168,
+    "horizon": 24,
+    "base_learning_rate": 0.001,
+    "learning_rate_multiplier": 0.2,
+    "val_check_steps": 100,
+    "patience": 8,
+    "accelerator": "gpu",
+    "devices": 1,
+    "precision": "32-true",
+    "sample": "S600",
+    "data_signature": "46aa3a1c424a9ae1def426079f3737155fa2e0e9e3489e9a3c591a34c39c2ffc",
+    "experiment_signature": "TECHNICAL_PROBE_294cf00c3ca849c7709b93c1f78d5fc4b2bd3a1e8101ad13d3a8121e1b3dc515",
+    "architecture_overrides": {},
+    "data_start": "2016-01-01"
+  },
+  "artifacts": [
+    {
+      "path": "attempt_001/best_state.pt",
+      "size": 11137260,
+      "sha256": "0f6bb26be93a915f7fdf87fbc20fbcd315642bb4361e2f3a621f28ab0fde7014"
+    },
+    {
+      "path": "attempt_001/constructor_audit.json",
+      "size": 2057,
+      "sha256": "6d316e436b252d43c48f0569ce1596f101fce0070b439076b63d3040c840f941"
+    },
+    {
+      "path": "attempt_001/effective_spec.json",
+      "size": 980,
+      "sha256": "a2e509d4dc79b9ec9b56c4063a49661892606fdd7fba88120c34c6ac764692ad"
+    },
+    {
+      "path": "attempt_001/FIT_COMPLETE.json",
+      "size": 2624,
+      "sha256": "d193a027602851748e174fa43b7ca816ed43c608ce00e388ca04257fd820397a"
+    },
+    {
+      "path": "attempt_001/INITIALIZATION.json",
+      "size": 339,
+      "sha256": "1832afb73cf6accecab3046cf2d896f81194981841f2edbf0b8f56876c5bb9eb"
+    },
+    {
+      "path": "attempt_001/last_prediction_audit.json",
+      "size": 329,
+      "sha256": "4296e7e9f76495c193aba339126517e23109cd918d6433156ce46ba98135d40b"
+    },
+    {
+      "path": "attempt_001/model_state.pt",
+      "size": 11137298,
+      "sha256": "268c5536445d74a9a725a4eca03317e22de0e26a578026c790b13e4f96bf4c2a"
+    },
+    {
+      "path": "attempt_001/NATIVE_FIT_INITIALIZATION.json",
+      "size": 307,
+      "sha256": "88b19cf8f52b14a782c53a1d81c1f4a8f893c1a92b7e3671e07df4ffdd578203"
+    },
+    {
+      "path": "attempt_001/runtime.json",
+      "size": 2386,
+      "sha256": "45d892082f29d0251195dce1c41ad4f80af551c9181ece22aae7442035c88d13"
+    },
+    {
+      "path": "attempt_001/series_ids.json",
+      "size": 1898,
+      "sha256": "ae0129ea47d95a338a986e0d702a1f54a6ff3575da59b3ff91b2b84241c6f3fa"
+    },
+    {
+      "path": "attempt_001/training_audit.json",
+      "size": 621,
+      "sha256": "7ddf2bd9236d4ca2c067442ad35c35c828c3e76852c72893592bd2f86caa86d2"
+    },
+    {
+      "path": "attempt_001/transfer_audit.json",
+      "size": 1530,
+      "sha256": "1c80aa04c289bf3ce26675840a2ac9236280e4fb6f2d5723d245d4c04c920bc0"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema": "JEET_VEA_FORECAST_STATE_V2",
+  "run_id": "VEA_FORECAST_S600_MAIN_20261206T052958Z_cdbd5780",
+  "stage": "main",
+  "sample": "S600",
+  "expected_states": 384,
+  "counts": {
+    "COMPLETE": 354,
+    "FALLBACK_GLOBAL": 30
+  },
+  "all_training_and_dev_jobs_complete": true,
+  "dev_calibration_complete": true,
+  "reserved_evaluation_started": true,
+  "reserved_complete": true,
+  "status": "RESERVED_COMPLETE",
+  "updated_utc": "2026-12-07T06:27:01.596191+00:00",
+  "experiment_signature": "cbfe544a9a9a049d3666aa47749a14d5a5b8d165adee0d1d40bb9bd93a8664ef",
+  "technical_only": false,
+  "fallback_is_not_successful_local_fit": true
+}

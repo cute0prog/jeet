@@ -1,0 +1,21 @@
+{
+  "status": "COMPLETE",
+  "job": {
+    "job_id": "tsmixer__s777__c1__scratch",
+    "model": "tsmixer",
+    "seed": 777,
+    "method": "scratch",
+    "cluster": 1,
+    "n_training_sites": 175
+  },
+  "experiment_signature": "cbfe544a9a9a049d3666aa47749a14d5a5b8d165adee0d1d40bb9bd93a8664ef",
+  "seconds": 6.515999999828637,
+  "artifacts": [
+    {
+      "path": "predictions/RESERVED/tsmixer__s777__c1__scratch.npz",
+      "size": 1512265,
+      "sha256": "b7ae95b38960c3e00d1580870c50e287fadc0427a616f7aa3efa427fcfebe0c1"
+    }
+  ],
+  "finished_utc": "2026-12-07T05:53:46.520795+00:00"
+}

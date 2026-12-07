@@ -1,0 +1,6 @@
+{
+  "expected_pre_fit_state_content_sha256": "04ad8ab9f221ccaae5b6afa1ffafec4ace96ec973899ba559599d5fe412cdba0",
+  "observed_on_fit_start_state_content_sha256": "04ad8ab9f221ccaae5b6afa1ffafec4ace96ec973899ba559599d5fe412cdba0",
+  "loaded_initialization_preserved": true,
+  "use_init_models": false
+}

@@ -1,0 +1,21 @@
+{
+  "status": "COMPLETE",
+  "job": {
+    "job_id": "itransformer__s42__c2__l2sp",
+    "model": "itransformer",
+    "seed": 42,
+    "method": "l2sp",
+    "cluster": 2,
+    "n_training_sites": 153
+  },
+  "experiment_signature": "cbfe544a9a9a049d3666aa47749a14d5a5b8d165adee0d1d40bb9bd93a8664ef",
+  "seconds": 6.813000000081956,
+  "artifacts": [
+    {
+      "path": "predictions/RESERVED/itransformer__s42__c2__l2sp.npz",
+      "size": 1315402,
+      "sha256": "ce3efe7d231d795be59e6cddc5da0ad56cf9313d09c7e3d6a0df0c173efd215a"
+    }
+  ],
+  "finished_utc": "2026-12-07T05:55:18.916064+00:00"
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "source_path": "D:\\jeet_vea\\.local\\forecast_console\\S600_20261206T045259538Z_Prepare_e2668d8e.txt",
+    "recorded_utc": "2026-12-06T04:53:01.116956+00:00"
+  },
+  {
+    "source_path": "D:\\jeet_vea\\.local\\forecast_console\\S600_20261206T045325078Z_Probe_cab8bd27.txt",
+    "recorded_utc": "2026-12-06T04:53:26.205768+00:00"
+  },
+  {
+    "source_path": "D:\\jeet_vea\\.local\\forecast_console\\S600_20261206T050248383Z_Budget_594c7294.txt",
+    "recorded_utc": "2026-12-06T05:02:49.574852+00:00"
+  },
+  {
+    "source_path": "D:\\jeet_vea\\.local\\forecast_console\\S600_RECOVERY_20261206T052936572Z_Budget_34b308ab.txt",
+    "recorded_utc": "2026-12-06T05:29:37.929918+00:00"
+  },
+  {
+    "source_path": "D:\\jeet_vea\\.local\\forecast_console\\S600_RECOVERY_20261206T052942852Z_Freeze_a1b6579f.txt",
+    "recorded_utc": "2026-12-06T05:29:44.222336+00:00"
+  },
+  {
+    "source_path": "D:\\jeet_vea\\.local\\forecast_console\\S600_RECOVERY_20261206T053003294Z_AllDev_f0b2d339.txt",
+    "recorded_utc": "2026-12-06T05:30:04.617488+00:00"
+  },
+  {
+    "source_path": "D:\\jeet_vea\\.local\\forecast_console\\S600_RECOVERY_20261207T053535161Z_Final_6b0171a3.txt",
+    "recorded_utc": "2026-12-07T05:35:39.433649+00:00"
+  },
+  {
+    "source_path": "D:\\jeet_vea\\.local\\forecast_console\\S600_RECOVERY_20261207T062746140Z_Compare_9ff20457.txt",
+    "recorded_utc": "2026-12-07T06:27:47.597215+00:00"
+  }
+]

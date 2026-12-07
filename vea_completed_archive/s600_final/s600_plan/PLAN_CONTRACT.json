@@ -1,0 +1,41 @@
+{
+  "schema": "JEET_VEA_S600_PLAN_V1",
+  "version": "1.0.0",
+  "plan_id": "VEA_S600_PLAN_20261206T045301Z_85472e23",
+  "sample": "S600",
+  "created_utc": "2026-12-06T04:53:01.063976+00:00",
+  "s300_signature": "a9aa28b88f0aba3898edb42ac71852600ddb5dc6222cd8a027f7d144b6d03a0c",
+  "s300_relative": "vea/results/forecast_v2/VEA_FORECAST_MAIN_20261205T045711Z_59a4e73f",
+  "population_relative": "vea/results/population/VEA_POPULATION_20261204T230705Z_05836b73",
+  "reference_manifest_sha256": "7861a873a12dc673a251ea62569bd9c04c3365e48e771cf8dc05ae3b78bfcc7c",
+  "extension_sources": {
+    "vea/code/vea_s600_expansion_v1.py": "ad2868222b4a16a6c24b397fbd190e8a09ebc476b1ccae75b104e48948fcd661",
+    "vea/code/vea_s600_compare_v1.py": "e673abc5e439dfdf3bf876db0c0cf9d05e8a682cd745b95007f5d8c9b42e0b86",
+    "vea/scripts/RUN_VEA_S600_V1.ps1": "10d0097ed647fa4a7736041d30fde639af8ef2b88d218631ee46028179eeac68",
+    "vea/configs/vea_s600_expansion_v1.json": "3571e0359de73a08297fb4d71bf7e64f3ab5d5abe5d471891266ad0113b4bc2c"
+  },
+  "base_config_sha256": "92d6722504245aff7a6b3f12470806f9af97a2bf8cc0a9e09816af8a3f440fe1",
+  "original_sources": {
+    "vea_forecast_backend_v2.py": "cbc18390c27ed7ed214cb7af1de47561ac04dff9ad0ad524458f5c6c81b30c77",
+    "vea_forecast_data_v2.py": "8db41d0e00b3e0eec45951574fb14ee83832119983fd915e54b0fdcea9b85f47",
+    "vea_forecast_science_v2.py": "b0f4fac108955405982e8b664ce8552e0659a6bf3da1d072561bf8ebfba91297",
+    "vea_forecast_v2.py": "1dd4bb1d60c80c5b36487c32095b638ba7f6afbc89f3f65912ed935b046c5fc0"
+  },
+  "probe_policy": {
+    "seed": 42,
+    "cluster": 1,
+    "global_steps": 200,
+    "local_steps": 100,
+    "input_origins": 3,
+    "history_role": "DEV",
+    "target_values_or_errors_used": false,
+    "production_fits_reused": false
+  },
+  "device_policy": "auto",
+  "budget_hours": 72,
+  "reason": "Master 2026-12-06 authorized exactly one previously frozen nested S600 sample-expansion sensitivity after observing accepted S300 RESERVED; original S300 preserved, no new independent time holdout, no additional parameter/model/seed search.",
+  "membership_predates_s300_performance": true,
+  "expansion_decision_after_s300_reserved": true,
+  "new_independent_time_holdout": false,
+  "plan_signature": "294cf00c3ca849c7709b93c1f78d5fc4b2bd3a1e8101ad13d3a8121e1b3dc515"
+}

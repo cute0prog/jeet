@@ -1,0 +1,149 @@
+{
+  "created_utc": "2026-12-06T04:56:31.319082+00:00",
+  "status": "COMPLETE",
+  "plan_signature": "294cf00c3ca849c7709b93c1f78d5fc4b2bd3a1e8101ad13d3a8121e1b3dc515",
+  "attempt_relative": "attempt_001",
+  "model": "tsmixer",
+  "method": "scratch",
+  "seed": 42,
+  "cluster": 1,
+  "planned_sites": 175,
+  "fit": {
+    "status": "COMPLETE",
+    "model": "tsmixer",
+    "method": "scratch",
+    "seed": 42,
+    "local_fit_success": true,
+    "actual_steps": 100,
+    "best_step": 100,
+    "best_monitor_mae": 71.91622924804688,
+    "max_steps": 100,
+    "cap_hit": true,
+    "stopping_reason": "CAP_REACHED",
+    "validation_checks": 1,
+    "last_five_checks_relative_improvement": 0.0,
+    "best_in_final_10_percent_of_cap": true,
+    "fit_seconds": 2.936149500310421,
+    "transfer": {
+      "method": "scratch",
+      "compatible": true,
+      "transferred_parameter_fraction": 0.0
+    },
+    "state_path": "model_state.pt",
+    "state_sha256": "5dc6da8d59e5ee1de19c5cb182c94b20b1dba25ef34fbd051cb1d3cc838c9e63",
+    "n_training_sites": 175,
+    "train_hours": 4368,
+    "monitor_hours": 744,
+    "actual_learning_rate": 0.0005,
+    "scheduler": {
+      "kind": "StepLR",
+      "step_size": 2500,
+      "gamma": 0.5,
+      "interval": "step",
+      "cap_dependent": false
+    },
+    "cuda_peak_allocated_bytes": 56707072,
+    "best_restored": true,
+    "continuation": false,
+    "interrupted_fit_policy": "RESTART_NEW_ATTEMPT_NOT_CONTINUATION"
+  },
+  "fit_call_wall_seconds": 3.2970000002533197,
+  "prediction_seconds": 0.5309999994933605,
+  "prediction_origins": 3,
+  "prediction_digest": "d663d72aa889b7b651855ac8cb753b2b30fd460978aba0bf089e81c934d6cab0",
+  "target_values_or_errors_used": false,
+  "production_states_completed": 0,
+  "settings_for_timing_only": {
+    "batch_size": 32,
+    "valid_batch_size": 32,
+    "windows_batch_size": 8,
+    "inference_windows_batch_size": 8,
+    "num_threads": 8,
+    "checkpoint_stride": 250,
+    "minimum_transfer_fraction": 0.5,
+    "training_step_size": 1,
+    "lr_scheduler_step": 2500,
+    "lr_scheduler_gamma": 0.5,
+    "model": "tsmixer",
+    "seed": 42,
+    "method": "scratch",
+    "max_steps": 100,
+    "alpha": 0.0001,
+    "history": 168,
+    "horizon": 24,
+    "base_learning_rate": 0.0005,
+    "learning_rate_multiplier": 1.0,
+    "val_check_steps": 100,
+    "patience": 8,
+    "accelerator": "gpu",
+    "devices": 1,
+    "precision": "32-true",
+    "sample": "S600",
+    "data_signature": "46aa3a1c424a9ae1def426079f3737155fa2e0e9e3489e9a3c591a34c39c2ffc",
+    "experiment_signature": "TECHNICAL_PROBE_294cf00c3ca849c7709b93c1f78d5fc4b2bd3a1e8101ad13d3a8121e1b3dc515",
+    "architecture_overrides": {},
+    "data_start": "2016-01-01"
+  },
+  "artifacts": [
+    {
+      "path": "attempt_001/best_state.pt",
+      "size": 2318970,
+      "sha256": "136947f0efdf57b177e367660efcdbb3e584477a80cfc4f811c57dd4f003569b"
+    },
+    {
+      "path": "attempt_001/constructor_audit.json",
+      "size": 2060,
+      "sha256": "a5257e2fa643bbd66cad95cdb0b6c6d9d39aefcb15100204b5b88a77b03b1529"
+    },
+    {
+      "path": "attempt_001/effective_spec.json",
+      "size": 980,
+      "sha256": "120135248f07f7283a95b21c9eb5277c74e59cd84ac507e9aadc24535dc1d1e4"
+    },
+    {
+      "path": "attempt_001/FIT_COMPLETE.json",
+      "size": 1101,
+      "sha256": "cbf3fd35d316ee14d44a3c051fe5b2ae94a0501f1cca0870bf3a1d6c81201cf4"
+    },
+    {
+      "path": "attempt_001/INITIALIZATION.json",
+      "size": 276,
+      "sha256": "d745ca8686da1632a5417fe6d6b794d72b6b1a3c1ef4482b7ec4a730cb7867ac"
+    },
+    {
+      "path": "attempt_001/last_prediction_audit.json",
+      "size": 329,
+      "sha256": "34fe5a53ed3bd20cc61d08a7c634dd52e8694fedffa5b2e0c9cb5c2f57abb14e"
+    },
+    {
+      "path": "attempt_001/model_state.pt",
+      "size": 2319010,
+      "sha256": "5dc6da8d59e5ee1de19c5cb182c94b20b1dba25ef34fbd051cb1d3cc838c9e63"
+    },
+    {
+      "path": "attempt_001/NATIVE_FIT_INITIALIZATION.json",
+      "size": 307,
+      "sha256": "6bcbc64e6e5935d56ddb93c7fef92b7b93da46fb39446d153641e83fe61a9347"
+    },
+    {
+      "path": "attempt_001/runtime.json",
+      "size": 2386,
+      "sha256": "45d892082f29d0251195dce1c41ad4f80af551c9181ece22aae7442035c88d13"
+    },
+    {
+      "path": "attempt_001/series_ids.json",
+      "size": 1898,
+      "sha256": "ae0129ea47d95a338a986e0d702a1f54a6ff3575da59b3ff91b2b84241c6f3fa"
+    },
+    {
+      "path": "attempt_001/training_audit.json",
+      "size": 621,
+      "sha256": "4e30ff333e77add0057b63aceacc1d0f6826bdc2f221cdd0cac9033932ddb148"
+    },
+    {
+      "path": "attempt_001/transfer_audit.json",
+      "size": 94,
+      "sha256": "f8480743e4e4f8e6578e7ab574e4205bc6ff28d1ae5f8a856caf043031dee562"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "status": "COMPLETE",
+  "job": {
+    "job_id": "tide__s123__c0__scratch",
+    "model": "tide",
+    "seed": 123,
+    "method": "scratch",
+    "cluster": 0,
+    "n_training_sites": 79
+  },
+  "experiment_signature": "cbfe544a9a9a049d3666aa47749a14d5a5b8d165adee0d1d40bb9bd93a8664ef",
+  "seconds": 6.125,
+  "artifacts": [
+    {
+      "path": "predictions/RESERVED/tide__s123__c0__scratch.npz",
+      "size": 697993,
+      "sha256": "758461c3ddc5fd0bc8336dd6e38dd5299f3b1fdf0f511d670ae169c0dad4c79c"
+    }
+  ],
+  "finished_utc": "2026-12-07T05:48:06.187078+00:00"
+}

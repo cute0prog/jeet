@@ -1,0 +1,21 @@
+{
+  "status": "COMPLETE",
+  "job": {
+    "job_id": "nhits__s777__global",
+    "model": "nhits",
+    "seed": 777,
+    "method": "global",
+    "cluster": null,
+    "n_training_sites": 600
+  },
+  "experiment_signature": "cbfe544a9a9a049d3666aa47749a14d5a5b8d165adee0d1d40bb9bd93a8664ef",
+  "seconds": 21.546000000089407,
+  "artifacts": [
+    {
+      "path": "predictions/RESERVED/nhits__s777__global.npz",
+      "size": 5100113,
+      "sha256": "7a6053baa39cbbebdb3d0d70ce9f2c45fc18a8c9863a8d629810a3f1bd3f153b"
+    }
+  ],
+  "finished_utc": "2026-12-07T06:20:42.505599+00:00"
+}

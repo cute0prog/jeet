@@ -1,0 +1,21 @@
+{
+  "status": "COMPLETE",
+  "job": {
+    "job_id": "patchtst__s42__c4__scratch",
+    "model": "patchtst",
+    "seed": 42,
+    "method": "scratch",
+    "cluster": 4,
+    "n_training_sites": 45
+  },
+  "experiment_signature": "cbfe544a9a9a049d3666aa47749a14d5a5b8d165adee0d1d40bb9bd93a8664ef",
+  "seconds": 6.25,
+  "artifacts": [
+    {
+      "path": "predictions/RESERVED/patchtst__s42__c4__scratch.npz",
+      "size": 367583,
+      "sha256": "bfb575df8698bcff0d0d6a96bfa0d5195723d7e9b9021725095026acad8dcf42"
+    }
+  ],
+  "finished_utc": "2026-12-07T06:01:57.026932+00:00"
+}

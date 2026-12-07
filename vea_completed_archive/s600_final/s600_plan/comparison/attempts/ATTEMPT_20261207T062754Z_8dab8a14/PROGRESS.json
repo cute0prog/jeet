@@ -1,0 +1,15 @@
+{
+  "last_completed_model": "nhits",
+  "models_completed": [
+    "dlinear",
+    "nlinear",
+    "tide",
+    "tsmixer",
+    "itransformer",
+    "patchtst",
+    "nbeats",
+    "nhits"
+  ],
+  "original_s600_summary_fields_reproduced": 307200,
+  "updated_utc": "2026-12-07T06:40:03.871438+00:00"
+}

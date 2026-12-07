@@ -1,0 +1,21 @@
+{
+  "status": "COMPLETE",
+  "job": {
+    "job_id": "nbeats__s42__c0__scratch",
+    "model": "nbeats",
+    "seed": 42,
+    "method": "scratch",
+    "cluster": 0,
+    "n_training_sites": 79
+  },
+  "experiment_signature": "cbfe544a9a9a049d3666aa47749a14d5a5b8d165adee0d1d40bb9bd93a8664ef",
+  "seconds": 8.15599999949336,
+  "artifacts": [
+    {
+      "path": "predictions/RESERVED/nbeats__s42__c0__scratch.npz",
+      "size": 696385,
+      "sha256": "13ea9d9ea43b62bb5656ce55af6c79d1b890084b8bc92aee8bc1dad572fd6b62"
+    }
+  ],
+  "finished_utc": "2026-12-07T06:07:46.213368+00:00"
+}

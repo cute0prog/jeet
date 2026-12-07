@@ -1,0 +1,21 @@
+{
+  "status": "COMPLETE",
+  "job": {
+    "job_id": "patchtst__s777__c3__l2sp",
+    "model": "patchtst",
+    "seed": 777,
+    "method": "l2sp",
+    "cluster": 3,
+    "n_training_sites": 148
+  },
+  "experiment_signature": "cbfe544a9a9a049d3666aa47749a14d5a5b8d165adee0d1d40bb9bd93a8664ef",
+  "seconds": 9.281999999657273,
+  "artifacts": [
+    {
+      "path": "predictions/RESERVED/patchtst__s777__c3__l2sp.npz",
+      "size": 1263510,
+      "sha256": "9aec63a3b678a66644060580b4fc186223091f1610c6bebc460c847e8661146e"
+    }
+  ],
+  "finished_utc": "2026-12-07T06:06:57.779402+00:00"
+}

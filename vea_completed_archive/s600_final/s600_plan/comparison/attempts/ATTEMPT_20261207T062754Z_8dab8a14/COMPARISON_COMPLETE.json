@@ -1,0 +1,174 @@
+{
+  "schema": "JEET_VEA_S600_COMPARISON_COMPLETE_V1",
+  "status": "COMPLETE",
+  "comparison_signature": "0f72cd6b984c708a21f4ff1249b58ecb07dd8d363c934f6d697d941de15eb053",
+  "completed_utc": "2026-12-07T06:40:05.134050+00:00",
+  "artifacts": [
+    {
+      "path": "COMMON_COMPARISON_KEYS.npz",
+      "size": 3868,
+      "sha256": "eada5d82d8d0e4a54d77364bfe767e1f0317a570203a5f329aaff037e69f14bd"
+    },
+    {
+      "path": "COMMON_KEY_AND_TARGET_IDENTITIES.json",
+      "size": 1988,
+      "sha256": "cc6c43d4362f580b82c65232a88e2ef859e9efd57d71951c87bee31b0f51ca1a"
+    },
+    {
+      "path": "COMPARISON_LINEAGE.json",
+      "size": 3495,
+      "sha256": "836eefea9788f7a1b580059631b713d3c58abab90127d7811e85f8d8ade1dbf2"
+    },
+    {
+      "path": "COMPARISON_REPORT.json",
+      "size": 629150,
+      "sha256": "11056911ad6d289195e40df59be90309701a91052b6c92193958789108b857e9"
+    },
+    {
+      "path": "EXCLUDED_SITE_ORIGINS.csv.gz",
+      "size": 37256,
+      "sha256": "0ac086809f06885f5e32516e007e238178f398ab56f471f987cd94829522988a"
+    },
+    {
+      "path": "HIERARCHICAL_MONTHLY_SEVERE.csv",
+      "size": 14178,
+      "sha256": "984746025dd65809b22c479ffc80e95e5a34cd27c84a2e3043a767d97700cbd2"
+    },
+    {
+      "path": "MAIN_COMPARISON_320_ROWS.csv",
+      "size": 171790,
+      "sha256": "63d6b6381453b89cc1fd3d136107fc2ec17eb69f2ecac7cb1d27a756a8ff3725"
+    },
+    {
+      "path": "metrics/A_S600_ALL_seed_summaries.csv",
+      "size": 2954341,
+      "sha256": "aaa787525bcac162c81adeb293145f5c546ecd72b2792286731e6e068a9a57fb"
+    },
+    {
+      "path": "metrics/A_S600_ALL_site_metrics.csv.gz",
+      "size": 64338696,
+      "sha256": "098c8d88399d888dda09bcc3f1875dbbccab82d692828a3758348d591acef8ca"
+    },
+    {
+      "path": "metrics/A_S600_ALL_site_seed_means.csv.gz",
+      "size": 21439299,
+      "sha256": "18e6bfcccffa398e2b7d17b7469ed199ec35f371e01092652b87e25a7fcea17c"
+    },
+    {
+      "path": "metrics/A_S600_ALL_summaries.csv",
+      "size": 1019153,
+      "sha256": "f6e60e5c69f938de3187e3d673fcaa2404251f678df2ff2783c348222fec9f40"
+    },
+    {
+      "path": "metrics/B_S600_ORIGINAL300_COMMON_seed_summaries.csv",
+      "size": 3047293,
+      "sha256": "0b49e109a1124c40a74f94b50a46743e4c80c77e08c9ed5ef2092dc3f2c98463"
+    },
+    {
+      "path": "metrics/B_S600_ORIGINAL300_COMMON_site_metrics.csv.gz",
+      "size": 31438506,
+      "sha256": "b7c5913272699b2f49d7391862c98120eb18d4f613507bceca613416b642af1a"
+    },
+    {
+      "path": "metrics/B_S600_ORIGINAL300_COMMON_site_seed_means.csv.gz",
+      "size": 10778176,
+      "sha256": "76d839865826f9d0e5a197ad05e8aa18a6951ffae60643352a50227ee6aee507"
+    },
+    {
+      "path": "metrics/B_S600_ORIGINAL300_COMMON_summaries.csv",
+      "size": 1049298,
+      "sha256": "27af9e18df5b9e74a4a82540f879787d4fe98ef62981b2eb7554ad4d879158a4"
+    },
+    {
+      "path": "metrics/C_S600_ADDITIONAL300_seed_summaries.csv",
+      "size": 2987543,
+      "sha256": "0b7d16478099206fa7d9d1ce63c20c43f51b0230676936a023a3731b76bc3aa0"
+    },
+    {
+      "path": "metrics/C_S600_ADDITIONAL300_site_metrics.csv.gz",
+      "size": 31434927,
+      "sha256": "9568ec7fa659063d71a760105953b17046cee3a0b4a1cded6af3bde43d931d50"
+    },
+    {
+      "path": "metrics/C_S600_ADDITIONAL300_site_seed_means.csv.gz",
+      "size": 10770187,
+      "sha256": "f34ddcacc6bae15af1992b46ed26f53a7d31384cdbf2ea1c00246ceec0361788"
+    },
+    {
+      "path": "metrics/C_S600_ADDITIONAL300_summaries.csv",
+      "size": 1029017,
+      "sha256": "a1278f446683ad9de32a534b4addbffe65df307d7613b6c6c9f254cb1c406067"
+    },
+    {
+      "path": "metrics/D_S300_COMMON_seed_summaries.csv",
+      "size": 2968070,
+      "sha256": "df962c541019fd19be88cca5a2db1a0aa20819e7135941d8007a097ee53f7816"
+    },
+    {
+      "path": "metrics/D_S300_COMMON_site_metrics.csv.gz",
+      "size": 31382513,
+      "sha256": "123e578eb9332e793f7ad5e8e50a795e71827e8daab87cf593e026b882511188"
+    },
+    {
+      "path": "metrics/D_S300_COMMON_site_seed_means.csv.gz",
+      "size": 10775542,
+      "sha256": "06eb04d33f3300461b0c977bab9df5eebf2846ee6eefbee7d047bf4489678e9b"
+    },
+    {
+      "path": "metrics/D_S300_COMMON_summaries.csv",
+      "size": 1024091,
+      "sha256": "eb945944ab98ab4a3a6d7acd4b17dfe02229f2fa5dfb9ce686a0e8e182e40d1f"
+    },
+    {
+      "path": "MONTHLY_SEVERE_SITE_SEED_MEANS.csv.gz",
+      "size": 8052867,
+      "sha256": "7c2390a3f6125f4026ec66c2821086d38624b8aee3c8d82b9dd10fd94be1ecb1"
+    },
+    {
+      "path": "MONTHLY_SEVERE_SITE_SEED_METRICS.csv.gz",
+      "size": 24586791,
+      "sha256": "7a9fb8119808d658d032cb246ccd9e3193ef9383b2483bb0df02044e6f5d2236"
+    },
+    {
+      "path": "ORIGIN_SUPPORT.csv",
+      "size": 21815,
+      "sha256": "90d17a879747fd148c62469e5d0e2bbfbf1aa6db1b7e75a365bd8b02a73223cb"
+    },
+    {
+      "path": "PAIRED_COMMON_SITE_METRICS.csv.gz",
+      "size": 57927839,
+      "sha256": "f9310f4b154cf17831aa683140dc51ea7eb7a459c77fa8eae3dc1a5fc2edf28c"
+    },
+    {
+      "path": "PAIRED_COMMON_SITE_SEED_MEANS.csv.gz",
+      "size": 19359572,
+      "sha256": "887940a1efbd9f5b141e312d31a827fe7be2613676d88449436d6a27b300e9ac"
+    },
+    {
+      "path": "PAIRED_COMMON_SUMMARIES.csv",
+      "size": 4091316,
+      "sha256": "841f7d964881a4e8708482419a270ef65ff18dcc5c3ca9a3428b91227f1fe5ec"
+    },
+    {
+      "path": "PROGRESS.json",
+      "size": 307,
+      "sha256": "275259d5441db891a6782a36aea5cd5ddf81c593c68da4fdacefaa1cf1d0477e"
+    },
+    {
+      "path": "TRANSFER_COVERAGE_BY_JOB.csv",
+      "size": 60984,
+      "sha256": "dd0c1b79819cdc6d19c4a73f36a9b5719967f41ef9c0b81fd57cf5007e54ef81"
+    },
+    {
+      "path": "TSMIXER_APPLICABILITY_SUBGROUPS.csv",
+      "size": 149770,
+      "sha256": "7e87e23c4ed96b87af57ea8cebee53d36ba1af0df37abc2facd5ec7860de510a"
+    },
+    {
+      "path": "VERIFIED_PREDICTION_CACHE_IDENTITIES.json",
+      "size": 168369,
+      "sha256": "738ceb618b2bd9062da2aba15be4c5d9c05386820d93ddfabd4e23054aa0b3e4"
+    }
+  ],
+  "source_runs_modified": false
+}

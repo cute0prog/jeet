@@ -1,0 +1,17 @@
+{
+  "status": "RUNNING",
+  "attempt": "attempt_001",
+  "started_utc": "2026-12-06T23:12:03.646162+00:00",
+  "pid": 19564,
+  "host": "DESKTOP-D3MEIOR",
+  "restart_of_prior_attempt": false,
+  "optimizer_continuation": false,
+  "job": {
+    "job_id": "nbeats__s42__c4__l2sp",
+    "model": "nbeats",
+    "seed": 42,
+    "method": "l2sp",
+    "cluster": 4,
+    "n_training_sites": 45
+  }
+}

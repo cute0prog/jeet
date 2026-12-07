@@ -1,0 +1,7 @@
+{
+  "status": "AVAILABLE",
+  "expected_receipts_and_caches": 384,
+  "missing": [],
+  "hash_verification_deferred_to_common_key_comparison": true,
+  "weights_not_reread": true
+}

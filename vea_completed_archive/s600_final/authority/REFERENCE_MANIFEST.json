@@ -1,0 +1,56 @@
+{
+  "schema": "JEET_VEA_S600_AUTHORITY_FILES_V1",
+  "source_zip_sha256": "ff0bc7be10adfd5c7bd87cd1d992769a0c90c7b66f39b06b0771958a50960e28",
+  "files": [
+    {
+      "path": "01_MASTER_REVIEW_KO.md",
+      "size": 24137,
+      "sha256": "1af187e86268fb214b1a5a6fd5693b0698e1fe9dfad935d5cc4d54e12bfae84c"
+    },
+    {
+      "path": "02_PROMPT_VEA_S600_FIXED_EXPANSION_V1.txt",
+      "size": 13132,
+      "sha256": "45c0f245b8d50a47f2b8958e0405cd8dc1dbd83b6f0d5c5f0b74de38d1527d02"
+    },
+    {
+      "path": "BASE_CONFIG_REFERENCE.json",
+      "size": 5056,
+      "sha256": "3b88558b18671221a5a93f75bb4ac0fb7af02d770762db65e629e4d40ae9a6fb"
+    },
+    {
+      "path": "FROZEN_POPULATION_METADATA.json",
+      "size": 1098747,
+      "sha256": "88338cc595d9356e78b890c91c01934821ec806588aca5b5ba3256ae82b4c1dc"
+    },
+    {
+      "path": "MASTER_DECISION_AND_S600_SCOPE.json",
+      "size": 4321,
+      "sha256": "555d47a006e9f459c28e1c97875e6eb653eba4a4100dbbc1d16fced8e3d84016"
+    },
+    {
+      "path": "S300_RESERVED_COMPLETE_REFERENCE.json",
+      "size": 69429,
+      "sha256": "d662d6538571676b5c0612c1d82115da88c5bfed2dd8c768315bbbef2e393574"
+    },
+    {
+      "path": "S300_RUNTIME_COST_REFERENCE.json",
+      "size": 297557,
+      "sha256": "2fd61b83afcdd245f8e4a5318e85648b4202d82044341d9c27cc3f4bcb00f37c"
+    },
+    {
+      "path": "S300_RUNTIME_REFERENCE.json",
+      "size": 2412,
+      "sha256": "3cdfab84890c2dfc5960a5b304c98d3aa2069dd754e3b836fb22c6fe4856de9c"
+    },
+    {
+      "path": "S300_RUN_CONTRACT_REFERENCE.json",
+      "size": 102472,
+      "sha256": "d10f749b8423c7ba4441fc8b392f80cc283464ecda4dc0ceabc537e6dd60c8fa"
+    },
+    {
+      "path": "SOURCE_IDENTITIES.json",
+      "size": 1456,
+      "sha256": "9f4851653f1a22d77f110b00822e8e516220dff83448c34d5aa86404c3e9b2e0"
+    }
+  ]
+}

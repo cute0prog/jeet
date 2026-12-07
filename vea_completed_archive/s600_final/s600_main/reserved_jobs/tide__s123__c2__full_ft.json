@@ -1,0 +1,21 @@
+{
+  "status": "COMPLETE",
+  "job": {
+    "job_id": "tide__s123__c2__full_ft",
+    "model": "tide",
+    "seed": 123,
+    "method": "full_ft",
+    "cluster": 2,
+    "n_training_sites": 153
+  },
+  "experiment_signature": "cbfe544a9a9a049d3666aa47749a14d5a5b8d165adee0d1d40bb9bd93a8664ef",
+  "seconds": 7.859000000171363,
+  "artifacts": [
+    {
+      "path": "predictions/RESERVED/tide__s123__c2__full_ft.npz",
+      "size": 1316702,
+      "sha256": "35eb4fda937349957d4620ab2fd657d16ff37fc9f206950c48455267e28ddaa8"
+    }
+  ],
+  "finished_utc": "2026-12-07T05:48:59.915049+00:00"
+}

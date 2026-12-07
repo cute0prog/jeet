@@ -1,0 +1,12 @@
+{
+  "origins": 3,
+  "sites": 600,
+  "horizon": 24,
+  "seconds": 0.5631080996245146,
+  "input_unit": "kW",
+  "output_unit": "kW",
+  "target_values_supplied": false,
+  "key_match": "EXACT",
+  "native_window_scaling_inverse": true,
+  "state_sha256": "cf1b237d8f855f4251de1da18f304dd30169c8b9b9b3b804e53fa052d4fa3998"
+}

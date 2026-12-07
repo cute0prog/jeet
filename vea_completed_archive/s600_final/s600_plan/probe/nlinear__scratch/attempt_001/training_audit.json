@@ -1,0 +1,20 @@
+{
+  "status": "COMPLETE",
+  "actual_steps": 100,
+  "best_step": 100,
+  "best_monitor_mae": 63.63801574707031,
+  "max_steps": 100,
+  "validation_checks": 1,
+  "history": [
+    {
+      "step": 100,
+      "monitor_mae_native": 63.63801574707031,
+      "learning_rate": 0.001
+    }
+  ],
+  "native_initialization_content_sha256": "35ca8755f1ebb48a1aa3c07b5d44dbfe2b50d96055cd6bf67013364ee3d6815e",
+  "elapsed_seconds": 4.0079347006976604,
+  "stopping_reason": "CAP_REACHED",
+  "checkpoint_continuation_supported": false,
+  "interrupted_fit_policy": "RESTART_IN_NEW_ATTEMPT_WITH_ORIGINAL_INITIALIZATION"
+}

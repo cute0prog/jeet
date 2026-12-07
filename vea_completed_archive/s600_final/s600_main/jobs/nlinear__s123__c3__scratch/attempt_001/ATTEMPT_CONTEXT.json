@@ -1,0 +1,17 @@
+{
+  "status": "RUNNING",
+  "attempt": "attempt_001",
+  "started_utc": "2026-12-06T06:54:38.645212+00:00",
+  "pid": 19564,
+  "host": "DESKTOP-D3MEIOR",
+  "restart_of_prior_attempt": false,
+  "optimizer_continuation": false,
+  "job": {
+    "job_id": "nlinear__s123__c3__scratch",
+    "model": "nlinear",
+    "seed": 123,
+    "method": "scratch",
+    "cluster": 3,
+    "n_training_sites": 148
+  }
+}

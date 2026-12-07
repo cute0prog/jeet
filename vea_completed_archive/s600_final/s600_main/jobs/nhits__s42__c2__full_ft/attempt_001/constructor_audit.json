@@ -1,0 +1,99 @@
+{
+  "resolved_spec": {
+    "batch_size": 32,
+    "valid_batch_size": 32,
+    "windows_batch_size": 64,
+    "inference_windows_batch_size": 64,
+    "num_threads": 8,
+    "checkpoint_stride": 250,
+    "minimum_transfer_fraction": 0.5,
+    "training_step_size": 1,
+    "lr_scheduler_step": 2500,
+    "lr_scheduler_gamma": 0.5,
+    "model": "nhits",
+    "seed": 42,
+    "method": "full_ft",
+    "max_steps": 4000,
+    "alpha": 0.1,
+    "history": 168,
+    "horizon": 24,
+    "base_learning_rate": 0.001,
+    "learning_rate_multiplier": 0.2,
+    "val_check_steps": 100,
+    "patience": 8,
+    "accelerator": "gpu",
+    "devices": 1,
+    "precision": "32-true",
+    "sample": "S600",
+    "data_signature": "46aa3a1c424a9ae1def426079f3737155fa2e0e9e3489e9a3c591a34c39c2ffc",
+    "experiment_signature": "cbfe544a9a9a049d3666aa47749a14d5a5b8d165adee0d1d40bb9bd93a8664ef",
+    "architecture_overrides": {},
+    "data_start": "2016-01-01",
+    "n_series": 153,
+    "actual_learning_rate": 0.0002,
+    "architecture": {
+      "n_blocks": [
+        1,
+        1,
+        1
+      ],
+      "mlp_units": [
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ]
+      ],
+      "n_pool_kernel_size": [
+        2,
+        2,
+        1
+      ],
+      "n_freq_downsample": [
+        4,
+        2,
+        1
+      ]
+    }
+  },
+  "class": "neuralforecast.models.nhits.NHITS",
+  "dropped_fields": [],
+  "tide_correction": "none",
+  "lightning_default_checkpointing": false,
+  "checkpoint_policy": "audited_best_state_in_attempt_only; interrupted_fit_restarts_not_continues",
+  "scaler": {
+    "kind": "native_NF_window_robust",
+    "statistics": "current_insample_history_only",
+    "fit_on_future_targets": false,
+    "public_predict_inverse": true
+  },
+  "scheduler": {
+    "kind": "StepLR",
+    "step_size": 2500,
+    "gamma": 0.5,
+    "interval": "step",
+    "cap_dependent": false
+  },
+  "effective_native_attributes": {
+    "batch_size": 32,
+    "valid_batch_size": 32,
+    "windows_batch_size": 64,
+    "inference_windows_batch_size": 64,
+    "n_series": 1,
+    "input_size": 168,
+    "h": 24,
+    "step_size": 1,
+    "max_steps": 4000,
+    "learning_rate": 0.0002,
+    "val_check_steps": 100,
+    "early_stop_patience_steps": 8
+  },
+  "trainable_parameter_numel": 2817570
+}

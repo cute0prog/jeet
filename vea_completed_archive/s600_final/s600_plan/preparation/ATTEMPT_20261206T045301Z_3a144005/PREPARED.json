@@ -1,0 +1,130 @@
+{
+  "created_utc": "2026-12-06T04:53:22.511695+00:00",
+  "status": "PASS",
+  "population": {
+    "run_id": "VEA_POPULATION_20261204T230705Z_05836b73",
+    "directory_on_this_host": "D:\\jeet_vea\\vea\\results\\population\\VEA_POPULATION_20261204T230705Z_05836b73",
+    "scientific_signature": "46aa3a1c424a9ae1def426079f3737155fa2e0e9e3489e9a3c591a34c39c2ffc",
+    "manifest_sha256": "61cbab1459b55bfad816b4bfd813c100a5f18ab1eeb5412cf38ec6bbeffe3f38",
+    "files_verified": 57,
+    "raw_csv_rescanned": false,
+    "old_summary_modified": false,
+    "unit": "kW",
+    "hourly_aggregation": "mean_of_four_raw_quarterhours"
+  },
+  "scientific_fits": 0,
+  "reserved_predictions_or_errors": 0,
+  "extension_sources": {
+    "vea/code/vea_s600_expansion_v1.py": "ad2868222b4a16a6c24b397fbd190e8a09ebc476b1ccae75b104e48948fcd661",
+    "vea/code/vea_s600_compare_v1.py": "e673abc5e439dfdf3bf876db0c0cf9d05e8a682cd745b95007f5d8c9b42e0b86",
+    "vea/scripts/RUN_VEA_S600_V1.ps1": "10d0097ed647fa4a7736041d30fde639af8ef2b88d218631ee46028179eeac68",
+    "vea/configs/vea_s600_expansion_v1.json": "3571e0359de73a08297fb4d71bf7e64f3ab5d5abe5d471891266ad0113b4bc2c"
+  },
+  "artifacts": [
+    {
+      "path": "EXCLUDED_ORIGINS.csv",
+      "size": 357,
+      "sha256": "d0a1b05cc3531c0a66c0b9778d69ec1490d896888006de2b61c81b1a43a8ec65"
+    },
+    {
+      "path": "keys/DEV_keys.npz",
+      "size": 2969,
+      "sha256": "165704eee605dc3bb3d98cf1552b46cfddd92da133461727d2b4c7f022c89d7d"
+    },
+    {
+      "path": "keys/DEV_support.json",
+      "size": 607,
+      "sha256": "bb8c7037fee2986b4edd060102a96544caa93c24c923337f08a9d01f26c2b7dd"
+    },
+    {
+      "path": "keys/MONITOR_keys.npz",
+      "size": 2866,
+      "sha256": "1dd611555aaea686b28a202561e350d1f3ecd7497a9b24d24c130fc1fdf7d261"
+    },
+    {
+      "path": "keys/MONITOR_support.json",
+      "size": 611,
+      "sha256": "b330e1bb33426c152d0e1845821f99a167a6bf1c1e58c682119208c14d1f188c"
+    },
+    {
+      "path": "keys/RESERVED_keys.npz",
+      "size": 3120,
+      "sha256": "ede9251b9844501550d021082fe216f52cef0ff5d62712bde686b0164fe0a24c"
+    },
+    {
+      "path": "keys/RESERVED_support.json",
+      "size": 616,
+      "sha256": "df19714fe1a0fed375b6a84fe2c4c0fe7a7948f61432924a2a05c31a81bf35f5"
+    },
+    {
+      "path": "MEMBERSHIP_AUDIT.json",
+      "size": 409,
+      "sha256": "c5264eb12dd711066b42e059cc594ca077998173a261cac311dfa06d06505451"
+    },
+    {
+      "path": "RUNTIME.json",
+      "size": 2491,
+      "sha256": "96b991134e861a681479b54394eb54dd06c5ddc55d97108e95eaca8d048bd71e"
+    },
+    {
+      "path": "S300_CACHE_INVENTORY.json",
+      "size": 184,
+      "sha256": "a55af2da00dd61ea9dfabaef2f7c91961cc2117df26f7bb23ca6e0a0583ae662"
+    },
+    {
+      "path": "shape_preflight/dlinear.json",
+      "size": 22926,
+      "sha256": "1958505eaaa9ab5f4bcf7cfc7d2035cbf4b189514d666dddf50f5601a06d7c02"
+    },
+    {
+      "path": "shape_preflight/itransformer.json",
+      "size": 51630,
+      "sha256": "c2732f9e543916a9f099340688fc2c5c5a47f5679c85c69ffb5b8308a292d276"
+    },
+    {
+      "path": "shape_preflight/nbeats.json",
+      "size": 41937,
+      "sha256": "f32c72a5639bad763d550ea9651f6be9a16172ba3c90ebe9190843644512ade2"
+    },
+    {
+      "path": "shape_preflight/nhits.json",
+      "size": 42518,
+      "sha256": "6ee6f1ed0e5ebb7df4fc34a8c79fd52bead8d46022b17b66f22779901c23f144"
+    },
+    {
+      "path": "shape_preflight/nlinear.json",
+      "size": 21666,
+      "sha256": "53f4f9dc41f97853e4c97f901099baa916f8779f5dc7b38962524d0c91c5351a"
+    },
+    {
+      "path": "shape_preflight/patchtst.json",
+      "size": 79569,
+      "sha256": "07efada19c6b9575c59ef05bb87ec701b683902e021f9b4c404a546236acdb68"
+    },
+    {
+      "path": "shape_preflight/tide.json",
+      "size": 37293,
+      "sha256": "cd9879310b84de17edaa55ebd1741477b39a8a6b94e708d2ec7695cd2f650003"
+    },
+    {
+      "path": "shape_preflight/tsmixer.json",
+      "size": 80087,
+      "sha256": "5e06ae2b166da13b4f005d25876100427ad077ee9135b92f3e237ff537cabbdf"
+    },
+    {
+      "path": "SHAPE_SUMMARY.json",
+      "size": 101297,
+      "sha256": "5cb32154203c07afe125fa1d2f890da32ce4870ab052617d9411e7dd6fdcb638"
+    },
+    {
+      "path": "SUPPORT_AUDIT.json",
+      "size": 4674,
+      "sha256": "374c45eade65c081bb77598fc6dcd502882c91a9b8d378a6da6aa6c0da61092c"
+    },
+    {
+      "path": "TRANSFER_COVERAGE.csv",
+      "size": 64160,
+      "sha256": "0c5071eb222c2607c234ffaba263265a6b2618e80bf344d1b787fd1f07d8211e"
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "schema": "JEET_VEA_S600_COMMON_COMPARISON_LINEAGE_V1",
+  "version": "1.0.0",
+  "s300_experiment_signature": "a9aa28b88f0aba3898edb42ac71852600ddb5dc6222cd8a027f7d144b6d03a0c",
+  "s600_experiment_signature": "cbfe544a9a9a049d3666aa47749a14d5a5b8d165adee0d1d40bb9bd93a8664ef",
+  "s300_identity_files": [
+    {
+      "path": "RUN_CONTRACT.json",
+      "size": 107124,
+      "sha256": "61c1d14b9838938a8ab071cd18280628bd289ec8b409d6b6272e84da3ad02187"
+    },
+    {
+      "path": "RUN_CONTRACT_IDENTITY.json",
+      "size": 286,
+      "sha256": "ad4fa0a1f87757af4ee00c0f05e7096b58e014c689a4aa46ac0ec83660313200"
+    },
+    {
+      "path": "CALIBRATION.json",
+      "size": 1149191,
+      "sha256": "a7f93dda31d27becb1b84a3fc8397145c074d523bfab276b2466feac19124eb1"
+    },
+    {
+      "path": "DEV_COMPLETE.json",
+      "size": 70151,
+      "sha256": "e9a5858f1873fa13e5cee6d6d81e25128e6030047762b7b7ae1cb257e54471ce"
+    },
+    {
+      "path": "RESERVED_STARTED.json",
+      "size": 398,
+      "sha256": "1ee3c29d6db3d9669c247cb1634b40c73ca3062d8fb864a23381a59b82ef53c6"
+    },
+    {
+      "path": "RESERVED_COMPLETE.json",
+      "size": 71398,
+      "sha256": "820b69428826871f5019060a957b10bb34bb1a576fa017e0b78b0976ffbb086e"
+    },
+    {
+      "path": "INPUT_AND_KEYS_MANIFEST.json",
+      "size": 1463,
+      "sha256": "7b31c47cc29fbc8fcfd3142ac5766b7b12cbd2eadc5d1e749090cbd7efa88591"
+    }
+  ],
+  "s600_identity_files": [
+    {
+      "path": "RUN_CONTRACT.json",
+      "size": 122489,
+      "sha256": "55f10ab5b3a74352065676b63056541947754059add34bcf79917e24b891ed61"
+    },
+    {
+      "path": "RUN_CONTRACT_IDENTITY.json",
+      "size": 286,
+      "sha256": "836972ae8eb04e9ef9c0efcda33423e414196148e71da8ca0c4b652bf28ae6c4"
+    },
+    {
+      "path": "CALIBRATION.json",
+      "size": 1148844,
+      "sha256": "fcad623bf7fb880ce3fb29819c32801872d7f637850c3500c09445ccbb96c534"
+    },
+    {
+      "path": "DEV_COMPLETE.json",
+      "size": 70152,
+      "sha256": "feabffcdcb9eff5aa5246ee35b7471c19ed67b66c2a05d4f4c822319168e20d8"
+    },
+    {
+      "path": "RESERVED_STARTED.json",
+      "size": 398,
+      "sha256": "46ca5ae81d53bc98fa083727d6e1364f19b19ec9e7e040dc1bfcce07954d17cb"
+    },
+    {
+      "path": "RESERVED_COMPLETE.json",
+      "size": 71398,
+      "sha256": "43b3b9e44349d5a335b8e0ed3f582bafe0f30ef094dc9ea4a2026b46f3c04540"
+    },
+    {
+      "path": "INPUT_AND_KEYS_MANIFEST.json",
+      "size": 1463,
+      "sha256": "b91aea880e95169d0bc22b09849ea5596e068ee85ae766481d6f143a86126a9e"
+    }
+  ],
+  "comparison_source_sha256": "e673abc5e439dfdf3bf876db0c0cf9d05e8a682cd745b95007f5d8c9b42e0b86",
+  "data_source_sha256": "8db41d0e00b3e0eec45951574fb14ee83832119983fd915e54b0fdcea9b85f47",
+  "science_source_sha256": "b0f4fac108955405982e8b664ce8552e0659a6bf3da1d072561bf8ebfba91297",
+  "population_manifest_sha256": "61cbab1459b55bfad816b4bfd813c100a5f18ab1eeb5412cf38ec6bbeffe3f38",
+  "aggregation": "seed-specific metric -> same-site three-seed metric mean -> equal-site summary",
+  "prediction_ensemble": false,
+  "coefficients": "each run's sealed DEV coefficients, unchanged",
+  "relative_gain_reference": "each run's own Global on the same group keys",
+  "design_weights": "each run's frozen design weights; supplementary, not primary paired weights",
+  "new_training": false,
+  "new_predictions": false,
+  "new_calibration": false,
+  "new_inferential_statistics": false
+}

@@ -1,0 +1,21 @@
+{
+  "status": "COMPLETE",
+  "job": {
+    "job_id": "tsmixer__s777__c1__l2sp",
+    "model": "tsmixer",
+    "seed": 777,
+    "method": "l2sp",
+    "cluster": 1,
+    "n_training_sites": 175
+  },
+  "experiment_signature": "cbfe544a9a9a049d3666aa47749a14d5a5b8d165adee0d1d40bb9bd93a8664ef",
+  "seconds": 0.35999999940395355,
+  "artifacts": [
+    {
+      "path": "predictions/RESERVED/tsmixer__s777__c1__l2sp.npz",
+      "size": 1509297,
+      "sha256": "bbedd93842b7408e4a95f665bbed4c26e96b8a1d0f8b5d98c39f76da5a2c56a2"
+    }
+  ],
+  "finished_utc": "2026-12-07T05:53:47.282554+00:00"
+}

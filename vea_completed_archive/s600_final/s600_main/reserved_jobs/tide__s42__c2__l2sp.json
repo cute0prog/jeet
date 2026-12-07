@@ -1,0 +1,21 @@
+{
+  "status": "COMPLETE",
+  "job": {
+    "job_id": "tide__s42__c2__l2sp",
+    "model": "tide",
+    "seed": 42,
+    "method": "l2sp",
+    "cluster": 2,
+    "n_training_sites": 153
+  },
+  "experiment_signature": "cbfe544a9a9a049d3666aa47749a14d5a5b8d165adee0d1d40bb9bd93a8664ef",
+  "seconds": 7.82799999974668,
+  "artifacts": [
+    {
+      "path": "predictions/RESERVED/tide__s42__c2__l2sp.npz",
+      "size": 1318578,
+      "sha256": "841cbc9a06e3a2ce9b9a4866b0e2dcbc8b77a9874bcc2cee04b7a5b04e5c33e0"
+    }
+  ],
+  "finished_utc": "2026-12-07T05:47:00.905323+00:00"
+}

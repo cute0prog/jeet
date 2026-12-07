@@ -1,0 +1,109 @@
+{
+  "document": "MASTER_DECISION_AND_S600_SCOPE",
+  "version": "1",
+  "created_at_kst": "2026-12-06T13:04:50+09:00",
+  "manuscript": "EETE-D-26-03518",
+  "decision": "ACCEPT_S300_RECOMMEND_ONE_FROZEN_S600_EXTENSION",
+  "S300": {
+    "run_id": "VEA_FORECAST_MAIN_20261205T045711Z_59a4e73f",
+    "experiment_signature": "a9aa28b88f0aba3898edb42ac71852600ddb5dc6222cd8a027f7d144b6d03a0c",
+    "scope": "300 manufacturing site load profiles; Spectral K5; 8 models; 3 training seeds",
+    "cluster_counts": [
+      39,
+      88,
+      77,
+      74,
+      22
+    ],
+    "training_seeds": [
+      42,
+      123,
+      777
+    ],
+    "input_hours": 168,
+    "horizon_hours": 24,
+    "unit": "kW",
+    "actual_fits_completed": 360,
+    "structural_fallbacks": 24,
+    "reserved_completion_receipts": 384,
+    "reserved_origins_per_site": 92,
+    "actual_fit_hours_sum": 15.0995957997,
+    "reserved_final_minutes": 40.71186,
+    "master_verification": "Provided metric aggregates, completion identities, runtime, frozen membership and metadata; not raw prediction/array or checkpoint replay.",
+    "manuscript_role": "accepted original VEA external case; preserve"
+  },
+  "S600": {
+    "status": "PLANNED_NOT_EXECUTED",
+    "actual_new_fits_in_this_review": 0,
+    "cohort": "previously frozen nested S600; no resampling",
+    "cluster_counts": [
+      79,
+      175,
+      153,
+      148,
+      45
+    ],
+    "additional_counts": [
+      40,
+      87,
+      76,
+      74,
+      23
+    ],
+    "sampling_seed": 20261205,
+    "sorted_id_list_compact_json_utf8_sha256": "06459b0ef8199afa2fa6662fec66d16923cf41064dbc939f768507476baaa1b6",
+    "new_global_local_and_development_calibration_required": true,
+    "reuse_S300_weights_as_S600_fit": false,
+    "frozen_parameters": "same models, seeds, K5, H168/h24, cap/lr/alpha/architecture/batch/masks and n0=75",
+    "population_definition": "TRAIN-eligible 2,835 manufacturing load profiles",
+    "expected_TSMixer_shape_status": "ALL_FIVE_CLUSTER_FALLBACK_PREDICTED_NOT_MEASURED",
+    "expected_transfer_fraction_formula": "60968/(60968+1604*n); specific to recorded current architecture",
+    "minimum_transfer_fraction": 0.5,
+    "expected_actual_fits_if_other_seven_models_valid": 354,
+    "expected_structural_fallbacks_if_other_seven_models_valid": 30,
+    "expected_logical_states": 384,
+    "support_derivation_status": "METADATA_DERIVATION_NOT_ACTUAL_S600_KEY_BUILD",
+    "new_profile_with_negative_quarter_hours": "ID401",
+    "negative_quarter_hour_count": 7,
+    "negative_date": "2016-10-22",
+    "expected_panel_history_excluded_origins": [
+      "2016-10-23",
+      "2016-10-24",
+      "2016-10-25",
+      "2016-10-26",
+      "2016-10-27",
+      "2016-10-28",
+      "2016-10-29"
+    ],
+    "expected_valid_site_origins": 50999,
+    "expected_target_hours": 1223976,
+    "expected_common_S300_origins_per_site": 85,
+    "expected_common_S300_target_hours": 612000,
+    "actual_keys_and_target_identity_required": true,
+    "old_S300_cached_predictions_no_fit_common_key_reaggregation_required": true,
+    "report_sets": [
+      "original S300 full support preserved",
+      "old S300 predictions on common keys",
+      "S600 fit evaluated on identical S300 keys",
+      "S600 added300",
+      "S600 full cohort"
+    ],
+    "each_run_uses_its_own_Global_for_relative_gain": true,
+    "fit_only_linear_reference_hours_not_eta_or_bound": 30.1991915994,
+    "fresh_runtime_review_required": true,
+    "optional_not_required_for_S300_acceptance": true,
+    "manuscript_role": "post hoc sample expansion sensitivity with prior frozen membership",
+    "new_p_or_CI_requested": false
+  },
+  "S900_S1200": "NOT_REQUESTED_FOR_NEXT_EXECUTION; new cohort specifications needed, no automatic escalation",
+  "schedule": {
+    "primary_experiment_finish": "2026-12-09",
+    "integration": "2026-12-10",
+    "primary_submission": "2026-12-11",
+    "fallback_submission": "2026-12-14"
+  },
+  "next_specialist_output": "JEET_R1_VEA_S600_FIXED_EXPANSION_TOOLS_V1.zip",
+  "keep_user_authorized_GPU_concurrency": true,
+  "collection_requirement": "mandatory metrics must not be silently skipped by file-size cap; include or split/sidecar with verified coverage and hashes",
+  "other_work": "Do not restart paused EWELD B5 or close C4. No manuscript modification/submission in this review."
+}

@@ -1,0 +1,39 @@
+{
+  "status": "COMPLETE",
+  "model": "nlinear",
+  "method": "scratch",
+  "seed": 42,
+  "local_fit_success": true,
+  "actual_steps": 2000,
+  "best_step": 1800,
+  "best_monitor_mae": 53.23888397216797,
+  "max_steps": 2000,
+  "cap_hit": true,
+  "stopping_reason": "CAP_REACHED",
+  "validation_checks": 20,
+  "last_five_checks_relative_improvement": 0.028334709068265414,
+  "best_in_final_10_percent_of_cap": true,
+  "fit_seconds": 63.90664169937372,
+  "transfer": {
+    "method": "scratch",
+    "compatible": true,
+    "transferred_parameter_fraction": 0.0
+  },
+  "state_path": "model_state.pt",
+  "state_sha256": "d75848e1bf286febe099505a08ada874209d61d789c122a7b4c69589a7e76fed",
+  "n_training_sites": 153,
+  "train_hours": 4368,
+  "monitor_hours": 744,
+  "actual_learning_rate": 0.001,
+  "scheduler": {
+    "kind": "StepLR",
+    "step_size": 2500,
+    "gamma": 0.5,
+    "interval": "step",
+    "cap_dependent": false
+  },
+  "cuda_peak_allocated_bytes": 232991232,
+  "best_restored": true,
+  "continuation": false,
+  "interrupted_fit_policy": "RESTART_NEW_ATTEMPT_NOT_CONTINUATION"
+}

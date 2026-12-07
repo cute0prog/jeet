@@ -1,0 +1,21 @@
+{
+  "status": "COMPLETE",
+  "job": {
+    "job_id": "nhits__s777__c3__l2sp",
+    "model": "nhits",
+    "seed": 777,
+    "method": "l2sp",
+    "cluster": 3,
+    "n_training_sites": 148
+  },
+  "experiment_signature": "cbfe544a9a9a049d3666aa47749a14d5a5b8d165adee0d1d40bb9bd93a8664ef",
+  "seconds": 8.953999999910593,
+  "artifacts": [
+    {
+      "path": "predictions/RESERVED/nhits__s777__c3__l2sp.npz",
+      "size": 1226504,
+      "sha256": "8a6e73d7d5e864afc59f12be15b017d639add81db65c6020ee46bbc70ccf94bf"
+    }
+  ],
+  "finished_utc": "2026-12-07T06:22:29.197485+00:00"
+}

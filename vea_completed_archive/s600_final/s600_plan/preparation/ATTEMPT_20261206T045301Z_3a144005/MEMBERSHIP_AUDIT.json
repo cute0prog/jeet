@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "ranks_checked": 2835,
+  "sorted_s600_ids_sha256": "06459b0ef8199afa2fa6662fec66d16923cf41064dbc939f768507476baaa1b6",
+  "s300_subset_s600": true,
+  "s300_counts": [
+    39,
+    88,
+    77,
+    74,
+    22
+  ],
+  "s600_counts": [
+    79,
+    175,
+    153,
+    148,
+    45
+  ],
+  "sampling_seed": 20261205,
+  "resampled": false,
+  "sample_files_modified": false
+}

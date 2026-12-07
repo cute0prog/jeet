@@ -1,0 +1,21 @@
+{
+  "status": "COMPLETE",
+  "job": {
+    "job_id": "nlinear__s777__c2__l2sp",
+    "model": "nlinear",
+    "seed": 777,
+    "method": "l2sp",
+    "cluster": 2,
+    "n_training_sites": 153
+  },
+  "experiment_signature": "cbfe544a9a9a049d3666aa47749a14d5a5b8d165adee0d1d40bb9bd93a8664ef",
+  "seconds": 5.608999999240041,
+  "artifacts": [
+    {
+      "path": "predictions/RESERVED/nlinear__s777__c2__l2sp.npz",
+      "size": 1316015,
+      "sha256": "38d64c0aaac0892ab49397fa612425aa558954777326d9e8c390faebf56eb7fe"
+    }
+  ],
+  "finished_utc": "2026-12-07T05:45:06.591280+00:00"
+}

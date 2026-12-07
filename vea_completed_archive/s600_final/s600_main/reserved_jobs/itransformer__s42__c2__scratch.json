@@ -1,0 +1,21 @@
+{
+  "status": "COMPLETE",
+  "job": {
+    "job_id": "itransformer__s42__c2__scratch",
+    "model": "itransformer",
+    "seed": 42,
+    "method": "scratch",
+    "cluster": 2,
+    "n_training_sites": 153
+  },
+  "experiment_signature": "cbfe544a9a9a049d3666aa47749a14d5a5b8d165adee0d1d40bb9bd93a8664ef",
+  "seconds": 6.796000000089407,
+  "artifacts": [
+    {
+      "path": "predictions/RESERVED/itransformer__s42__c2__scratch.npz",
+      "size": 1324507,
+      "sha256": "d92a2836505f361d57020bc13e4ff3b7853838ab423191523d97862a6f6938b6"
+    }
+  ],
+  "finished_utc": "2026-12-07T05:55:05.125439+00:00"
+}

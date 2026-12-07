@@ -1,0 +1,21 @@
+{
+  "status": "COMPLETE",
+  "job": {
+    "job_id": "patchtst__s123__c0__full_ft",
+    "model": "patchtst",
+    "seed": 123,
+    "method": "full_ft",
+    "cluster": 0,
+    "n_training_sites": 79
+  },
+  "experiment_signature": "cbfe544a9a9a049d3666aa47749a14d5a5b8d165adee0d1d40bb9bd93a8664ef",
+  "seconds": 7.296999999321997,
+  "artifacts": [
+    {
+      "path": "predictions/RESERVED/patchtst__s123__c0__full_ft.npz",
+      "size": 699906,
+      "sha256": "971353a555a66e4b8bb1c55a216c19f345da77785d0e7a36401300fab9682944"
+    }
+  ],
+  "finished_utc": "2026-12-07T06:02:48.097140+00:00"
+}

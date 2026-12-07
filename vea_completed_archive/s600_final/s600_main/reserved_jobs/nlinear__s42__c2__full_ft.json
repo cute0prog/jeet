@@ -1,0 +1,21 @@
+{
+  "status": "COMPLETE",
+  "job": {
+    "job_id": "nlinear__s42__c2__full_ft",
+    "model": "nlinear",
+    "seed": 42,
+    "method": "full_ft",
+    "cluster": 2,
+    "n_training_sites": 153
+  },
+  "experiment_signature": "cbfe544a9a9a049d3666aa47749a14d5a5b8d165adee0d1d40bb9bd93a8664ef",
+  "seconds": 5.686999999918044,
+  "artifacts": [
+    {
+      "path": "predictions/RESERVED/nlinear__s42__c2__full_ft.npz",
+      "size": 1315963,
+      "sha256": "1c1a7485f375455efd8a735ea1450d8a01e6a367159d98858deaf2e07bb151f0"
+    }
+  ],
+  "finished_utc": "2026-12-07T05:41:58.058601+00:00"
+}

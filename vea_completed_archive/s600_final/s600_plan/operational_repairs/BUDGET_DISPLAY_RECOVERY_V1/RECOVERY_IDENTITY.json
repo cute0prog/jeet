@@ -1,0 +1,50 @@
+{
+  "schema": "JEET_VEA_S600_OPERATIONAL_RECOVERY_V1",
+  "patch_id": "S600_BUDGET_PERCENT_LITERAL_RECOVERY_V1",
+  "version": "1.0.0",
+  "plan_signature": "294cf00c3ca849c7709b93c1f78d5fc4b2bd3a1e8101ad13d3a8121e1b3dc515",
+  "plan_relative": "vea/results/s600_expansion_v1/VEA_S600_PLAN_20261206T045301Z_85472e23",
+  "snapshot_relative_to_plan": "operational_repairs/BUDGET_DISPLAY_RECOVERY_V1",
+  "original_controller_relative": "vea/code/vea_s600_expansion_v1.py",
+  "original_controller_sha256": "ad2868222b4a16a6c24b397fbd190e8a09ebc476b1ccae75b104e48948fcd661",
+  "executed_controller_sha256": "8db795b7705462d3b1bad0e108e020b1c6f1d6525e8bbf8afdb85269d7a70716",
+  "transformation": {
+    "kind": "ONE_AST_STRING_CONSTANT_ONLY",
+    "old": "S600 planning hours with 25% allowance: %.3f; status=%s; finish(KST)=%s",
+    "new": "S600 planning hours with 25%% allowance: %.3f; status=%s; finish(KST)=%s",
+    "calculation_or_fit_change": false,
+    "original_controller_overwritten": false
+  },
+  "recovery_sources": {
+    "vea/code/vea_s600_budget_recovery_v1.py": {
+      "sha256": "2aa5493f4dc744123d7b5a4a282ba7a449e8b55765f3e97b255d6ea19ee55f1b",
+      "bytes": 12761
+    },
+    "vea/scripts/RUN_VEA_S600_RECOVERY_V1.ps1": {
+      "sha256": "a740a2f31d6c44d79fc70f4ea8d0f1a6ffbda5af87125d2ab0048af44f3b61a3",
+      "bytes": 8222
+    }
+  },
+  "snapshot_files": [
+    {
+      "path": "source/RUN_VEA_S600_RECOVERY_V1.ps1",
+      "bytes": 8222,
+      "sha256": "a740a2f31d6c44d79fc70f4ea8d0f1a6ffbda5af87125d2ab0048af44f3b61a3"
+    },
+    {
+      "path": "source/vea_s600_budget_recovery_v1.py",
+      "bytes": 12761,
+      "sha256": "2aa5493f4dc744123d7b5a4a282ba7a449e8b55765f3e97b255d6ea19ee55f1b"
+    },
+    {
+      "path": "source/vea_s600_expansion_v1_display_fixed.py",
+      "bytes": 48724,
+      "sha256": "8db795b7705462d3b1bad0e108e020b1c6f1d6525e8bbf8afdb85269d7a70716"
+    }
+  ],
+  "original_source_checks_retained": true,
+  "plan_preparation_and_probe_contracts_rewritten": false,
+  "budget_and_freeze_require_this_recovery": true,
+  "legacy_runner_enforces_recovery_identity": false,
+  "recovery_signature": "cadd912ff03e376108025bb03bbd15e057118dc806e5fd97e85266bc7da736da"
+}

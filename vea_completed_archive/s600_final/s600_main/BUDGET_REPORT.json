@@ -1,0 +1,401 @@
+{
+  "s300_actual_fit_hours": 15.099595799718777,
+  "linear_double_fit_reference_hours_not_eta": 30.199191599437555,
+  "s600_probe_projection_hours": 50.37554339543477,
+  "planning_hours_with_buffer": 62.96942924429346,
+  "buffer_fraction": 0.25,
+  "models": [
+    {
+      "model": "dlinear",
+      "full_cap_fit_seconds": 4625.560575071722,
+      "fit_call_overhead_seconds": 19.12894469127059,
+      "dev_and_reserved_prediction_seconds": 1253.9940000902861,
+      "unbuffered_seconds": 5898.683519853279,
+      "planning_seconds_with_buffer": 7373.354399816599,
+      "rates": [
+        {
+          "method": "global",
+          "actual_fits_planned": 3,
+          "seconds_per_step": 0.06515982300043106,
+          "probe_actual_steps": 200,
+          "full_cap": 5000
+        },
+        {
+          "method": "scratch",
+          "actual_fits_planned": 15,
+          "seconds_per_step": 0.040923635000362994,
+          "probe_actual_steps": 100,
+          "full_cap": 2000
+        },
+        {
+          "method": "full_ft",
+          "actual_fits_planned": 15,
+          "seconds_per_step": 0.03882611500099301,
+          "probe_actual_steps": 100,
+          "full_cap": 2000
+        },
+        {
+          "method": "l2sp",
+          "actual_fits_planned": 15,
+          "seconds_per_step": 0.041855691000819206,
+          "probe_actual_steps": 100,
+          "full_cap": 2000
+        }
+      ]
+    },
+    {
+      "model": "nlinear",
+      "full_cap_fit_seconds": 4155.222562188283,
+      "fit_call_overhead_seconds": 17.475699612870812,
+      "dev_and_reserved_prediction_seconds": 1191.067999701947,
+      "unbuffered_seconds": 5363.7662615031,
+      "planning_seconds_with_buffer": 6704.7078268788755,
+      "rates": [
+        {
+          "method": "global",
+          "actual_fits_planned": 3,
+          "seconds_per_step": 0.05293885149993002,
+          "probe_actual_steps": 200,
+          "full_cap": 5000
+        },
+        {
+          "method": "scratch",
+          "actual_fits_planned": 15,
+          "seconds_per_step": 0.03922741499729455,
+          "probe_actual_steps": 100,
+          "full_cap": 2000
+        },
+        {
+          "method": "full_ft",
+          "actual_fits_planned": 15,
+          "seconds_per_step": 0.03553574599325657,
+          "probe_actual_steps": 100,
+          "full_cap": 2000
+        },
+        {
+          "method": "l2sp",
+          "actual_fits_planned": 15,
+          "seconds_per_step": 0.037274831999093296,
+          "probe_actual_steps": 100,
+          "full_cap": 2000
+        }
+      ]
+    },
+    {
+      "model": "tide",
+      "full_cap_fit_seconds": 27251.306928070262,
+      "fit_call_overhead_seconds": 23.252082595601678,
+      "dev_and_reserved_prediction_seconds": 1514.7499993201345,
+      "unbuffered_seconds": 28789.309009986,
+      "planning_seconds_with_buffer": 35986.6362624825,
+      "rates": [
+        {
+          "method": "global",
+          "actual_fits_planned": 3,
+          "seconds_per_step": 0.24569993400014936,
+          "probe_actual_steps": 200,
+          "full_cap": 9000
+        },
+        {
+          "method": "scratch",
+          "actual_fits_planned": 15,
+          "seconds_per_step": 0.14981100300326944,
+          "probe_actual_steps": 100,
+          "full_cap": 3000
+        },
+        {
+          "method": "full_ft",
+          "actual_fits_planned": 15,
+          "seconds_per_step": 0.1485315530002117,
+          "probe_actual_steps": 100,
+          "full_cap": 3000
+        },
+        {
+          "method": "l2sp",
+          "actual_fits_planned": 15,
+          "seconds_per_step": 0.1598220819979906,
+          "probe_actual_steps": 100,
+          "full_cap": 3000
+        }
+      ]
+    },
+    {
+      "model": "tsmixer",
+      "full_cap_fit_seconds": 2435.6904555950314,
+      "fit_call_overhead_seconds": 7.697095200419426,
+      "dev_and_reserved_prediction_seconds": 1566.4339999053627,
+      "unbuffered_seconds": 4009.8215507008135,
+      "planning_seconds_with_buffer": 5012.276938376017,
+      "rates": [
+        {
+          "method": "global",
+          "actual_fits_planned": 3,
+          "seconds_per_step": 0.05306777049787342,
+          "probe_actual_steps": 200,
+          "full_cap": 7000
+        },
+        {
+          "method": "scratch",
+          "actual_fits_planned": 15,
+          "seconds_per_step": 0.02936149500310421,
+          "probe_actual_steps": 100,
+          "full_cap": 3000
+        },
+        {
+          "method": "full_ft",
+          "actual_fits_planned": 0,
+          "seconds_per_step": null,
+          "probe_actual_steps": 0,
+          "full_cap": 3000
+        },
+        {
+          "method": "l2sp",
+          "actual_fits_planned": 0,
+          "seconds_per_step": null,
+          "probe_actual_steps": 0,
+          "full_cap": 3000
+        }
+      ]
+    },
+    {
+      "model": "itransformer",
+      "full_cap_fit_seconds": 6767.910817195661,
+      "fit_call_overhead_seconds": 23.40393480286002,
+      "dev_and_reserved_prediction_seconds": 1305.0939998999238,
+      "unbuffered_seconds": 8096.408751898445,
+      "planning_seconds_with_buffer": 10120.510939873056,
+      "rates": [
+        {
+          "method": "global",
+          "actual_fits_planned": 3,
+          "seconds_per_step": 0.0692603794997558,
+          "probe_actual_steps": 200,
+          "full_cap": 5000
+        },
+        {
+          "method": "scratch",
+          "actual_fits_planned": 15,
+          "seconds_per_step": 0.03688908400014043,
+          "probe_actual_steps": 100,
+          "full_cap": 3000
+        },
+        {
+          "method": "full_ft",
+          "actual_fits_planned": 15,
+          "seconds_per_step": 0.039012372996658086,
+          "probe_actual_steps": 100,
+          "full_cap": 3000
+        },
+        {
+          "method": "l2sp",
+          "actual_fits_planned": 15,
+          "seconds_per_step": 0.051409767996519806,
+          "probe_actual_steps": 100,
+          "full_cap": 3000
+        }
+      ]
+    },
+    {
+      "model": "patchtst",
+      "full_cap_fit_seconds": 75588.46222464927,
+      "fit_call_overhead_seconds": 23.02588261384517,
+      "dev_and_reserved_prediction_seconds": 1742.6559990122914,
+      "unbuffered_seconds": 77354.1441062754,
+      "planning_seconds_with_buffer": 96692.68013284425,
+      "rates": [
+        {
+          "method": "global",
+          "actual_fits_planned": 3,
+          "seconds_per_step": 0.49004231399856507,
+          "probe_actual_steps": 200,
+          "full_cap": 10000
+        },
+        {
+          "method": "scratch",
+          "actual_fits_planned": 15,
+          "seconds_per_step": 0.2931205549929291,
+          "probe_actual_steps": 100,
+          "full_cap": 4500
+        },
+        {
+          "method": "full_ft",
+          "actual_fits_planned": 15,
+          "seconds_per_step": 0.2917447770014405,
+          "probe_actual_steps": 100,
+          "full_cap": 4500
+        },
+        {
+          "method": "l2sp",
+          "actual_fits_planned": 15,
+          "seconds_per_step": 0.31716715400107204,
+          "probe_actual_steps": 100,
+          "full_cap": 4500
+        }
+      ]
+    },
+    {
+      "model": "nbeats",
+      "full_cap_fit_seconds": 23953.31314264331,
+      "fit_call_overhead_seconds": 29.414131217636168,
+      "dev_and_reserved_prediction_seconds": 1658.8520000968128,
+      "unbuffered_seconds": 25641.57927395776,
+      "planning_seconds_with_buffer": 32051.9740924472,
+      "rates": [
+        {
+          "method": "global",
+          "actual_fits_planned": 3,
+          "seconds_per_step": 0.16486613049637527,
+          "probe_actual_steps": 200,
+          "full_cap": 9000
+        },
+        {
+          "method": "scratch",
+          "actual_fits_planned": 15,
+          "seconds_per_step": 0.10423418099991977,
+          "probe_actual_steps": 100,
+          "full_cap": 4000
+        },
+        {
+          "method": "full_ft",
+          "actual_fits_planned": 15,
+          "seconds_per_step": 0.10453804799355566,
+          "probe_actual_steps": 100,
+          "full_cap": 4000
+        },
+        {
+          "method": "l2sp",
+          "actual_fits_planned": 15,
+          "seconds_per_step": 0.11625989799387754,
+          "probe_actual_steps": 100,
+          "full_cap": 4000
+        }
+      ]
+    },
+    {
+      "model": "nhits",
+      "full_cap_fit_seconds": 24495.86071140133,
+      "fit_call_overhead_seconds": 27.325037411414087,
+      "dev_and_reserved_prediction_seconds": 1675.0580005776137,
+      "unbuffered_seconds": 26198.243749390356,
+      "planning_seconds_with_buffer": 32747.804686737945,
+      "rates": [
+        {
+          "method": "global",
+          "actual_fits_planned": 3,
+          "seconds_per_step": 0.16922073599882423,
+          "probe_actual_steps": 200,
+          "full_cap": 9000
+        },
+        {
+          "method": "scratch",
+          "actual_fits_planned": 15,
+          "seconds_per_step": 0.10917187299579383,
+          "probe_actual_steps": 100,
+          "full_cap": 4000
+        },
+        {
+          "method": "full_ft",
+          "actual_fits_planned": 15,
+          "seconds_per_step": 0.10564750999212265,
+          "probe_actual_steps": 100,
+          "full_cap": 4000
+        },
+        {
+          "method": "l2sp",
+          "actual_fits_planned": 15,
+          "seconds_per_step": 0.11729563100263476,
+          "probe_actual_steps": 100,
+          "full_cap": 4000
+        }
+      ]
+    }
+  ],
+  "projection_method": "S600 probe seconds/actual step x frozen production caps and actual shape-allowed jobs; largest-local-cluster rate used for every local cluster; no extra doubling of S600 rates",
+  "historical_reference_is_measured_s600": false,
+  "guaranteed_wall_time": false,
+  "limitations": [
+    "Short probes include cold-start and sparse validation; early stopping may differ",
+    "GPU sharing may change elapsed time without any foreign-process query",
+    "Planning margin is an allowance, not a bound; comparison/collection/retries can take additional time"
+  ],
+  "schema": "JEET_VEA_S600_MEASURED_COST_V1",
+  "generated_utc": "2026-12-06T05:29:57.207728+00:00",
+  "budget_hours": 72,
+  "within_72_hour_budget": true,
+  "planning_finish_if_started_now_kst": "2026-12-09T05:28:07.153007+09:00",
+  "experiment_finish_target_kst": "2026-12-09T23:59:59+09:00",
+  "within_primary_experiment_target": true,
+  "status": "PASS",
+  "selected_sample": "S600",
+  "forecast_errors_used": false,
+  "old_budget_report_modified": false,
+  "good_dev_and_reserved_origins": 146,
+  "actual_production_fits_completed": 0,
+  "s600_operational_hotfix": {
+    "schema": "JEET_VEA_S600_OPERATIONAL_RECOVERY_V1",
+    "patch_id": "S600_BUDGET_PERCENT_LITERAL_RECOVERY_V1",
+    "version": "1.0.0",
+    "plan_signature": "294cf00c3ca849c7709b93c1f78d5fc4b2bd3a1e8101ad13d3a8121e1b3dc515",
+    "plan_relative": "vea/results/s600_expansion_v1/VEA_S600_PLAN_20261206T045301Z_85472e23",
+    "snapshot_relative_to_plan": "operational_repairs/BUDGET_DISPLAY_RECOVERY_V1",
+    "original_controller_relative": "vea/code/vea_s600_expansion_v1.py",
+    "original_controller_sha256": "ad2868222b4a16a6c24b397fbd190e8a09ebc476b1ccae75b104e48948fcd661",
+    "executed_controller_sha256": "8db795b7705462d3b1bad0e108e020b1c6f1d6525e8bbf8afdb85269d7a70716",
+    "transformation": {
+      "kind": "ONE_AST_STRING_CONSTANT_ONLY",
+      "old": "S600 planning hours with 25% allowance: %.3f; status=%s; finish(KST)=%s",
+      "new": "S600 planning hours with 25%% allowance: %.3f; status=%s; finish(KST)=%s",
+      "calculation_or_fit_change": false,
+      "original_controller_overwritten": false
+    },
+    "recovery_sources": {
+      "vea/code/vea_s600_budget_recovery_v1.py": {
+        "sha256": "2aa5493f4dc744123d7b5a4a282ba7a449e8b55765f3e97b255d6ea19ee55f1b",
+        "bytes": 12761
+      },
+      "vea/scripts/RUN_VEA_S600_RECOVERY_V1.ps1": {
+        "sha256": "a740a2f31d6c44d79fc70f4ea8d0f1a6ffbda5af87125d2ab0048af44f3b61a3",
+        "bytes": 8222
+      }
+    },
+    "snapshot_files": [
+      {
+        "path": "source/RUN_VEA_S600_RECOVERY_V1.ps1",
+        "bytes": 8222,
+        "sha256": "a740a2f31d6c44d79fc70f4ea8d0f1a6ffbda5af87125d2ab0048af44f3b61a3"
+      },
+      {
+        "path": "source/vea_s600_budget_recovery_v1.py",
+        "bytes": 12761,
+        "sha256": "2aa5493f4dc744123d7b5a4a282ba7a449e8b55765f3e97b255d6ea19ee55f1b"
+      },
+      {
+        "path": "source/vea_s600_expansion_v1_display_fixed.py",
+        "bytes": 48724,
+        "sha256": "8db795b7705462d3b1bad0e108e020b1c6f1d6525e8bbf8afdb85269d7a70716"
+      }
+    ],
+    "original_source_checks_retained": true,
+    "plan_preparation_and_probe_contracts_rewritten": false,
+    "budget_and_freeze_require_this_recovery": true,
+    "legacy_runner_enforces_recovery_identity": false,
+    "recovery_signature": "cadd912ff03e376108025bb03bbd15e057118dc806e5fd97e85266bc7da736da"
+  },
+  "s600_extension": {
+    "plan_relative": "vea/results/s600_expansion_v1/VEA_S600_PLAN_20261206T045301Z_85472e23",
+    "plan_signature": "294cf00c3ca849c7709b93c1f78d5fc4b2bd3a1e8101ad13d3a8121e1b3dc515",
+    "parent_s300_signature": "a9aa28b88f0aba3898edb42ac71852600ddb5dc6222cd8a027f7d144b6d03a0c",
+    "extension_sources": {
+      "vea/code/vea_s600_expansion_v1.py": "ad2868222b4a16a6c24b397fbd190e8a09ebc476b1ccae75b104e48948fcd661",
+      "vea/code/vea_s600_compare_v1.py": "e673abc5e439dfdf3bf876db0c0cf9d05e8a682cd745b95007f5d8c9b42e0b86",
+      "vea/scripts/RUN_VEA_S600_V1.ps1": "10d0097ed647fa4a7736041d30fde639af8ef2b88d218631ee46028179eeac68",
+      "vea/configs/vea_s600_expansion_v1.json": "3571e0359de73a08297fb4d71bf7e64f3ab5d5abe5d471891266ad0113b4bc2c"
+    },
+    "reference_manifest_sha256": "7861a873a12dc673a251ea62569bd9c04c3365e48e771cf8dc05ae3b78bfcc7c",
+    "preparation_seal_sha256": "b2ec3510d33961475ae11019722c1d4ef2906ebd28a3281f87e32d2e9a6baa1a",
+    "probe_seal_sha256": "5ff178a36930ad2aa7a1b49914396be809ccb5777233064c30fe7e64a7e58e70",
+    "membership_fixed_before_s300_results": true,
+    "expansion_decision_after_s300_reserved": true,
+    "comparison_definition": "old S300 caches and S600 forecasts on exact common site/origin/horizon/targets; no refit of S300"
+  }
+}

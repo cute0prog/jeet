@@ -1,0 +1,28 @@
+{
+  "compatible": true,
+  "allow_partial": false,
+  "minimum_fraction": 0.5,
+  "transferred_parameter_fraction": 1.0,
+  "transferred_parameter_numel": 4056,
+  "total_parameter_numel": 4056,
+  "skipped_state_keys": [],
+  "missing_state_keys": [],
+  "compatible_parameter_names": [
+    "linear.bias",
+    "linear.weight"
+  ],
+  "reason": "PASS",
+  "global_state_sha256": "c3915cbf7cf71d89ca4daab0798dbb3984dc5b9c16bcbba4c2a7db41e0eeba04",
+  "l2sp": {
+    "alpha": 0.0001,
+    "epsilon": 1e-08,
+    "normalized_by_anchor_energy": true,
+    "formula": "mean_over_anchored_trainable_tensors(mean((theta-anchor)^2)/(mean(anchor^2)+1e-8))",
+    "anchor_tensors": 2,
+    "anchor_names": [
+      "linear.bias",
+      "linear.weight"
+    ],
+    "anchor_storage": "CPU_dict_outside_state_dict; device_cache_on_use"
+  }
+}

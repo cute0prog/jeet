@@ -1,0 +1,8 @@
+{
+  "method": "full_ft",
+  "pre_fit_state_content_sha256": "0ebbcc3c5d30d497a530b50941986c11d466aea3106131e86e7d00cd2da8f363",
+  "global_state_sha256": "d34fa88ea1dd5fd0a70d19ada53da90c7d09edd28d5dbf8bbe0cffe7ae8171a5",
+  "transferred_parameter_fraction": 1.0,
+  "random_initialization": false,
+  "native_use_init_models": false
+}
